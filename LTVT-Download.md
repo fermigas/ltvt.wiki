@@ -20,7 +20,7 @@ The development version builds on the most recent release (LTVT_v0_21_4.exe), co
 
 _Note: those having problems with unwanted scroll bars appearing around the LTVT windows, see [LTVT Download -- Scrollbar Special](LTVT%20Download%20--%20Scrollbar%20Special)_  
 
-For further details of corrections and innovations in the development version, see the end of the [Revision History](http://ltvt.wikispaces.com/file/view/LTVT_Revision_History.txt) file.  
+For further details of corrections and innovations in the development version, see the end of the [Revision History](files/LTVT_Revision_History.txt) file.  
 <a name="RevisionHistory"></a>  
 
 ## <a name="LTVT Program Download-Revision History"></a>Revision History
