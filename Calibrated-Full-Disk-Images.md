@@ -1,42 +1,23 @@
 
 Calibrated Full Disk Images [Calibrated Full Disk Images](#Calibrated Full Disk Images) Description [Description](#Calibrated Full Disk Images-Description) Procedure [Procedure](#Calibrated Full Disk Images-Procedure)
-
 [Henrik Bondo's Evening Atlas](#Calibrated Full Disk Images-Henrik Bondo's Evening Atlas)
-
 [Supplemental Images](#Calibrated Full Disk Images-Supplemental Images)
-
-<div style="margin-left: 3em;">[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)</div>
-
-<div style="margin-left: 3em;">[Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)</div>
-
-<div style="margin-left: 3em;">[Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)</div>
-
-<div style="margin-left: 3em;">[Set 4](#Calibrated Full Disk Images-Supplemental Images-Set 4)</div>
-
-<div style="margin-left: 3em;">[Set 5](#Calibrated Full Disk Images-Supplemental Images-Set 5)</div>
-
-<div style="margin-left: 3em;">[Set 6](#Calibrated Full Disk Images-Supplemental Images-Set 6)</div>
-
-<div style="margin-left: 3em;">[Set 7](#Calibrated Full Disk Images-Supplemental Images-Set 7)</div>
-
-<div style="margin-left: 3em;">[Set 8](#Calibrated Full Disk Images-Supplemental Images-Set 8)</div>
-
-<div style="margin-left: 3em;">[Set 9](#Calibrated Full Disk Images-Supplemental Images-Set 9)</div>
-
-<div style="margin-left: 3em;">[Set 10](#Calibrated Full Disk Images-Supplemental Images-Set 10)</div>
-
-<div style="margin-left: 3em;">[Set 11](#Calibrated Full Disk Images-Supplemental Images-Set 11)</div>
-
-<div style="margin-left: 3em;">[Set 12](#Calibrated Full Disk Images-Supplemental Images-Set 12)</div>
-
-<div style="margin-left: 3em;">[Set 13](#Calibrated Full Disk Images-Supplemental Images-Set 13)</div>
-
-<div style="margin-left: 3em;">[Set 14](#Calibrated Full Disk Images-Supplemental Images-Set 14)</div>
-
-<div style="margin-left: 2em;">[Consolidated List](#Calibrated Full Disk Images-Consolidated List)</div>
-
-<div style="margin-left: 2em;">[Observing Locations](#Calibrated Full Disk Images-Observing Locations)</div>
-
+[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)
+[Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)
+[Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)
+[Set 4](#Calibrated Full Disk Images-Supplemental Images-Set 4)
+[Set 5](#Calibrated Full Disk Images-Supplemental Images-Set 5)
+[Set 6](#Calibrated Full Disk Images-Supplemental Images-Set 6)
+[Set 7](#Calibrated Full Disk Images-Supplemental Images-Set 7)
+[Set 8](#Calibrated Full Disk Images-Supplemental Images-Set 8)
+[Set 9](#Calibrated Full Disk Images-Supplemental Images-Set 9)
+[Set 10](#Calibrated Full Disk Images-Supplemental Images-Set 10)
+[Set 11](#Calibrated Full Disk Images-Supplemental Images-Set 11)
+[Set 12](#Calibrated Full Disk Images-Supplemental Images-Set 12)
+[Set 13](#Calibrated Full Disk Images-Supplemental Images-Set 13)
+[Set 14](#Calibrated Full Disk Images-Supplemental Images-Set 14)
+[Consolidated List](#Calibrated Full Disk Images-Consolidated List)
+[Observing Locations](#Calibrated Full Disk Images-Observing Locations)
 
 
 ## <a name="Calibrated Full Disk Images-Description"></a>Description
