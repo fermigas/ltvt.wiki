@@ -16,9 +16,9 @@ The development version builds on the most recent release (LTVT_v0_21_4.exe), co
 
 *   [LTVT_v0_21_5x.exe](files/LTVT_v0_21_5x.exe) -- program executable for Windows PC's _(1240 KB; <span style="color: #ff0000;">rev. 18 Jul 2011</span>)_
 
-(the "x" suffix indicates this a temporary test version which may be replaced by a new file of the same name as changes are made preceding the eventual release of the "official" LTVT_v0_21_5.exe). The 27 November 2010 adds a checkbox to the [DEM Options](DEM%20Options.html) which can be used to prevent the DEM sun angle mode from reverting to "Norm" when new geometries or textures are drawn. The 18 Jul 2011 version corrects a logic error in the previous (March 2011) version which in 3D DEM simulations suppressed the mouse readout of longitude, latitude and height information beyond the nominal geometric limb circle.  
+(the "x" suffix indicates this a temporary test version which may be replaced by a new file of the same name as changes are made preceding the eventual release of the "official" LTVT_v0_21_5.exe). The 27 November 2010 adds a checkbox to the [DEM Options](DEM%20Options) which can be used to prevent the DEM sun angle mode from reverting to "Norm" when new geometries or textures are drawn. The 18 Jul 2011 version corrects a logic error in the previous (March 2011) version which in 3D DEM simulations suppressed the mouse readout of longitude, latitude and height information beyond the nominal geometric limb circle.  
 
-_Note: those having problems with unwanted scroll bars appearing around the LTVT windows, see [LTVT Download -- Scrollbar Special](LTVT%20Download%20--%20Scrollbar%20Special.html)_  
+_Note: those having problems with unwanted scroll bars appearing around the LTVT windows, see [LTVT Download -- Scrollbar Special](LTVT%20Download%20--%20Scrollbar%20Special)_  
 
 For further details of corrections and innovations in the development version, see the end of the [Revision History](http://ltvt.wikispaces.com/file/view/LTVT_Revision_History.txt) file.  
 <a name="RevisionHistory"></a>  
@@ -34,12 +34,12 @@ Reading the last part of it will let you know if the latest version has any new 
 **Principal changes from v_0_21_3 to v_0_21_4** :  
 
 1.  Incorporates a new feature requested by [Maurice Collins](http://moonscience.yolasite.com/) whereby constant sun angle DEM simulations can be drawn with the solar azimuth everywhere radially outward from the sub-observer point. This is accomplished by checking the "Const" radio button in the "Geometry" panel of the main window, and setting the "Azimuth" to 999 (for radial out) or -999 (for radial in).
-2.  Corrects an error in which the Gamma Boost specified on the [DEM Options](DEM%20Options.html) page was being ignored. The modification of the data in the solar geometry input boxes, when switching in and out of the constant illumination mode, has also been modified.
-3.  New lighting controls appear as a series of radio buttons under the Sub-solar point input boxes in the [Main Screen](Main%20Screen.html). They affect only [DEM simulations](Digital%20Topography.html). _High_ and _Low_ represent the effects of the finite size of the light source (Sun) as seen from the target planet. Selecting _High_ renders the simulated lights and shadows using the highest point visible on the solar limb. Selecting _Low_ renders them using the lowest point. _Const_ produces the artificial illumination described above that has at all points the same user specifiable sun angle (relative to the local horizontal) and azimuth (relative to the direction to the Moon's north pole).
-4.  All previous versions of LTVT have produced "orthographic" views (that is, showing the target planet as viewed with "parallel rays" from an infinite distance). A new checkbox requesting a correction for the observer's finite viewing distance can be found on the [DEM Options](DEM%20Options.html) form. It affects _only_ 3D DEM renderings, and uses the calculated distance from the observer to the center of the target planet (hence a [Compute Geometry](Compute%20Geometry.html) operation is required before the simulation can be drawn).
+2.  Corrects an error in which the Gamma Boost specified on the [DEM Options](DEM%20Options) page was being ignored. The modification of the data in the solar geometry input boxes, when switching in and out of the constant illumination mode, has also been modified.
+3.  New lighting controls appear as a series of radio buttons under the Sub-solar point input boxes in the [Main Screen](Main%20Screen). They affect only [DEM simulations](Digital%20Topography). _High_ and _Low_ represent the effects of the finite size of the light source (Sun) as seen from the target planet. Selecting _High_ renders the simulated lights and shadows using the highest point visible on the solar limb. Selecting _Low_ renders them using the lowest point. _Const_ produces the artificial illumination described above that has at all points the same user specifiable sun angle (relative to the local horizontal) and azimuth (relative to the direction to the Moon's north pole).
+4.  All previous versions of LTVT have produced "orthographic" views (that is, showing the target planet as viewed with "parallel rays" from an infinite distance). A new checkbox requesting a correction for the observer's finite viewing distance can be found on the [DEM Options](DEM%20Options) form. It affects _only_ 3D DEM renderings, and uses the calculated distance from the observer to the center of the target planet (hence a [Compute Geometry](Compute%20Geometry) operation is required before the simulation can be drawn).
 5.  Includes a one line internal change to (hopefully) handle calibrated spacecraft images in which the original data is mirror-reversed compared to the normal lunar imaging expectations (as is the case with many of the rough mosaics produced by the [LROC WAC Previewer](http://ltvt.wikispaces.com/Utility+Programs#WAC_Viewer) utility program. Previously the mirroring code was ignored for spacecraft images.
 
-[more...](Download%20Archive.html#More_revision_info)  
+[more...](Download%20Archive#More_revision_info)  
 <a name="Upgrades"></a>  
 
 ## <a name="LTVT Program Download-Upgrades"></a>Upgrades
@@ -54,8 +54,8 @@ Placing the following files (listed here for convenience only in reverse chronol
 
 ### <a name="LTVT Program Download-Latest Release Files-Newest"></a>Newest
 
-*   [Named_Lunar_Features.csv](files/Named_Lunar_Features.csv) -- LTVT [dot file](Dot%20Files.html) representing all lunar features named in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer) _(<span style="color: #ff0000;">rev. 18 Dec 2012</span> -- LOLA coordinates & new minor features)_  
-    Note: in addition to listing all IAU-named features, this file "flags" certain somewhat arbitrarily-selected landmarks for display when the LTVT feature size threshold is set to -1\. You are free to open the file (with a text editor) and change the flagging to suit your own taste. For example, an alternative version flagging instead selected features whose names appear on the Sky and Telescope Field Map of the (nearside of the) Moon can be found in [dot files](dot%20files.html). The IAU feature names have been upgraded to include the information in the IAU "name origin" field, which can be displayed by LTVT_v0_21 and higher, but will be ignored by earlier versions of LTVT.
+*   [Named_Lunar_Features.csv](files/Named_Lunar_Features.csv) -- LTVT [dot file](Dot%20Files) representing all lunar features named in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer) _(<span style="color: #ff0000;">rev. 18 Dec 2012</span> -- LOLA coordinates & new minor features)_  
+    Note: in addition to listing all IAU-named features, this file "flags" certain somewhat arbitrarily-selected landmarks for display when the LTVT feature size threshold is set to -1\. You are free to open the file (with a text editor) and change the flagging to suit your own taste. For example, an alternative version flagging instead selected features whose names appear on the Sky and Telescope Field Map of the (nearside of the) Moon can be found in [dot files](dot%20files). The IAU feature names have been upgraded to include the information in the IAU "name origin" field, which can be displayed by LTVT_v0_21 and higher, but will be ignored by earlier versions of LTVT.
     *   On 4 June 2012, the IAU introduced new positions and diameters for the lunar features using the [LOLA coordinate system](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/449-Coordinates-of-Named-Lunar-Features-Now-Available-in-LOLA-Reference-Frame.html), which are incorporated in the current file. The last version with the older and ULCN2005 coordinates has been archived as:
         *   [Named_Lunar_Features-ULCN2005.csv](files/Named_Lunar_Features-ULCN2005.csv)
     *   On 18 October 2010, the IAU introduced a [completely new](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/411-Lunar-Coordinates-Now-Available-in-ULCN-2005.html) set of positions and diameters for the lunar features, which are incorporated in the current file. The last version with the old, and generally less accurate, coordinates has been archived as:
@@ -66,11 +66,11 @@ Placing the following files (listed here for convenience only in reverse chronol
 ### <a name="LTVT Program Download-Latest Release Files-Older"></a>Older
 
 *   [Observatory_List.txt](files/Observatory_List.txt) -- (optional) an example list of observing sites for selection from the drop-down list on the main LTVT form -- you can add additional lines from within the program or with a text editor _(1 KB; rev. 25 Mar 2009)_
-    *   _Note: a much more extensive Observatory List is available [here](Calibrated%20Full%20Disk%20Images.html#ObservingLocations)._
+    *   _Note: a much more extensive Observatory List is available [here](Calibrated%20Full%20Disk%20Images#ObservingLocations)._
 *   [TAI_Offset_Data.txt](files/TAI_Offset_Data.txt) -- a text file with tiny time offsets needed for precise reading of ephemeris file _(3 KB; rev. 18 Dec 2008 -- includes [new leap second](http://www.timeanddate.com/time/leapseconds.html) effective 1 Jan 2009)_
-*   [land_shallow_topo_2048.jpg](files/land_shallow_topo_2048.jpg) -- sample [Earth texture](Earth%20texture.html) from NASA's [Visible Earth](http://visibleearth.nasa.gov/view_rec.php?id=2433) _(234 KB; 18 Oct 2008 -- added here 22 Nov 2008)_ -- this (or a similar file) is needed for drawing [Earth as seen from Moon](Earth%20Viewer.html)
+*   [land_shallow_topo_2048.jpg](files/land_shallow_topo_2048.jpg) -- sample [Earth texture](Earth%20texture) from NASA's [Visible Earth](http://visibleearth.nasa.gov/view_rec.php?id=2433) _(234 KB; 18 Oct 2008 -- added here 22 Nov 2008)_ -- this (or a similar file) is needed for drawing [Earth as seen from Moon](Earth%20Viewer)
 *   [LTVT_ReadMe.txt](files/LTVT_ReadMe.txt) -- detailed installation directions _(7 KB; rev. 7 Jun 2008)_
-*   [PhotoSessions.csv](files/PhotoSessions.csv) -- (optional) a sample listing of photo dates and times to demonstrate LTVT's ability to locate frames potentially showing a particular feature under a particular lighting. This list is for the plates in the [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html) . Searching it requires downloading the JPL epehemeris for 1950-2000\. _(7 KB; rev. 1 Oct 2006)_
+*   [PhotoSessions.csv](files/PhotoSessions.csv) -- (optional) a sample listing of photo dates and times to demonstrate LTVT's ability to locate frames potentially showing a particular feature under a particular lighting. This list is for the plates in the [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas) . Searching it requires downloading the JPL epehemeris for 1950-2000\. _(7 KB; rev. 1 Oct 2006)_
 *   [lores.jpg](files/lores.jpg) -- a low-resolution shaded relief texture map of the Moon _(706 KB; rev. 23 Feb 2005)_
 *   [unxp2000.405](files/unxp2000.405) -- a sample JPL ephemeris file covering the years 2000-2050 -- required for automatically determining viewing geometry _(4558 KB; rev. 7 Jun 1997)_
 
@@ -82,7 +82,7 @@ Should it prove more convenient, the entire preceding file set (with the older "
 
 *   [LTVT_v0_21_4_full_version.zip](files/LTVT_v0_21_4_full_version.zip) -- above files in zipped format _(<span style="color: #ff0000;">rev. 18 Dec 2012</span> -- includes latest versions of all files, including "stable" release + latest dot file)_
 
-Note that this is a "full" download only in the sense that the folder contains a complete functioning installation of the latest version of the program. To run LTVT, simply unzip the folder and copy it to any desired location on your computer. The program itself is activated by double-clicking "LTVT_vNNN.exe" (where "NNN" is the current revision number). Adding [additional images and files](Supplemental%20Files.html) will greatly enhance the utility of the program. Also the current _Named Lunar Features_ dot file ([available above](http://ltvt.wikispaces.com/LTVT+Download#Newest)) differs from the one in the zip file by including recent IAU-mandated name changes.  
+Note that this is a "full" download only in the sense that the folder contains a complete functioning installation of the latest version of the program. To run LTVT, simply unzip the folder and copy it to any desired location on your computer. The program itself is activated by double-clicking "LTVT_vNNN.exe" (where "NNN" is the current revision number). Adding [additional images and files](Supplemental%20Files) will greatly enhance the utility of the program. Also the current _Named Lunar Features_ dot file ([available above](http://ltvt.wikispaces.com/LTVT+Download#Newest)) differs from the one in the zip file by including recent IAU-mandated name changes.  
 
 <a name="LatestSourceCode"></a>  
 
@@ -94,31 +94,31 @@ LTVT is written in the Delphi 6 programming language (a Windows-oriented dialect
 
 ## <a name="LTVT Program Download-Download Archive"></a>Download Archive
 
-[Archive](Download%20Archive.html) of past release files and source code  
+[Archive](Download%20Archive) of past release files and source code  
 <a name="SpecialVersions"></a>  
 
 ## <a name="LTVT Program Download-Special Versions"></a>Special Versions
 
-*   [Special version](Special%20Version%20-%20Constant%20Illumination.html) of LTVT_v0_21_3.exe making it possible to generate DEM simulations with "constant" illumination.
+*   [Special version](Special%20Version%20-%20Constant%20Illumination) of LTVT_v0_21_3.exe making it possible to generate DEM simulations with "constant" illumination.
 
 ## <a name="LTVT Program Download-Instruction Manuals"></a>Instruction Manuals
 
-The most in depth directions for use of LTVT are currently in the built in [Help File](Help%20Menu.html) mentioned near the top of this page. For additional instruction see:  
+The most in depth directions for use of LTVT are currently in the built in [Help File](Help%20Menu) mentioned near the top of this page. For additional instruction see:  
 
 *   George Tarsoudis' Greek language [PDF Manual](http://www.astrothraki.gr/images/stories/Diafora/PDF_Files/SolarSystem/Moon/07_egxeiridio_ltvt_tar.pdf) _(1.36Mb)_
-*   Maurice Collins' [directions](http://moonscience.yolasite.com/resources/LTVT%20setup.pdf) (758 Kb) for making [DEM simulations](Digital%20Topography.html) combining LOLA topography with the Clementine "albedo" map.
+*   Maurice Collins' [directions](http://moonscience.yolasite.com/resources/LTVT%20setup.pdf) (758 Kb) for making [DEM simulations](Digital%20Topography) combining LOLA topography with the Clementine "albedo" map.
 
 ## <a name="LTVT Program Download-Additional Resources"></a>Additional Resources
 
 The LTVT experience can be greatly enhanced by downloading files of interest from the following pages:  
 
-*   [Dot Files](Dot%20Files.html) -- supplementary files listing features and data points for display with LTVT
-*   [Ephemeris Files](Ephemeris%20Files.html) -- directions for obtaining from JPL
-*   [Texture Files](Texture%20Files.html) -- directions for obtaining from the USGS
-*   [DEM Files](Digital%20Topography.html) -- digital elevation models
-*   [Image Support Data](Image%20Support%20Data.html) -- sources of information on the date, time and locations from which various images suitable for display with LTVT were obtained
-*   [Image Resources](Image%20Resources.html) -- sources of lunar images for display with LTVT including maps, satellite and Earth-based professional images, and amateur images; many with LTVT calibrations and lists of URL's for downloading copies of the images with known calibrations.
-*   [Utility Programs](Utility%20Programs.html) -- supplementary programs for performing and automating a number of LTVT housekeeping chores, including image downloading.
+*   [Dot Files](Dot%20Files) -- supplementary files listing features and data points for display with LTVT
+*   [Ephemeris Files](Ephemeris%20Files) -- directions for obtaining from JPL
+*   [Texture Files](Texture%20Files) -- directions for obtaining from the USGS
+*   [DEM Files](Digital%20Topography) -- digital elevation models
+*   [Image Support Data](Image%20Support%20Data) -- sources of information on the date, time and locations from which various images suitable for display with LTVT were obtained
+*   [Image Resources](Image%20Resources) -- sources of lunar images for display with LTVT including maps, satellite and Earth-based professional images, and amateur images; many with LTVT calibrations and lists of URL's for downloading copies of the images with known calibrations.
+*   [Utility Programs](Utility%20Programs) -- supplementary programs for performing and automating a number of LTVT housekeeping chores, including image downloading.
 
 * * *
 
