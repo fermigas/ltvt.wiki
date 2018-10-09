@@ -6,7 +6,7 @@ Unlike most Earth-based images, the origin of the radar echoes returned from the
 
 ## <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic"></a>Cornell-Smithsonian Radar Mosaic
 
-A [recent LPOD](https://www2.lpod.org/wiki/July+4,+2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
+A [recent LPOD](https://www2.lpod.org/wiki/July_4,_2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Combined Image"></a>Combined Image
 
