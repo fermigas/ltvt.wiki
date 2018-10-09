@@ -37,7 +37,7 @@ Calibrated Full Disk Images [Calibrated Full Disk Images](#Calibrated Full Disk 
 
 <div style="margin-left: 2em;">[Observing Locations](#Calibrated Full Disk Images-Observing Locations)</div>
 
-</div>
+
 
 ## <a name="Calibrated Full Disk Images-Description"></a>Description
 
