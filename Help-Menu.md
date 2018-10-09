@@ -1,5 +1,3 @@
-# <a name="Help Menu"></a>Help Menu
-
 ## <a name="Help Menu-Description"></a>Description
 
 The Help Menu at the top of the Main Screen provides one of several ways to access the compiled help file available on the [LTVT download](LTVT%20download) page. The compiled Help File always contains the latest and most complete information about the program and its operation.  
