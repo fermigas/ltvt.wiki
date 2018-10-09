@@ -106,7 +106,7 @@ LTVT is written in the Delphi 6 programming language (a Windows-oriented dialect
 The most in depth directions for use of LTVT are currently in the built in [Help File](Help%20Menu) mentioned near the top of this page. For additional instruction see:  
 
 *   George Tarsoudis' Greek language [PDF Manual](http://www.astrothraki.gr/images/stories/Diafora/PDF_Files/SolarSystem/Moon/07_egxeiridio_ltvt_tar.pdf) _(1.36Mb)_
-*   Maurice Collins' [directions](http://moonscience.yolasite.com/resources/LTVT%20setup.pdf) (758 Kb) for making [DEM simulations](Digital%20Topography) combining LOLA topography with the Clementine "albedo" map.
+*   Maurice Collins' [directions](https://holdfenyarnyek.files.wordpress.com/2015/11/ltvt-setup.pdf) (758 Kb) for making [DEM simulations](Digital%20Topography) combining LOLA topography with the Clementine "albedo" map.
 
 ## <a name="LTVT Program Download-Additional Resources"></a>Additional Resources
 
