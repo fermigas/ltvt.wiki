@@ -1,16 +1,16 @@
 ## <a name="Radar Maps-Description"></a>Description
 
-Earth-based radar can be used in several modes to map the Moon. They have the advantage that since the signals can originate at higher lunar latitudes than the Sun ever reaches, the radar waves can (when the [librations](http://the-moon.wikispaces.com/librations) are favorable) penetrate into, and return information about, areas that are permanently shaded from the Sun.  
+Earth-based radar can be used in several modes to map the Moon. They have the advantage that since the signals can originate at higher lunar latitudes than the Sun ever reaches, the radar waves can (when the [librations](http://the-moon.us/librations) are favorable) penetrate into, and return information about, areas that are permanently shaded from the Sun.  
 
 Unlike most Earth-based images, the origin of the radar echoes returned from the Moon is determined mathematically based on their delay (= distance) and Doppler shift (= velocity, produced by the Moon's slow wobble due to libration). The data placed in that way are synthesized into photo-like maps in various projections (for example, an overhead polar map can be produced even though the data is obtained from Earth). If only one receiving dish is used, the signals are typically assumed to arise from a spherical, constant radius surface. Two receiving dishes can be used interferometrically to extract information about the heights of the reflection points above or below the reference surface, giving a three-dimensional topographic mapping.  
 
 ## <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic"></a>Cornell-Smithsonian Radar Mosaic
 
-A [recent LPOD](http://lpod.wikispaces.com/July+4,+2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
+A [recent LPOD](http://lpod.the-moon.us/July+4,+2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Combined Image"></a>Combined Image
 
-Reduced size versions of the image panes were constructed by Chuck Wood and are available on _[the-Moon Wiki](http://the-moon.wikispaces.com/Cornell-Smithsonian+Radar+Mosaic)_. For the benefit of those wishing to explore this image with LTVT, the panes have been combined into a single image at the reduced resolution, and remapped into an orthographic projection (the view that would be seen by a distant observer looking down on the Moon's south pole).  
+Reduced size versions of the image panes were constructed by Chuck Wood and are available on _[the-Moon Wiki](http://the-moon.us/Cornell-Smithsonian+Radar+Mosaic)_. For the benefit of those wishing to explore this image with LTVT, the panes have been combined into a single image at the reduced resolution, and remapped into an orthographic projection (the view that would be seen by a distant observer looking down on the Moon's south pole).  
 
 That combined image has been uploaded to the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-4196) and can be seen here (original data courtesy Cornell University/Smithsonian Institution, further processed by Chuck Wood):  
 
