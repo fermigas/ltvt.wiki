@@ -1,24 +1,12 @@
-<div class="wiki" id="content_view" style="display: block;">[Downloads](Downloads.html)..  
-
-* * *
-
-# <a name="LTVT Program Download"></a>LTVT Program Download
-
-_(latest version)_  
-
-<div id="toc">
-
 # Table of Contents
 
-<div style="margin-left: 1em;">[LTVT Program Download](#LTVT Program Download)</div>
+[Description](#LTVT Program Download-Description)
 
-<div style="margin-left: 2em;">[Description](#LTVT Program Download-Description)</div>
+[Development Version](#LTVT Program Download-Development Version)
 
-<div style="margin-left: 2em;">[Development Version](#LTVT Program Download-Development Version)</div>
+[Revision History](#LTVT Program Download-Revision History)
 
-<div style="margin-left: 2em;">[Revision History](#LTVT Program Download-Revision History)</div>
-
-<div style="margin-left: 2em;">[Upgrades](#LTVT Program Download-Upgrades)</div>
+[Upgrades](#LTVT Program Download-Upgrades)
 
 <div style="margin-left: 2em;">[Latest Release Files](#LTVT Program Download-Latest Release Files)</div>
 
