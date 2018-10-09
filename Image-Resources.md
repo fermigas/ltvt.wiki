@@ -4,13 +4,13 @@ The following categories represent a few of the vast array of lunar imagery that
 
 ## <a name="Image Resources-Details"></a>Details
 
-*   [Texture files](Texture%20files.html) -- _used for painting the background in LTVT lunar simulations_
+*   [Texture files](Texture%20files) -- _used for painting the background in LTVT lunar simulations_
 *   [Maps](Map%20downloads.html) -- _many lunar maps are drawn in orthographic projection, allowing them to be treated like photos taken from Earth; many of the remainder are in projections understood by LTVT_
-*   [Earth-based images](Earth-based%20image%20downloads.html) -- _all Earth-based images can be displayed in LTVT, provided only the date, time and observing location are known_
-*   [Satellite images](Satellite%20image%20downloads.html) -- _most images obtained by spacecraft at a known distance from the Moon can be displayed in LTVT, provided the date, time and camera location are known_
-*   [DEM Data](Sources%20of%20Planetary%20DEM%20Data.html) -- _sources of digital height information from which images can be simulated_
+*   [Earth-based images](Earth-based%20image%20downloads) -- _all Earth-based images can be displayed in LTVT, provided only the date, time and observing location are known_
+*   [Satellite images](Satellite%20image%20downloads) -- _most images obtained by spacecraft at a known distance from the Moon can be displayed in LTVT, provided the date, time and camera location are known_
+*   [DEM Data](Sources%20of%20Planetary%20DEM%20Data) -- _sources of digital height information from which images can be simulated_
 
-See also: [Image Support Data](Image%20Support%20Data.html) for downloadable lists of photo dates and times  
+See also: [Image Support Data](Image%20Support%20Data) for downloadable lists of photo dates and times  
 
 * * *
 
