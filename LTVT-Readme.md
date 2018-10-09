@@ -1,7 +1,6 @@
 ## October 9, 2018:
 ## THE CONTENTS OF THIS FILE ARE NOT UP TO DATE
-### This is provided only to maintain continuity with the text of this
-github wiki.  
+### This is provided only to maintain continuity with the text of this github wiki.  
 
 The links below likely do not work and you should not contact anyone
 named below for help, support or anything else under the moon with
@@ -9,7 +8,7 @@ any expectations whatsoever.  They've given enormously, now it's up
 to use to take the baton the next few miles.  
 
 
-Original begins here, sans redactions:
+The slightly redacted content of the original Readme begins here:
 
 ---------------------------------------------------------------------------
 Lunar Terminator Visualization Tool Distribution Folder (Rev. June 7, 2008)
