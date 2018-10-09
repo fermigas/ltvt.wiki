@@ -1,6 +1,6 @@
 # Table of Contents
 
-[Description](LTVT%20Download#LTVT Program Download-Description)
+Description[Description](LTVT%20Download#LTVT Program Download-Description)
 [Development Version](LTVT%20Download#LTVT Program Download-Development Version)
 [Revision History](LTVT%20Download#LTVT Program Download-Revision History)
 [Upgrades](LTVT%20Download#LTVT Program Download-Upgrades)
