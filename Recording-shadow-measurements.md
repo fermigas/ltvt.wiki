@@ -14,7 +14,7 @@ _(click on the thumbnails to see full-sized screen shots -- use your web browser
 
 At the time of the shadow photo, the spacecraft was positioned to the north and west of the crater causing low points within the crater to appear closer to the NW rim than they should:  
 
-*   ![Moltke_LO-V-075H_shadow_annotated.JPG](https://raw.githubusercontent.com/wiki/fermigas/ltvt/files/Moltke_LO-V-075H_shadow_annotated.JPG?s=50)
+*   ![Moltke_LO-V-075H_shadow_annotated.JPG](https://raw.githubusercontent.com/wiki/fermigas/ltvt/files/Moltke_LO-V-075H_shadow_annotated.JPG??v=4&s=50)
 
 
 The LTVT shadow measurement tool corrects for this perspective effect by projecting the shadow points out to a sphere at the same lunar radius as the crater rim:  
