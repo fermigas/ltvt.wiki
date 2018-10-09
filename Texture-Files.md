@@ -1,8 +1,8 @@
 ## <a name="Texture Files-Description"></a>Description
 
-Texture files are the reference images used for painting the global lunar background image. Any image file in .JPG or .BMP format that covers the entire Moon in so-called "Simple Cylindrical Projection" from -180° longitude at the left to +180° longitude at the right; and from +90° latitude at the top to +90° latitude at the bottom can be used. For "Texture 3", simple cylindrical maps covering less than the whole Moon can also be used. If you have more than one texture file available on your hard drive, you can select the one(s) that are currently being used for the display with the [File Associations Menu](File%20Associations%20Menu.html).  
+Texture files are the reference images used for painting the global lunar background image. Any image file in .JPG or .BMP format that covers the entire Moon in so-called "Simple Cylindrical Projection" from -180° longitude at the left to +180° longitude at the right; and from +90° latitude at the top to +90° latitude at the bottom can be used. For "Texture 3", simple cylindrical maps covering less than the whole Moon can also be used. If you have more than one texture file available on your hard drive, you can select the one(s) that are currently being used for the display with the [File Associations Menu](File%20Associations%20Menu).  
 
-A great variety of suitable texture maps are freely available from either of the USGS's two [Map-a-Planet](http://the-moon.wikispaces.com/Map-a-Planet) services.  
+A great variety of suitable texture maps are freely available from either of the USGS's two [Map-a-Planet](http://the-moon.us/wiki/Map-a-Planet) services.  
 
 On the [old Map-a-Planet](http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/moonpick.htm), after selecting the texture you want, choose "Advanced Version/FORMS BASED" and set the options as follows:  
 
@@ -27,13 +27,13 @@ On the [new Map-a-Planet](http://www.mapaplanet.org/explorer/moon.html), after s
 *   East (right): 180
 *   Center of Projection: 0
 
-The [new Map-a-Planet](http://www.mapaplanet.org/explorer/moon.html) is probably the more desirable of the two, for it has a wider variety of textures available, including a Lunar Orbiter mosaic. The Lunar Orbiter mosaic and the "Clementine basemap V2" appear to have accurate registration, so that the coordinates of features read from them can be used with some confidence for [calibrating images](http://ltvt.wikispaces.com/User+Photo+Calibration+Window). The other textures, including the Shaded Relief maps and V1 of the Clementine basemap have geometric errors, and should not be used for that purpose.  
+The [new Map-a-Planet](http://www.mapaplanet.org/explorer/moon.html) is probably the more desirable of the two, for it has a wider variety of textures available, including a Lunar Orbiter mosaic. The Lunar Orbiter mosaic and the "Clementine basemap V2" appear to have accurate registration, so that the coordinates of features read from them can be used with some confidence for [calibrating images](User%20Photo%20Calibration%20Window). The other textures, including the Shaded Relief maps and V1 of the Clementine basemap have geometric errors, and should not be used for that purpose.  
 
 With both sites it is wise to check that the final image size corresponds to what you requested. For example, at 10 pixels per degree the image should be 3600 pixels wide (360°) and 1800 pixels tall (180°). Occasionally the downloads terminate prematurely giving an erroneous display size, and in those instances features will not display in their proper positions.  
 
-LTVT can also display the texture files that come with many other Moon mapping applications, such as the [Virtual Moon Atlas](http://the-moon.wikispaces.com/Virtual%20Moon%20Atlas), and one of the texture buttons can be set to display simple cylindrical reference maps covering less than the whole Moon (such as the USGS [Warped Clementine](http://webgis.wr.usgs.gov/pigwad/down/moon_warp_clementine_750nm_basemap.htm) tiles). See the program help file for further information.  
+LTVT can also display the texture files that come with many other Moon mapping applications, such as the [Virtual Moon Atlas](http://the-moon.us/wiki/Virtual%20Moon%20Atlas), and one of the texture buttons can be set to display simple cylindrical reference maps covering less than the whole Moon (such as the USGS [Warped Clementine](http://webgis.wr.usgs.gov/pigwad/down/moon_warp_clementine_750nm_basemap.htm) tiles). See the program help file for further information.  
 
-For some custom textures, that have been uploaded to the present website, including a grayscale rendition of the [Kaguya global DEM](Digital%20Topography.html), an some texture files produced by the newer [Lunar Reconnaissance Orbiter Cameras](http://lroc.sese.asu.edu/), see [Additional Textures](Additional%20Textures.html).  
+For some custom textures, that have been uploaded to the present website, including a grayscale rendition of the [Kaguya global DEM](Digital%20Topography), and some texture files produced by the newer [Lunar Reconnaissance Orbiter Cameras](http://lroc.sese.asu.edu/), see [Additional Textures](Additional%20Textures).  
 
 * * *
 
