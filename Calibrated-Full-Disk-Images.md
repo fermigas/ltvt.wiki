@@ -1,14 +1,9 @@
 
-# Table of Contents
+Calibrated Full Disk Images [Calibrated Full Disk Images](#Calibrated Full Disk Images) Description [Description](#Calibrated Full Disk Images-Description) Procedure [Procedure](#Calibrated Full Disk Images-Procedure)
 
-Calibrated Full Disk Images[Calibrated Full Disk Images](#Calibrated Full Disk Images)
-Description[Description](#Calibrated Full Disk Images-Description)
+[Henrik Bondo's Evening Atlas](#Calibrated Full Disk Images-Henrik Bondo's Evening Atlas)
 
-<div style="margin-left: 2em;">[Procedure](#Calibrated Full Disk Images-Procedure)</div>
-
-<div style="margin-left: 2em;">[Henrik Bondo's Evening Atlas](#Calibrated Full Disk Images-Henrik Bondo's Evening Atlas)</div>
-
-<div style="margin-left: 2em;">[Supplemental Images](#Calibrated Full Disk Images-Supplemental Images)</div>
+[Supplemental Images](#Calibrated Full Disk Images-Supplemental Images)
 
 <div style="margin-left: 3em;">[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)</div>
 
