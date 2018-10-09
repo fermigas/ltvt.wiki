@@ -1,21 +1,5 @@
 # Table of Contents
 
-Description[Description](LTVT%20Download#LTVT Program Download-Description)
-[Development Version](LTVT%20Download#LTVT Program Download-Development Version)
-[Revision History](LTVT%20Download#LTVT Program Download-Revision History)
-[Upgrades](LTVT%20Download#LTVT Program Download-Upgrades)
-[Latest Release Files](#LTVT Program Download-Latest Release Files)
-[Newest](#LTVT Program Download-Latest Release Files-Newest)
-[Older](#LTVT Program Download-Latest Release Files-Older)
-["Full" Download](#LTVT Program Download-Latest Release Files-"Full" Download)
-[Source Code](#LTVT Program Download-Source Code)
-[Download Archive](#LTVT Program Download-Download Archive)
-[Special Versions](#LTVT Program Download-Special Versions)
-[Instruction Manuals](#LTVT Program Download-Instruction Manuals)
-[Additional Resources](#LTVT Program Download-Additional Resources)
-
-
-
 ## <a name="LTVT Program Download-Description"></a>Description
 
 LTVT is _not_ a "self-installing" program, yet it is an easy to install program. It consists of a number of separate components which the user is free to place in whatever folders they want on their computer system. The only files that need to be in the same folder are the current program executable and help file.  
