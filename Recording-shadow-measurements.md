@@ -16,11 +16,9 @@ At the time of the shadow photo, the spacecraft was positioned to the north and 
 
 *   ![Moltke_LO-V-075H_shadow_annotated.JPG](https://raw.githubusercontent.com/wiki/fermigas/ltvt/files/Moltke_LO-V-075H_shadow_annotated.JPG?v=4&s=50)
 
-<img src="https://raw.githubusercontent.com/wiki/fermigas/ltvt/files/Moltke_LO-V-075H_shadow_annotated.JPG" width="200" height="200">
-
 The LTVT shadow measurement tool corrects for this perspective effect by projecting the shadow points out to a sphere at the same lunar radius as the crater rim:  
 
-*   ![Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG?size=64](files/Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG)
+*   ![Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG](files/Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG)
 
 ### <a name="Recording shadow measurements-Example-Profiles recorded"></a>Profiles recorded
 
@@ -38,11 +36,11 @@ Plotting with the [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html)
 
 Profile of northern interior points and prediction of shadow as it would appear in plan view:  
 
-*   [![external image Moltke_LO-V-075H_profile_north.JPG?size=64](files/external-f1d82d751e7706922539a51d85a04cbdhttp://ltvt.wikispaces.com/file/thumbnail/Moltke_LO-V-075H_profile_north.JPG?size=64 "external image Moltke_LO-V-075H_profile_north.JPG?size=64")](http://ltvt.wikispaces.com/file/detail/Moltke_LO-V-075H_profile_north.JPG)
+*   ![Moltke_LO-V-075H_profile_north.JPG](files/Moltke_LO-V-075H_profile_north.JPG)
 
 Profile of southern interior points and prediction of shadow as it would appear in plan view:  
 
-*   [![external image Moltke_LO-V-075H_profile_south.JPG?size=64](files/external-a23d63c8292232ea4627697db11ac903http://ltvt.wikispaces.com/file/thumbnail/Moltke_LO-V-075H_profile_south.JPG?size=64 "external image Moltke_LO-V-075H_profile_south.JPG?size=64")](http://ltvt.wikispaces.com/file/detail/Moltke_LO-V-075H_profile_south.JPG)
+*   ![external image Moltke_LO-V-075H_profile_south.JPG](files/Moltke_LO-V-075H_profile_south.JPG)
 
 * * *
 
