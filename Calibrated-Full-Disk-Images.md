@@ -1,49 +1,4 @@
 
-# Table of Contents
-
-<div style="margin-left: 1em;">[Calibrated Full Disk Images](#Calibrated%20Full%20Disk%20Images)</div>
-
-<div style="margin-left: 2em;">[Description](#Calibrated%20Full%20Disk%20Images-Description)</div>
-
-<div style="margin-left: 2em;">[Procedure](#Calibrated%20Full%20Disk%20Images-Procedure)</div>
-
-<div style="margin-left: 2em;">[Henrik Bondo's Evening Atlas](#Calibrated%20Full%20Disk%20Images-Henrik Bondo's Evening Atlas)</div>
-
-<div style="margin-left: 2em;">[Supplemental Images](#Calibrated%20Full%20Disk%20Images-Supplemental%20Images)</div>
-
-<div style="margin-left: 3em;">[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)</div>
-
-<div style="margin-left: 3em;">[Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)</div>
-
-<div style="margin-left: 3em;">[Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)</div>
-
-<div style="margin-left: 3em;">[Set 4](#Calibrated Full Disk Images-Supplemental Images-Set 4)</div>
-
-<div style="margin-left: 3em;">[Set 5](#Calibrated Full Disk Images-Supplemental Images-Set 5)</div>
-
-<div style="margin-left: 3em;">[Set 6](#Calibrated Full Disk Images-Supplemental Images-Set 6)</div>
-
-<div style="margin-left: 3em;">[Set 7](#Calibrated Full Disk Images-Supplemental Images-Set 7)</div>
-
-<div style="margin-left: 3em;">[Set 8](#Calibrated Full Disk Images-Supplemental Images-Set 8)</div>
-
-<div style="margin-left: 3em;">[Set 9](#Calibrated Full Disk Images-Supplemental Images-Set 9)</div>
-
-<div style="margin-left: 3em;">[Set 10](#Calibrated Full Disk Images-Supplemental Images-Set 10)</div>
-
-<div style="margin-left: 3em;">[Set 11](#Calibrated Full Disk Images-Supplemental Images-Set 11)</div>
-
-<div style="margin-left: 3em;">[Set 12](#Calibrated Full Disk Images-Supplemental Images-Set 12)</div>
-
-<div style="margin-left: 3em;">[Set 13](#Calibrated Full Disk Images-Supplemental Images-Set 13)</div>
-
-<div style="margin-left: 3em;">[Set 14](#Calibrated Full Disk Images-Supplemental Images-Set 14)</div>
-
-<div style="margin-left: 2em;">[Consolidated List](#Calibrated Full Disk Images-Consolidated List)</div>
-
-<div style="margin-left: 2em;">[Observing Locations](#Calibrated Full Disk Images-Observing Locations)</div>
-
-
 ## <a name="Calibrated Full Disk Images-Description"></a>Description
 
 This page provides LTVT calibration data and URL's for images of the Moon's full disk at various phases.  
