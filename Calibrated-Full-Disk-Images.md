@@ -9,11 +9,11 @@ This page provides LTVT calibration data and URL's for images of the Moon's full
 *   Note: In addition to the visual overview of [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas.html), a clickable index to _all_ the images mentioned below is available on a [separate page](Calibrated%20Full%20Disk%20Images%20Index.html). They are ordered by phase in the lunar illumination cycle, and key image parameters are listed.
 
 Calibrated Full Disk Images [Calibrated Full Disk Images]
-(#Calibrated Full Disk Images) 
-Description [Description](#Calibrated Full Disk Images-Description) 
-Procedure [Procedure](#Calibrated Full Disk Images-Procedure)
-[Henrik Bondo's Evening Atlas](#Calibrated Full Disk Images-Henrik Bondo's Evening Atlas)
-[Supplemental Images](#Calibrated Full Disk Images-Supplemental Images)
+(Calibrated-Full-Disk-Images#Calibrated Full Disk Images) 
+Description [Description](Calibrated-Full-Disk-Images#Calibrated Full Disk Images-Description) 
+Procedure [Procedure](Calibrated-Full-Disk-Images#Calibrated Full Disk Images-Procedure)
+[Henrik Bondo's Evening Atlas](Calibrated-Full-Disk-Images#Calibrated Full Disk Images-Henrik Bondo's Evening Atlas)
+[Supplemental Images](Calibrated-Full-Disk-Images#Calibrated Full Disk Images-Supplemental Images)
 [Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)
 [Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)
 [Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)
