@@ -12,7 +12,7 @@ _<span style="color: #ff0000;">Note: if you are interested in using LTVT primari
 
 ## <a name="LTVT Program Download-Development Version"></a>Development Version
 
-The development version builds on the most recent release (LTVT_v0_21_4.exe), correcting errors and adding new features. To run the development version, simply download this file and double-click on it instead of the current executable in your LTVT folder (the older executable can be deleted, but does not need to be). LTVT_v0_21_5x.exe adds, for each IAU-named dot, [a link](Additional%20Information%20about%20Nearest%20Dot.html) to the related IAU Gazetteer web page, and also a new [script-reading](LTVT%20scripts.html) capability that can be used to automate operations:  
+The development version builds on the most recent release (LTVT_v0_21_4.exe), correcting errors and adding new features. To run the development version, simply download this file and double-click on it instead of the current executable in your LTVT folder (the older executable can be deleted, but does not need to be). LTVT_v0_21_5x.exe adds, for each IAU-named dot, [a link](Additional%20Information%20about%20Nearest%20Dot) to the related IAU Gazetteer web page, and also a new [script-reading](LTVT%20scripts) capability that can be used to automate operations:  
 
 *   [LTVT_v0_21_5x.exe](files/LTVT_v0_21_5x.exe) -- program executable for Windows PC's _(1240 KB; <span style="color: #ff0000;">rev. 18 Jul 2011</span>)_
 
