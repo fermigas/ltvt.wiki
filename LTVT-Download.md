@@ -1,32 +1,20 @@
 # Table of Contents
 
 [Description](LTVT%20Download#LTVT Program Download-Description)
-
 [Development Version](LTVT%20Download#LTVT Program Download-Development Version)
-
 [Revision History](LTVT%20Download#LTVT Program Download-Revision History)
-
 [Upgrades](LTVT%20Download#LTVT Program Download-Upgrades)
+[Latest Release Files](#LTVT Program Download-Latest Release Files)
+[Newest](#LTVT Program Download-Latest Release Files-Newest)
+[Older](#LTVT Program Download-Latest Release Files-Older)
+["Full" Download](#LTVT Program Download-Latest Release Files-"Full" Download)
+[Source Code](#LTVT Program Download-Source Code)
+[Download Archive](#LTVT Program Download-Download Archive)
+[Special Versions](#LTVT Program Download-Special Versions)
+[Instruction Manuals](#LTVT Program Download-Instruction Manuals)
+[Additional Resources](#LTVT Program Download-Additional Resources)
 
-<div style="margin-left: 2em;">[Latest Release Files](#LTVT Program Download-Latest Release Files)</div>
 
-<div style="margin-left: 3em;">[Newest](#LTVT Program Download-Latest Release Files-Newest)</div>
-
-<div style="margin-left: 3em;">[Older](#LTVT Program Download-Latest Release Files-Older)</div>
-
-<div style="margin-left: 3em;">["Full" Download](#LTVT Program Download-Latest Release Files-"Full" Download)</div>
-
-<div style="margin-left: 2em;">[Source Code](#LTVT Program Download-Source Code)</div>
-
-<div style="margin-left: 2em;">[Download Archive](#LTVT Program Download-Download Archive)</div>
-
-<div style="margin-left: 2em;">[Special Versions](#LTVT Program Download-Special Versions)</div>
-
-<div style="margin-left: 2em;">[Instruction Manuals](#LTVT Program Download-Instruction Manuals)</div>
-
-<div style="margin-left: 2em;">[Additional Resources](#LTVT Program Download-Additional Resources)</div>
-
-</div>
 
 ## <a name="LTVT Program Download-Description"></a>Description
 
