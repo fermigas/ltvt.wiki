@@ -18,7 +18,7 @@ At the time of the shadow photo, the spacecraft was positioned to the north and 
 
 The LTVT shadow measurement tool corrects for this perspective effect by projecting the shadow points out to a sphere at the same lunar radius as the crater rim:  
 
-*   [![external image Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG?size=64](files/external-c17ccf6589e4aba1e7bcd8f5a27b239efiles/Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG?size=64 "external image Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG?size=64")](files/Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG)
+*   ![Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG?size=64](files/Moltke_LO-V-075H_LTVT_Shadow_measurements_annotated.JPG)
 
 ### <a name="Recording shadow measurements-Example-Profiles recorded"></a>Profiles recorded
 
