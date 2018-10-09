@@ -2,7 +2,6 @@
 
 * * *
 
-
 ## <a name="The Main Screen-Description"></a>Description
 
 The main screen is the window through which the user interacts with LTVT (including the possibility of invoking a variety of menus and sub-programs) and views the results.  
@@ -11,7 +10,7 @@ The main screen is the window through which the user interacts with LTVT (includ
 
 ![LTVT_Main_Screen-annotated_large.JPG](files/LTVT_Main_Screen-annotated_large.JPG "LTVT_Main_Screen-annotated_large.JPG")  
 
-*   <span style="COLOR: #ff0000">**1**</span> : Menus -- [Files Menu](Files%20Menu), [Tools Menu](Tools%20Menu.html), [Help Menu](Help%20Menu)
+*   <span style="COLOR: #ff0000">**1**</span> : Menus -- [Files Menu](Files%20Menu), [Tools Menu](Tools%20Menu), [Help Menu](Help%20Menu)
 *   <span style="COLOR: #ff0000">**2**</span> : [Time](Setting%20Time) and [observer location](Changing%20Observer%20Location) inputs
 *   <span style="COLOR: #ff0000">**3**</span> : Image output window
 *   <span style="COLOR: #ff0000">**4**</span> : [Geometry inputs and outputs](Geometry%20input-outputs)
