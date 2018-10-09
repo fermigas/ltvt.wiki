@@ -1,4 +1,4 @@
-[Image Resource](Image%20Resources.html)..  
+[Image Resource](Image%20Resources)..  
 
 
 ## <a name="Apollo Images-Description"></a>Description
