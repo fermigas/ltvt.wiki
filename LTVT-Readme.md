@@ -1,3 +1,16 @@
+## October 9, 2018:
+## THE CONTENTS OF THIS FILE ARE NOT UP TO DATE
+### This is provided only to maintain continuity with the text of this
+github wiki.  
+
+The links below likely do not work and you should not contact anyone
+named below for help, support or anything else under the moon with
+any expectations whatsoever.  They've given enormously, now it's up
+to use to take the baton the next few miles.  
+
+
+Original begins here, sans redactions:
+
 ---------------------------------------------------------------------------
 Lunar Terminator Visualization Tool Distribution Folder (Rev. June 7, 2008)
 ---------------------------------------------------------------------------
@@ -158,7 +171,5 @@ The display windows look best with the "Windows Classic" Desktop Theme.
 It runs only on Windows PC's.
 
 -------------------------------------------------------------------------
-
-Please send your comments and questions to:  jimmosher@yahoo.com
 
 -------------------------------------------------------------------------
