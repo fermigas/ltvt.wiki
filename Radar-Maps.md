@@ -10,9 +10,9 @@ A [recent LPOD](https://www2.lpod.org/wiki/July_4,_2009) describes an S-band rad
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Combined Image"></a>Combined Image
 
-Reduced size versions of the image panes were constructed by Chuck Wood and are available on _[the-Moon Wiki](http://the-moon.us/Cornell-Smithsonian+Radar+Mosaic)_. For the benefit of those wishing to explore this image with LTVT, the panes have been combined into a single image at the reduced resolution, and remapped into an orthographic projection (the view that would be seen by a distant observer looking down on the Moon's south pole).  
+Reduced size versions of the image panes were constructed by Chuck Wood and are available on _[the-Moon Wiki](http://the-moon.us/Cornell-Smithsonian_Radar_Mosaic)_. For the benefit of those wishing to explore this image with LTVT, the panes have been combined into a single image at the reduced resolution, and remapped into an orthographic projection (the view that would be seen by a distant observer looking down on the Moon's south pole).  
 
-That combined image has been uploaded to the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-4196) and can be seen here (original data courtesy Cornell University/Smithsonian Institution, further processed by Chuck Wood):  
+That combined image has been uploaded to the [LPOD Photo Gallery](http://www2.lpod.org/coppermine/displayimage.php?pos=-4196) and can be seen here (original data courtesy Cornell University/Smithsonian Institution, further processed by Chuck Wood):  
 
 [![external image normal_SPole_20m_radar_mosaic_orthographic_projection.jpg](http://www.lpod.org/coppermine/albums/userpics/normal_SPole_20m_radar_mosaic_orthographic_projection.jpg "external image normal_SPole_20m_radar_mosaic_orthographic_projection.jpg")](http://www.lpod.org/coppermine/albums/userpics/SPole_20m_radar_mosaic_orthographic_projection.jpg) _<-- click for full-sized image_  
 
