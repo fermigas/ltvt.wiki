@@ -1,12 +1,12 @@
 # Table of Contents
 
-[Description](#LTVT Program Download-Description)
+[Description](LTVT%20Download#LTVT Program Download-Description)
 
-[Development Version](#LTVT Program Download-Development Version)
+[Development Version](LTVT%20Download#LTVT Program Download-Development Version)
 
-[Revision History](#LTVT Program Download-Revision History)
+[Revision History](LTVT%20Download#LTVT Program Download-Revision History)
 
-[Upgrades](#LTVT Program Download-Upgrades)
+[Upgrades](LTVT%20Download#LTVT Program Download-Upgrades)
 
 <div style="margin-left: 2em;">[Latest Release Files](#LTVT Program Download-Latest Release Files)</div>
 
