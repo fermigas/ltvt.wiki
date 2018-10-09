@@ -8,7 +8,7 @@ Using the provided calibration data and list of URL's pointing to the locations 
 
 1.  Download and unzip the Calibration Data (below) and read the further directions it contains.
 2.  Download the URL List (below).
-3.  The URL List can be used by the [LTVT Image Grabber](Image%20Grabber.html) utility to place local copies of each referenced image in any desired folder on your hard drive.
+3.  The URL List can be used by the [LTVT Image Grabber](Image%20Grabber) utility to place local copies of each referenced image in any desired folder on your hard drive.
 4.  Alternatively the [LTVT Image Grabber](Image%20Grabber) can use both the Calibration Data File and the URL list to download just those images for which calibration data can be found, and automatically generate a new calibration file pointing to the location of the downloaded copies on the local hard drive.
 5.  Either way, a number of the CLA plates are in *.TIF format, and thse need to be converted to *.JPG or *.BMP format in order to make them readable by LTVT. Follow the directions in the Calibration Data zipped file.
 6.  If necessary, manually edit _CLA_calibrations.txt_ so the image paths and file names match the actual paths and file names you have selected. If you choose the same image format as that specified in the Calibration Data file, then this should not be necessary if you use the second _[Image Grabber](Image%20Grabber%20-%20Cal%20Data%20Mode)_ option.
