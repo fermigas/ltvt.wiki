@@ -24,7 +24,7 @@ The program can also read a completely arbitrary profile from a disk file. In th
 
 ## <a name="Crater Shadows Simulator-Typical Shadow Shapes"></a>Typical Shadow Shapes
 
-The following figure shows the subtle, and sometimes no so subtle, differences in the expected shadow patterns for the simple mathematical shapes available in the Simulator when illuminated at the same [sun angle](http://the-moon.us/wiki/sun%20angle). The exact results (and the results for the different shapes compare) will depend on the assumed Depth/Diameter ratio.  
+The following figure shows the subtle, and sometimes no so subtle, differences in the expected shadow patterns for the simple mathematical shapes available in the Simulator when illuminated at the same [sun angle](http://the-moon.us/wiki/Sun_Angle). The exact results (and the results for the different shapes compare) will depend on the assumed Depth/Diameter ratio.  
 
 ![Shadow_Shape_Comparison.GIF](files/Shadow_Shape_Comparison.GIF "Shadow_Shape_Comparison.GIF")  
 
