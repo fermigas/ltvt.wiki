@@ -6,7 +6,7 @@ Those who have not used LTVT before, and wish to download all the files required
 
 To [update](LTVT%20Download#Upgrades) an existing installation, one needs only to scan the lists below, and replace the few files of interest that have been modified since your last download.  
 
-_<span style="color: #ff0000;">Note: if you are interested in using LTVT primarily for generating digital simulations of the Moon's appearance at a particular date and time see these "How To" [download recommendations](Making%20DEM%20Simulations.html) for getting started.</span>_  
+_<span style="color: #ff0000;">Note: if you are interested in using LTVT primarily for generating digital simulations of the Moon's appearance at a particular date and time see these "How To" [download recommendations](Making%20DEM%20Simulations) for getting started.</span>_  
 
 <a name="DevelopmentVersion"></a>  
 
