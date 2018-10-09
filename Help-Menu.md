@@ -1,26 +1,8 @@
-<div class="wiki" id="content_view" style="display: block;">[LTVT function details](LTVT%20function%20details.html).. [Main Screen](Main%20Screen.html)..  
-
-* * *
-
 # <a name="Help Menu"></a>Help Menu
-
-<div id="toc">
-
-# Table of Contents
-
-<div style="margin-left: 1em;">[Help Menu](#Help Menu)</div>
-
-<div style="margin-left: 2em;">[Description](#Help Menu-Description)</div>
-
-<div style="margin-left: 2em;">[Details](#Help Menu-Details)</div>
-
-<div style="margin-left: 2em;">[Problems Opening Help File](#Help Menu-Problems Opening Help File)</div>
-
-</div>
 
 ## <a name="Help Menu-Description"></a>Description
 
-The Help Menu at the top of the Main Screen provides one of several ways to access the compiled help file available on the [LTVT download](LTVT%20download.html) page. The compiled Help File always contains the latest and most complete information about the program and its operation.  
+The Help Menu at the top of the Main Screen provides one of several ways to access the compiled help file available on the [LTVT download](LTVT%20download) page. The compiled Help File always contains the latest and most complete information about the program and its operation.  
 
 ## <a name="Help Menu-Details"></a>Details
 
@@ -37,7 +19,7 @@ The Help Menu at the top of the Main Screen provides one of several ways to acce
 ## <a name="Help Menu-Problems Opening Help File"></a>Problems Opening Help File
 
 *   Some users have reported that the Help File refuses to open. In each case this problem could be traced to their system/anti-virus software.
-*   It seems this problem can usually be avoided by double-clicking on **LTVT_UserGuide.chm** and telling the system/anti-virus software the file is "known" to you, and that in the future you want to open it without an intermediate dialog. As explained in more detail in the [ReadMe.txt](http://ltvt.wikispaces.com/file/view/LTVT_ReadMe.txt) file, you will typically see a "Security Warning" window in which you want to look for a check box entitled something like "Always ask before opening this file". If you see such a box, you want to **_uncheck_** it, and then proceed to open the file.
+*   It seems this problem can usually be avoided by double-clicking on **LTVT_UserGuide.chm** and telling the system/anti-virus software the file is "known" to you, and that in the future you want to open it without an intermediate dialog. As explained in more detail in the [ReadMe.txt](LTVT ReadMe) file, you will typically see a "Security Warning" window in which you want to look for a check box entitled something like "Always ask before opening this file". If you see such a box, you want to **_uncheck_** it, and then proceed to open the file.
 
 * * *
 
