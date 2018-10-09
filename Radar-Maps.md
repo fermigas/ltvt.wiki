@@ -1,12 +1,12 @@
 ## <a name="Radar Maps-Description"></a>Description
 
-Earth-based radar can be used in several modes to map the Moon. They have the advantage that since the signals can originate at higher lunar latitudes than the Sun ever reaches, the radar waves can (when the [librations](http://the-moon.us/librations) are favorable) penetrate into, and return information about, areas that are permanently shaded from the Sun.  
+Earth-based radar can be used in several modes to map the Moon. They have the advantage that since the signals can originate at higher lunar latitudes than the Sun ever reaches, the radar waves can (when the [librations](https://the-moon.us/wiki/Librations) are favorable) penetrate into, and return information about, areas that are permanently shaded from the Sun.  
 
 Unlike most Earth-based images, the origin of the radar echoes returned from the Moon is determined mathematically based on their delay (= distance) and Doppler shift (= velocity, produced by the Moon's slow wobble due to libration). The data placed in that way are synthesized into photo-like maps in various projections (for example, an overhead polar map can be produced even though the data is obtained from Earth). If only one receiving dish is used, the signals are typically assumed to arise from a spherical, constant radius surface. Two receiving dishes can be used interferometrically to extract information about the heights of the reflection points above or below the reference surface, giving a three-dimensional topographic mapping.  
 
 ## <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic"></a>Cornell-Smithsonian Radar Mosaic
 
-A [recent LPOD](http://lpod.the-moon.us/July+4,+2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
+A [recent LPOD](https://www2.lpod.org/wiki/July+4,+2009) describes an S-band radar image produced by Cornell/Smithsonian scientists based on data collected in 2005\. The original is said to resolve features as small as 20 m.  
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Combined Image"></a>Combined Image
 
