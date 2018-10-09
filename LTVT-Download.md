@@ -1,5 +1,3 @@
-# Table of Contents
-
 ## <a name="LTVT Program Download-Description"></a>Description
 
 LTVT is _not_ a "self-installing" program, yet it is an easy to install program. It consists of a number of separate components which the user is free to place in whatever folders they want on their computer system. The only files that need to be in the same folder are the current program executable and help file.  
