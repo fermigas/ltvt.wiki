@@ -1,34 +1,59 @@
+# <a name="Calibrated Full Disk Images"></a>Calibrated Full Disk Images
+
+<div id="toc">
+
+# Table of Contents
+
+<div style="margin-left: 1em;">[Calibrated Full Disk Images](#Calibrated%20Full%20Disk%20Images)</div>
+
+<div style="margin-left: 2em;">[Description](#Calibrated%20Full%20Disk%20Images-Description)</div>
+
+<div style="margin-left: 2em;">[Procedure](#Calibrated%20Full%20Disk%20Images-Procedure)</div>
+
+<div style="margin-left: 2em;">[Henrik Bondo's Evening Atlas](#Calibrated%20Full%20Disk%20Images-Henrik Bondo's Evening Atlas)</div>
+
+<div style="margin-left: 2em;">[Supplemental Images](#Calibrated%20Full%20Disk%20Images-Supplemental%20Images)</div>
+
+<div style="margin-left: 3em;">[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)</div>
+
+<div style="margin-left: 3em;">[Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)</div>
+
+<div style="margin-left: 3em;">[Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)</div>
+
+<div style="margin-left: 3em;">[Set 4](#Calibrated Full Disk Images-Supplemental Images-Set 4)</div>
+
+<div style="margin-left: 3em;">[Set 5](#Calibrated Full Disk Images-Supplemental Images-Set 5)</div>
+
+<div style="margin-left: 3em;">[Set 6](#Calibrated Full Disk Images-Supplemental Images-Set 6)</div>
+
+<div style="margin-left: 3em;">[Set 7](#Calibrated Full Disk Images-Supplemental Images-Set 7)</div>
+
+<div style="margin-left: 3em;">[Set 8](#Calibrated Full Disk Images-Supplemental Images-Set 8)</div>
+
+<div style="margin-left: 3em;">[Set 9](#Calibrated Full Disk Images-Supplemental Images-Set 9)</div>
+
+<div style="margin-left: 3em;">[Set 10](#Calibrated Full Disk Images-Supplemental Images-Set 10)</div>
+
+<div style="margin-left: 3em;">[Set 11](#Calibrated Full Disk Images-Supplemental Images-Set 11)</div>
+
+<div style="margin-left: 3em;">[Set 12](#Calibrated Full Disk Images-Supplemental Images-Set 12)</div>
+
+<div style="margin-left: 3em;">[Set 13](#Calibrated Full Disk Images-Supplemental Images-Set 13)</div>
+
+<div style="margin-left: 3em;">[Set 14](#Calibrated Full Disk Images-Supplemental Images-Set 14)</div>
+
+<div style="margin-left: 2em;">[Consolidated List](#Calibrated Full Disk Images-Consolidated List)</div>
+
+<div style="margin-left: 2em;">[Observing Locations](#Calibrated Full Disk Images-Observing Locations)</div>
+
+</div>
+
 
 ## <a name="Calibrated Full Disk Images-Description"></a>Description
-
-
-
 
 This page provides LTVT calibration data and URL's for images of the Moon's full disk at various phases.  
 
 *   Note: In addition to the visual overview of [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas), a clickable index to _all_ the images mentioned below is available on a [separate page](Calibrated%20Full%20Disk%20Images%20Index). They are ordered by phase in the lunar illumination cycle, and key image parameters are listed.  
-[Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images) 
-[Description](Calibrated%20Full%20Disk%20Images-Description) 
-[Procedure](#Calibrated%20Full%20Disk%20Images-Procedure)
-[Henrik Bondo's Evening Atlas](#Calibrated%20Full%20Disk%20Images-Henrik%20Bondo's%20Evening%20Atlas)
-[Supplemental Images](Calibrated-Full-Disk-Images#Calibrated Full Disk Images-Supplemental Images)
-[Set 1](#Calibrated Full Disk Images-Supplemental Images-Set 1)
-[Set 2](#Calibrated Full Disk Images-Supplemental Images-Set 2)
-[Set 3](#Calibrated Full Disk Images-Supplemental Images-Set 3)
-[Set 4](#Calibrated Full Disk Images-Supplemental Images-Set 4)
-[Set 5](#Calibrated Full Disk Images-Supplemental Images-Set 5)
-[Set 6](#Calibrated Full Disk Images-Supplemental Images-Set 6)
-[Set 7](#Calibrated Full Disk Images-Supplemental Images-Set 7)
-[Set 8](#Calibrated Full Disk Images-Supplemental Images-Set 8)
-[Set 9](#Calibrated Full Disk Images-Supplemental Images-Set 9)
-[Set 10](#Calibrated Full Disk Images-Supplemental Images-Set 10)
-[Set 11](#Calibrated Full Disk Images-Supplemental Images-Set 11)
-[Set 12](#Calibrated Full Disk Images-Supplemental Images-Set 12)
-[Set 13](#Calibrated Full Disk Images-Supplemental Images-Set 13)
-[Set 14](#Calibrated Full Disk Images-Supplemental Images-Set 14)
-[Consolidated List](#Calibrated Full Disk Images-Consolidated List)
-[Observing Locations](#Calibrated Full Disk Images-Observing Locations)
-
 
 ## <a name="Calibrated Full Disk Images-Procedure"></a>Procedure
 
