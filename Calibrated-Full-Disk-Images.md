@@ -1,6 +1,3 @@
-# <a name="Calibrated Full Disk Images"></a>Calibrated Full Disk Images
-
-<div id="toc">
 
 # Table of Contents
 
@@ -45,8 +42,6 @@
 <div style="margin-left: 2em;">[Consolidated List](#Calibrated Full Disk Images-Consolidated List)</div>
 
 <div style="margin-left: 2em;">[Observing Locations](#Calibrated Full Disk Images-Observing Locations)</div>
-
-</div>
 
 
 ## <a name="Calibrated Full Disk Images-Description"></a>Description
