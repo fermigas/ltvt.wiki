@@ -5,64 +5,13 @@ The purpose of this page is to bring together Galileo's surviving observations o
 Frequent reference will be made to certain images published by and thought to have been drawn by Galileo. Particular emphasis is placed on a set of wash drawings appearing in a copy of the January 7, 1610 letter in which Galileo first announced his discovery of the moons accompanying Jupiter, on the engravings appearing in various editions of his book <cite class="Foreign">Sidereus Nuncius</cite> (first printed in Venice in mid-March 1610), on a sheet of wash drawings bound with Galileo's handwritten manuscript copy of <cite class="Foreign">Sidereus Nuncius</cite> at the National Library in Florence (BNCF), and on a brief series of perspective sketches of lunar features appearing on an undated sheet of calculations (also preserved at the BNCF). In the following we will show reduced size images of each of these with numbers assigned for identification. You may open the full-size original images on which these were based by clicking on the links in the following table. The selected image(s) should open in a new window from the host site (IMSS or BNCF). To the best of our knowledge, high resolution versions of the images in the recently discovered hand-illustrated possible printer's proof of **<cite class="Foreign">Sidereus Nuncius</cite>** are not yet available.
 
 ### Links to High-Resolution Originals
+| | | | |
+|---|---|---|---|
+|Jan. 7, 1610 Letter (IMSS)|![L1 - L3](files/GalileosMoonDrawingsFiles/10-274-1.jpg)|![C1 - C4 & L4](files/GalileosMoonDrawingsFiles/10-275-1.jpg)|![L5](files/GalileosMoonDrawingsFiles/10-276-1.jpg)|
+|Engravings (IMSS, Venice ed.)|![E1](files/GalileosMoonDrawingsFiles/03-63.jpg|![E2 & E4](files/GalileosMoonDrawingsFiles/03-66.jpg)|![E3 & E4](files/GalileosMoonDrawingsFiles/03-67.jpg)|
+|Wash Drawings (BNCF)|[F1 - F6](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2328%23r|[F7](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2329%23v)|
+|Perspective Sketches (IMSS)|[M1 - M5](http://moro.imss.fi.it/lettura/LetturaWEB.DLL?VOL=3&VOLPAG=950)|
 
-<table border="1" cellpadding="3%">
-
-<tbody>
-
-<tr>
-
-<td>Jan. 7, 1610 Letter (IMSS)</td>
-
-<td>![L1 - L3](files/GalileosMoonDrawingsFiles/10-274-1.jpg)</td>
-
-<td>![C1 - C4 & L4](files/GalileosMoonDrawingsFiles/10-275-1.jpg)</td>
-
-<td>![L5](files/GalileosMoonDrawingsFiles/10-276-1.jpg)</td>
-
-</tr>
-
-<tr>
-
-<td>Engravings (IMSS, Venice ed.)</td>
-
-<td>[E1](files/GalileosMoonDrawingsFiles/03-63.jpg "Open engraving E1 from IMSS in a new window")</td>
-
-<td>[E2 & E4](files/GalileosMoonDrawingsFiles/PARAM=03-66.jpg "Open engraving E2 & E4 from IMSS in a new window")</td>
-
-<td>[E3 & E4](files/GalileosMoonDrawingsFiles/03-67.jpg "Open engraving E2 & E4 from IMSS in a new window")</td>
-
-</tr>
-
-<tr>
-
-<td>Wash Drawings (BNCF)</td>
-
-<td>[F1 - F6](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2328%23r "Open drawings F1-F6 from BNCF in a new window")</td>
-
-<td>[F7](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2329%23v "Open drawing F7 from BNCF in a new window")</td>
-
-<td> </td>
-
-</tr>
-
-<tr>
-
-<td>Perspective Sketches (IMSS)</td>
-
-<td>[M1 - M5](http://moro.imss.fi.it/lettura/LetturaWEB.DLL?VOL=3&VOLPAG=950 "Open drawings M1 - M5 from IMSS in a new window")</td>
-
-<td> </td>
-
-<td> </td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
 
 For the engravings published in <cite class="Foreign">Sidereus Nuncius</cite> the links will direct you to the copies appearing in the IMSS's electronic version of the National Edition of Galileo's works, which are presumably photographs of the versions appearing in one of the first copies printed in Venice. Because printing quality is never perfect, the appearance of these plates varies slightly from copy to copy; and greatly in later editions, such as those later published (probably without authorization) in Frankfurt and London. Several places where you can view other copies of <cite class="Foreign">Sidereus Nuncius</cite> over the internet are indicated on our [Additional Information](Additional_Info.htm "Go to Additional Information Page") and [Accessing Manuscripts](Accessing_Manuscripts.htm "Go to Accessing Manuscripts Page") pages. Several of the other versions are as good as the IMSS copies linked to above. They also show more clearly how the images were placed on the printed page, something that is not obvious from the electronic transcription at the IMSS.
 
