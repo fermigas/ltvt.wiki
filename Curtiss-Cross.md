@@ -250,31 +250,31 @@ Here are the images with an LTVT Zoom of 20.
 
 <tr>
 
-<td>CLA Plate E14  
+<td>CLA_Plate_E14  
 </td>
 
-<td>CLA Plate E17  
+<td>CLA_Plate_E17  
 </td>
 
-<td>LO-IV-120H  
+<td>__LO_IV_120H_  
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM-76</a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">____LM_76____</a> 
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC-76</a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">___LAC_76____</a> 
 </td>
 
-<td>CLA Plate E16  
+<td>CLA_Plate_E16  
 </td>
 
 <td>Michael Theusner  
 </td>
 
-<td>CLA Plate D21  
+<td>CLA_Plate_D21  
 </td>
 
-<td>CLA Plate E19  
+<td>CLA_Plate_E19  
 </td>
 
 <td>AstronoMinsk  
