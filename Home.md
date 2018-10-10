@@ -1,6 +1,6 @@
 
-[LTVT-function-details](#LTVT-function-details)
+[LTVT-function-details](LTVT-function-details)
 
-[Downloads](#Downloads)
+[Downloads](Downloads)
 
-[LTVT Downloads](#LTVT%20Downloads)
+[LTVT Downloads](LTVT%20Downloads)
