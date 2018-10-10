@@ -14,7 +14,7 @@ Earth texture files are used for creating images of the Earth viewed from the Mo
 
 ## <a name="Earth Texture Files-Sources of Image Files"></a>Sources of Image Files
 
-*   One possible Earth texture is provided on the program [download page](LTVT%20download) and is automatically included in the full (zipped) download package. This [particular file](http://visibleearth.nasa.gov/view_rec.php?id=2433) is from the NASA [Visible Earth](http://visibleearth.nasa.gov/) website, which has many other Earth textures available, especially in the [Blue Marble](http://visibleearth.nasa.gov/view_set.php?categoryID=2363) collection.
+*   One possible Earth texture is provided on the program [download page](LTVT%20download) and is automatically included in the full (zipped) download package. This [particular file](https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57752/land_shallow_topo_2048.jpg) is from the NASA [Visible Earth](http://visibleearth.nasa.gov/) website, which has many other Earth textures available, especially in the [Blue Marble](https://visibleearth.nasa.gov/view.php?id=57752) collection.
 *   There are many other Earth textures available on the web.
 
 * * *
