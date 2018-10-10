@@ -2,15 +2,15 @@
 * * * 
 # <a name="Setting Time"></a>Setting Time
 
-<div id="toc"># Table of Contents
+# Table of Contents
 
-<div style="margin-left: 1em;">[Setting Time](Setting%20Time)</div>
+[Setting Time](#Setting%20Time)
 
-<div style="margin-left: 2em;">[Description](Setting%20Time-Description)</div>
+[Description](Setting%20Time-Description)
 
-<div style="margin-left: 2em;">[Details](#Setting Time-Details)</div>
+[Details](#Setting Time-Details)
 
-</div>
+
 
 ## <a name="Setting Time-Description"></a>Description 
 
