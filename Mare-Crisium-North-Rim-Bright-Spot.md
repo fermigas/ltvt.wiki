@@ -274,45 +274,10 @@ The following LTVT screenshots are based on overhead images returned by satellit
 
 The Clementine image was drawn using the ULCN 2005 [Warped Basemap](Clementine.html). It clearly represents a high sun angle, but the dates and times of the individual frames used to construct specific portions of the basemap are unknown.  
 
-<table class="wiki_table">
+|Clementine |AS17-M-0287 |AS17-M-0291  |LO-IV-191H|
+|-----|-----|-----|-----|
+|<a href="files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT-normal.JPG" rel="nofollow"><img src="files/external-33987e16614e09c6e3cc03dc23d0c2ee.JPG" /></a>|<a href="files/MareCrisium_NorthRim_BrightSpot_AS17-M-0291_LTVT.JPG" rel="nofollow"><img src="files/external-1c74de51c32853dae8937d4213fc3440.JPG" /></a>|<a href="files/MareCrisium_NorthRim_BrightSpot_WarpedClementine_LTVT.JPG" rel="nofollow"><img src="files/external-a765ac5e62dce48632356198af360bba.JPG" /></a>|<a href="level/MareCrisium_NorthRim_BrightSpot_LO-IV-191H_LTVT.JPG" rel="nofollow"><img src="files/external-596ab8a2eed2ac1110ccad9a811377ee.JPG" /></a>|
 
-<tbody>
-
-<tr>
-
-<td>Clementine  
-</td>
-
-<td>AS17-M-0287  
-</td>
-
-<td>AS17-M-0291  
-</td>
-
-<td>LO-IV-191H  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT-normal.JPG](files/external-33987e16614e09c6e3cc03dc23d0c2ee.JPG "external image MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT-normal.JPG")](files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT-normal.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_AS17-M-0291_LTVT.JPG](files/external-1c74de51c32853dae8937d4213fc3440.JPG "external image MareCrisium_NorthRim_BrightSpot_AS17-M-0291_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_AS17-M-0291_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_WarpedClementine_LTVT.JPG](files/external-a765ac5e62dce48632356198af360bba.JPG "external image MareCrisium_NorthRim_BrightSpot_WarpedClementine_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_WarpedClementine_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_LO-IV-191H_LTVT.JPG](files/external-596ab8a2eed2ac1110ccad9a811377ee.JPG "external image MareCrisium_NorthRim_BrightSpot_LO-IV-191H_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_LO-IV-191H_LTVT.JPG)  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
 The bright crater appears to be hidden by shadow in the Lunar Orbiter image, which is taken at a very similar sun angle to [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas) Plate C1 in the previous section. More of the shadow is visible here because of the overhead view. Since LTVT does its re-mapping assuming a constant radius spherical Moon it does not correct for these fine-scale topographic differences in perspective.  
 
