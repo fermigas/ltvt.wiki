@@ -6,7 +6,7 @@
 
 # Table of Contents
 
-[Chang'e-1 Impact](#Chang'e-1 Impact)
+[Chang'e-1 Impact](#Chang'e-1%20Impact)
 
 [Description](#description)
 
