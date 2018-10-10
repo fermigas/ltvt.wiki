@@ -285,11 +285,11 @@ The following views compare selected images to the topographic interpretation of
     <tr>
         <td>
 <a href="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG">
-<img src="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64"  /></a>
+<img src="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=32"  /></a>
 </td>
         <td>
 <a href="files/LM76_LTVT-detail-50X.JPG">
-<img src="files/LM76_LTVT-detail-50X.JPG?size=64"  /></a>
+<img src="files/LM76_LTVT-detail-50X.JPG?size=32"  /></a>
 </td>
         <td>
 <a href="files/LAC76_LTVT-detail-50X.JPG">
