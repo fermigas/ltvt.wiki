@@ -12,7 +12,7 @@
 
 [Details](Changing%20Observer%20Location#Changing%20Observer%20Location-Details)
 
-[Additional Information](Changing%20Observer%20Location#Changing%20Observer%20Location-Additional%20Information)
+[Additional Information](Changing%20Observer%20Location#additional-information)
 
 
 ## <a name="Changing Observer Location-Description"></a>Description
@@ -31,7 +31,7 @@ This form appears when you click the **Set Location** button in the [Main Screen
 
 *   4\. If the current longitude/latitude/elevation data does not correspond to a saved data set in the drop-down box, a special message will appear there. The **Add** button lets you assign a name to this data, and the new name will subsequently appear in the drop-down box. Do _not_ attempt to enter the new name in the drop-down box, as this will alter the data display before you click **Add**. Instead, simply click the **Add** button and the [New Site Name](New%20Site%20Name) input form will appear.
 
-## <a name="Changing Observer Location-Additional Information"></a>Additional Information
+## <a name="additional-information"></a>Additional Information
 
 *   For input information, the Falling Rain [World Gazetteer](http://www.fallingrain.com/world/index.html) is helpful if you know the name, but not the coordinates or elevation, of a site.
 *   A list of amateur observing locations more complete than that provided with the basic LTVT download is available on the [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images#ObservingLocations) page. It can be downloaded and substituted for the initial one, or edited at will:
