@@ -1,14 +1,5 @@
 [LTVT function details](LTVT%20function%20details).. 
 * * * 
-# <a name="Setting Time"></a>Setting Time
-
-# Table of Contents
-
-[Setting Time](Setting%20Time)
-[Description](Setting%20Time-Description)
-[Details](Setting%20Time-Details)
-
-
 
 ## <a name="Setting Time-Description"></a>Description 
 
