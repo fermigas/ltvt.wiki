@@ -250,25 +250,25 @@ Here are the images with an LTVT Zoom of 20.
 
 <tr>
 
-<td>CLA Plate E14 --------------- 
+<td>CLA Plate E14 xxxxxxxxxxxxxxx 
 </td>
 
-<td>CLA Plate E17 ---------------   
+<td>CLA Plate E17 xxxxxxxxxxxxxxx   
 </td>
 
-<td> LO IV 120H ---------------    
+<td> LO IV 120H xxxxxxxxxxxxxxx    
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM 76  --------------- </a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM 76  xxxxxxxxxxxxxxx </a> 
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC 76  --------------- </a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC 76  xxxxxxxxxxxxxxx </a> 
 </td>
 
-<td>CLA Plate E16  ---------------   
+<td>CLA Plate E16  xxxxxxxxxxxxxxx   
 </td>
 
-<td>Michael Theusner  ---------------  
+<td>Michael Theusner  xxxxxxxxxxxxxxx  
 </td>
 
 <td>CLA Plate D21  ---------------   
