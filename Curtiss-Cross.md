@@ -271,22 +271,22 @@ Here are the images with an LTVT Zoom of 20.
 <td>Michael Theusner  xxxxxxxxxxxxxxx  
 </td>
 
-<td>CLA Plate D21  ---------------   
+<td>CLA Plate D21  xxxxxxxxxxxxxxx   
 </td>
 
-<td>CLA Plate E19  ---------------   
+<td>CLA Plate E19  xxxxxxxxxxxxxxx   
 </td>
 
-<td>AstronoMinsk  ---------------  
+<td>AstronoMinsk  xxxxxxxxxxxxxxx  
 </td>
 
-<td>Dana Thompson  ---------------  
+<td>Dana Thompson  xxxxxxxxxxxxxxx  
 </td>
 
-<td>Robert Curtiss  ---------------  
+<td>Robert Curtiss  xxxxxxxxxxxxxxx  
 </td>
 
-<td>Michael Theusner  ---------------  
+<td>Michael Theusner  xxxxxxxxxxxxxxx  
 </td>
 
 </tr>
