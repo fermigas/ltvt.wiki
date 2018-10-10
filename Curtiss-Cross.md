@@ -88,22 +88,27 @@ The following images have be remapped to zero libration views with an LTVT Zoom 
 
 <tr>
 
-<td>[![external image CurtissCross_LO-IV-120H_LTVT.JPG?size=64](files/external-168d7708cbab0393b6268888f4aca2c5files/CurtissCross_LO-IV-120H_LTVT.JPG?size=64 "external image CurtissCross_LO-IV-120H_LTVT.JPG?size=64")](files/CurtissCross_LO-IV-120H_LTVT.JPG)  
+<td>
+<a href="files/CurtissCross_LO-IV-120H_LTVT.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT.JPG" width="100"  /></a>
 </td>
 
-<td>[![external image CurtissCross_CLA_E19_LTVT.JPG?size=64](files/external-f7bdc5a266a8a6321439c967312623efhttp://ltvt.wikispaces.com/file/thumbnail/CurtissCross_CLA_E19_LTVT.JPG?size=64 "external image CurtissCross_CLA_E19_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_CLA_E19_LTVT.JPG)  
+<td>
+<a href="files/CurtissCross_CLA_E19_LTVT.JPG"><img src="files/CurtissCross_CLA_E19_LTVT.JPG" width="100"  /></a>
+<td>
+
+<a href="files/CurtissCross_AstronoMinsk_LTVT.JPG"><img src="files/CurtissCross_AstronoMinsk_LTVT.JPG" width="100"  /></a>
 </td>
 
-<td>[![external image CurtissCross_AstronoMinsk_LTVT.JPG?size=64](files/external-abcf4006dd70ae5e23e0bacbff48a483http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_AstronoMinsk_LTVT.JPG?size=64 "external image CurtissCross_AstronoMinsk_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_AstronoMinsk_LTVT.JPG)  
+<td>
+<a href="files/CurtissCross_DanaThompson_LTVT.JPG"><img src="files/CurtissCross_DanaThompson_LTVT.JPG.JPG" width="100"  /></a>
 </td>
 
-<td>[![external image CurtissCross_DanaThompson_LTVT.JPG?size=64](files/external-62b5f5b69a1a5b185147145c1ca694b3http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_DanaThompson_LTVT.JPG?size=64 "external image CurtissCross_DanaThompson_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_DanaThompson_LTVT.JPG)  
+<td>
+<a href="files/CurtissCross_RobertCurtiss_LTVT.JPG"><img src="files/CurtissCross_RobertCurtiss_LTVT.JPG" width="100"  /></a>
 </td>
 
-<td>[![external image CurtissCross_RobertCurtiss_LTVT.JPG?size=64](files/external-bf9eb1f563c984e02d55d3ce3f9c9d92http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_RobertCurtiss_LTVT.JPG?size=64 "external image CurtissCross_RobertCurtiss_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_RobertCurtiss_LTVT.JPG)  
-</td>
-
-<td>[![external image CurtissCross_MichaelTheusner_LTVT.JPG?size=64](files/external-9a7e68c03de4e217e8453281c53308fehttp://ltvt.wikispaces.com/file/thumbnail/CurtissCross_MichaelTheusner_LTVT.JPG?size=64 "external image CurtissCross_MichaelTheusner_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_MichaelTheusner_LTVT.JPG)  
+<td>
+<a href="files/CurtissCross_MichaelTheusner_LTVT.JPG.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT.JPG" width="100"  /></a>
 </td>
 
 </tr>
