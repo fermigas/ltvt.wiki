@@ -282,43 +282,34 @@ Unfortunately, no good images with sunset angles between 4 and 13°, nor sunrise
 The following views compare selected images to the topographic interpretation of this region in two maps prepared for NASA by the Defense Mapping Agency: [LM-76](http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76), which incorporates Lunar Orbiter data; and the earlier [LAC-76](http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76), which was based on Earth-based observations.  
 
 <table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>[![external image CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64](files/external-c69a06b2464b509547ba5757ec77acd7http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64 "external image CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG)  
+    <tr>
+        <td>
+<a href="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG">
+<img src="files/external-c69a06b2464b509547ba5757ec77acd7http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64"  /></a>
 </td>
-
-<td>[![external image LM76_LTVT-detail-50X.JPG?size=64](files/external-549b4dabbc6ef9aa150753af9854164chttp://ltvt.wikispaces.com/file/thumbnail/LM76_LTVT-detail-50X.JPG?size=64 "external image LM76_LTVT-detail-50X.JPG?size=64")](http://ltvt.wikispaces.com/file/view/LM76_LTVT-detail-50X.JPG)  
+        <td>
+<a href="files/LM76_LTVT-detail-50X.JPG">
+<img src="files/external-549b4dabbc6ef9aa150753af9854164chttp://ltvt.wikispaces.com/file/thumbnail/LM76_LTVT-detail-50X.JPG?size=64"  /></a>
 </td>
-
-<td>[![external image LAC76_LTVT-detail-50X.JPG?size=64](files/external-426f977431d3ab954fc9776f6079a073http://ltvt.wikispaces.com/file/thumbnail/LAC76_LTVT-detail-50X.JPG?size=64 "external image LAC76_LTVT-detail-50X.JPG?size=64")](http://ltvt.wikispaces.com/file/view/LAC76_LTVT-detail-50X.JPG)  
+        <td>
+<a href="files/LAC76_LTVT-detail-50X.JPG">
+<img src="files/LAC76_LTVT-detail-50X.JPG" /></a>
 </td>
-
-<td>[![external image CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG?size=64](files/external-8a19b4ac42e565a910ceee2b8aed8f65http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG?size=64 "external image CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG?size=64")](http://ltvt.wikispaces.com/file/view/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG)  
+        <td>
+<a href="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG">
+<img src="files/external-8a19b4ac42e565a910ceee2b8aed8f65"  /></a>
 </td>
-
-</tr>
-
-<tr>
-
-<td>LO-IV-120H  
+    </tr>
+    <tr>
+        <td>LO-IV-120H<br />
 </td>
-
-<td>LM-76  
+        <td>LM-76<br />
 </td>
-
-<td>LAC-76  
+        <td>LAC-76<br />
 </td>
-
-<td>Michael Theusner  
+        <td>Michael Theusner<br />
 </td>
-
-</tr>
-
-</tbody>
-
+    </tr>
 </table>
 
 ## <a name="Curtiss Cross-Illumination Predictions"></a>Illumination Predictions
