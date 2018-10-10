@@ -261,13 +261,13 @@ Here are the images with an LTVT Zoom of 20.
 <td>CLA Plate E17 xxxxxxxxxxxxxxx   
 </td>
 
-<td> LO IV 120H xxxxxxxxxxxxxxx    
+<td> LO-IV-120H xxxxxxxxxxxxxxx    
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM 76  xxxxxxxxxxxxxxx </a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM-76  xxxxxxxxxxxxxxx </a> 
 </td>
 
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC 76  xxxxxxxxxxxxxxx </a> 
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC-76  xxxxxxxxxxxxxxx </a> 
 </td>
 
 <td>CLA Plate E16  xxxxxxxxxxxxxxx   
