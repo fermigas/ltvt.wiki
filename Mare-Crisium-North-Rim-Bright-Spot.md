@@ -99,15 +99,14 @@ They are shown here as overhead (aerial) views at an LTVT zoom of 100.
 
 |AS17-M-0287|Clementine (10.856 msec)|Clementine (4.248 msec)|
 |-----|-----|------|
-|<a href="files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG" rel="nofollow">
-                 <img src="files/external-9ffb01c7a5aef28c035cee212562bfbf.JPG"  /></a>|<a href="files/MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG" rel="nofollow">
-                <img src="files/external-e49e96f4310ee99bf1511ed43dcf83de.JPG"  /></a>|<a href="/MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG">
-                <img src="files/external-4054e2b36e876b67da51f5899b087e33.JPG"  /></a>|
+|<a href="files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG" rel="nofollow"><img src="files/external-9ffb01c7a5aef28c035cee212562bfbf.JPG" /></a>|<a href="files/MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG" rel="nofollow"><img src="files/external-e49e96f4310ee99bf1511ed43dcf83de.JPG" /></a>|<a href="/MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG"><img src="files/external-4054e2b36e876b67da51f5899b087e33.JPG" /></a>|
 
 ### <a name="stereo-views"></a>Stereo Views
 
 This final section shows red-blue stereo images of the crater region as photographed by the Apollo Metric camera. LTVT was not used for constructing these. They are simple superpositions of frames [AS17-M-0287](http://www.lpi.usra.edu/resources/apollo/frame/?AS17-M-0287) and [AS17-M-0291](http://www.lpi.usra.edu/resources/apollo/frame/?AS17-M-0291), created in Photoshop and shown with two different magnifications. If viewed with red-blue stereo glasses, they will give a qualitative confirmation of the fact that the bright crater is situated on the limbward slope of a hill. Unfortunately the Defense Mapping Agency never prepared an [LTO chart](http://the-moon.us/wiki/LTO_chart) of this area, so the exact slope of the hill is unknown.  
 
+| | |
+|-----|-----|
 |<a href="files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo.JPG" rel="nofollow"><img src="files/external-9fa676c669a1e4599cc84d4e52361105.JPG" /></a><br />|<a href="files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo-cropped.JPG" rel="nofollow"><img src="files/external-e8d4f00c4bd01a5bc428343ce2a8b316.JPG"/></a><br />|
 
 ## <a name="calibration-data"></a>Calibration Data
