@@ -4,9 +4,9 @@
 
 <div id="toc"># Table of Contents
 
-<div style="margin-left: 1em;">[Setting Time](#Setting Time)</div>
+<div style="margin-left: 1em;">[Setting Time](Setting%20Time)</div>
 
-<div style="margin-left: 2em;">[Description](#Setting Time-Description)</div>
+<div style="margin-left: 2em;">[Description](Setting%20Time-Description)</div>
 
 <div style="margin-left: 2em;">[Details](#Setting Time-Details)</div>
 
