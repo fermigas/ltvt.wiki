@@ -89,159 +89,26 @@ The shadow in the Lunar Orbiter view suggests the crest of the ridge on which th
 
 In this section, one of the Apollo Metric images is compared to two individual Clementine 750 nm frames retrieved from the NASA [PDS database](http://pds-imaging.jpl.nasa.gov/cgi-bin/Clem/jpl_clsearch.pl). The crater itself is overexposed in the first two images, but visible in the final one, where its 1.5 km diameter can be measured.  
 
-<table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>Altitude  
-</td>
-
-<td>Azimuth  
-</td>
-
-<td>ID  
-</td>
-
-<td>Date  
-</td>
-
-<td>Time (UT)  
-</td>
-
-<td>Spacecraft Altitude  
-</td>
-
-</tr>
-
-<tr>
-
-<td>24.8°  
-</td>
-
-<td>102.1°  
-</td>
-
-<td>Apollo AS17-M-0287  
-</td>
-
-<td>1972 Dec 10  
-</td>
-
-<td>22:33:33  
-</td>
-
-<td>222 km  
-</td>
-
-</tr>
-
-<tr>
-
-<td>68.6°  
-</td>
-
-<td>183.8°  
-</td>
-
-<td>Clementine LUB44641.148  
-</td>
-
-<td>1994 Mar 22  
-</td>
-
-<td>22:48:26  
-</td>
-
-<td>673  
-</td>
-
-</tr>
-
-<tr>
-
-<td>68.6°  
-</td>
-
-<td>183.8°  
-</td>
-
-<td>Clementine LUB44651.148  
-</td>
-
-<td>1994 Mar 22  
-</td>
-
-<td>22:48:26  
-</td>
-
-<td>673  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+|Altitude|Azimuth|ID|Date|Time (UT)|Spacecraft Altitude|
+|-----|-----|-----|-----|-----|-----|
+|24.8°|102.1°|Apollo AS17-M-0287|1972 Dec 10|22:33:33|222 km|
+|68.6°|183.8°|Clementine LUB44641.148|1994 Mar 22|22:48:26|673|
+|68.6°|183.8°|Clementine LUB44651.148|1994 Mar 22|22:48:26|673|
 
 They are shown here as overhead (aerial) views at an LTVT zoom of 100.  
 
-<table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>AS17-M-0287  
-</td>
-
-<td>Clementine (10.856 msec)  
-</td>
-
-<td>Clementine (4.248 msec)  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG](files/external-9ffb01c7a5aef28c035cee212562bfbf.JPG "external image MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG](files/external-e49e96f4310ee99bf1511ed43dcf83de.JPG "external image MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG](files/external-4054e2b36e876b67da51f5899b087e33.JPG "external image MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG)  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+|AS17-M-0287|Clementine (10.856 msec)|Clementine (4.248 msec)|
+|-----|-----|------|
+|<a href="files/MareCrisium_NorthRim_BrightSpot_AS17-M-0287_LTVT.JPG" rel="nofollow">
+                 <img src="files/external-9ffb01c7a5aef28c035cee212562bfbf.JPG"  /></a>|<a href="files/MareCrisium_NorthRim_BrightSpot_ClementineTile1_LTVT.JPG" rel="nofollow">
+                <img src="files/external-e49e96f4310ee99bf1511ed43dcf83de.JPG"  /></a>|<a href="/MareCrisium_NorthRim_BrightSpot_ClementineTile2_LTVT.JPG">
+                <img src="files/external-4054e2b36e876b67da51f5899b087e33.JPG"  /></a>|
 
 ### <a name="stereo-views"></a>Stereo Views
 
 This final section shows red-blue stereo images of the crater region as photographed by the Apollo Metric camera. LTVT was not used for constructing these. They are simple superpositions of frames [AS17-M-0287](http://www.lpi.usra.edu/resources/apollo/frame/?AS17-M-0287) and [AS17-M-0291](http://www.lpi.usra.edu/resources/apollo/frame/?AS17-M-0291), created in Photoshop and shown with two different magnifications. If viewed with red-blue stereo glasses, they will give a qualitative confirmation of the fact that the bright crater is situated on the limbward slope of a hill. Unfortunately the Defense Mapping Agency never prepared an [LTO chart](http://the-moon.us/wiki/LTO_chart) of this area, so the exact slope of the hill is unknown.  
 
-<table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo.JPG](files/external-9fa676c669a1e4599cc84d4e52361105.JPG "external image MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo.JPG")](files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo-cropped.JPG](files/external-e8d4f00c4bd01a5bc428343ce2a8b316.JPG "external image MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo-cropped.JPG")](files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo-cropped.JPG)  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+|<a href="files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo.JPG" rel="nofollow"><img src="files/external-9fa676c669a1e4599cc84d4e52361105.JPG" /></a><br />|<a href="files/MareCrisium_NorthRim_BrightSpot_Apollo_AS17-M-0287-9_stereo-cropped.JPG" rel="nofollow"><img src="files/external-e8d4f00c4bd01a5bc428343ce2a8b316.JPG"/></a><br />|
 
 ## <a name="calibration-data"></a>Calibration Data
 
