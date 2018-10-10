@@ -2,11 +2,8 @@
 
 * * *
 
-# <a name="Crater Resolution"></a>Crater Resolution
-
 # Table of Contents
 
-[Crater Resolution](#Crater Resolution)
 
 [Description](description)
 
