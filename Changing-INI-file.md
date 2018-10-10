@@ -12,7 +12,7 @@ New in LTVT_v0_21, this menu item invokes a standard Windows file-opening dialog
 
 ![Change_ini_dialog.gif](files/Change_ini_dialog.gif "Change_ini_dialog.gif")  
 
-The Change *.ini file... dialog makes it easy to switch between versions of LTVT with different preferred settings, for example default [map style](Dot%20Preferences) and [orientation](Cartographic%20Options), or with [texture files](texture%20files) and [DEM choices](DEM%20Options.html) appropriate for different [planets](Selecting%20Target%20Planet).  
+The Change *.ini file... dialog makes it easy to switch between versions of LTVT with different preferred settings, for example default [map style](Dot%20Preferences) and [orientation](Cartographic%20Options), or with [texture files](texture%20files) and [DEM choices](DEM%20Options) appropriate for different [planets](Selecting%20Target%20Planet).  
 
 ## <a name="Changing the *.ini file-The Start-up *.ini File"></a>The Start-up *.ini File
 
