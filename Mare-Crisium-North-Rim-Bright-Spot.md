@@ -254,24 +254,9 @@ So that they can be superimposed on one another by opening in separate browser t
 | 11.4°  |  18.8°  |  21.0°  |27.6°  |32.2°  |33.0°  | 20.0° | 
 |--------|---------|---------|-------|-------|-------|-------|
 
-|<a href="files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG" rel="nofollow"><img src="files/external-32778a1103794cc38a08fc796643fbc9.JPG" /></a> | <a href="files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG" rel="nofollow"><img src="files/external-afd927017a2124964f5c636d200b260f.JPG" /></a> | ![](files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG)  
-| ![](files/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG) 
-| ![](files/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG) | ![](files/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG) |  
+|<a href="files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG" rel="nofollow"><img src="files/external-32778a1103794cc38a08fc796643fbc9.JPG" /></a> | <a href="files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG" rel="nofollow"><img src="files/external-afd927017a2124964f5c636d200b260f.JPG" /></a> | <a href="files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG" rel="nofollow"><img src="files/external-1eeeaa0b85e03b4d930966107d570fbd.JPG" /></a><br /> | <a href="files/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG" rel="nofollow"><img src="files/external-830147c60b76feecc97e73b62328c1ff.JPG" /></a><br /> | <a href="files/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG" rel="nofollow"><img src="files/external-90d6cf1679da948c42b889ceb97c918b.JPG" /></a><br /> | <a href="files/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG" rel="nofollow"><img src="files/external-edc8d5626a215b28f3db4e539140546b.JPG" /></a><br /> | 
+<a href="http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG" rel="nofollow"><img src="files/external-033eec9312c7fd494f37a45eb8e830cc.JPG" /></a><br /> |
 
-
-<a href="files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG" rel="nofollow"><img src="files/external-afd927017a2124964f5c636d200b260f.JPG" /></a>
-
-
-<a href="http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG" rel="nofollow"><img src="files/external-1eeeaa0b85e03b4d930966107d570fbd.JPG" alt="external image NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG" title="external image NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG" /></a><br />
-</td>
-        <td><a href="http://ltvt.wikispaces.com/space/showimage/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG" rel="nofollow"><img src="files/external-830147c60b76feecc97e73b62328c1ff.JPG" alt="external image MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG" title="external image MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG" /></a><br />
-</td>
-        <td><a href="http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG" rel="nofollow"><img src="files/external-90d6cf1679da948c42b889ceb97c918b.JPG" alt="external image NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG" title="external image NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG" /></a><br />
-</td>
-        <td><a href="http://ltvt.wikispaces.com/space/showimage/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG" rel="nofollow"><img src="files/external-edc8d5626a215b28f3db4e539140546b.JPG" alt="external image MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG" title="external image MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG" /></a><br />
-</td>
-        <td><a href="http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG" rel="nofollow"><img src="files/external-033eec9312c7fd494f37a45eb8e830cc.JPG" alt="external image NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG" title="external image NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG" /></a><br />
-</td>
 
 
 For comparison, the Maurice Collins image featured in the September 2008 _Lunar Observer_ was taken when the Sun's altitude was between 11.8 and 13.2° at an azimuth of 94.0 to 94.7°. The exact frame used for creating Maurice' mosaic of this region is shown in the [October issue](http://www.zone-vx.com/TLO200810.pdf) -- 2.2 MB PDF -- but the time is not indicated. A sun angle of 11.7° is also mentioned, but the position at which that sun angle was calculated is not specified. In any event, Maurice's image was apparently taken at a sun angle similar to the right-most image in the above presentation.  
