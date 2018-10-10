@@ -2,8 +2,6 @@
 
 * * *
 
-# <a name="The Advantages of Imaging in Blue Light"></a>The Advantages of Imaging in Blue Light
-
 # Table of Contents
 
 [The Advantages of Imaging in Blue Light](#The Advantages of Imaging in Blue Light)
