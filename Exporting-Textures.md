@@ -10,39 +10,15 @@
 
 Exporting simple cylindrical textures illustrated with a Mars image by Henrik's friend [Mikael Svalgaard](http://www.leif.org/mikael/mars250110.html):  
 
-<table class="wiki_table">
+![Mikael_Svalgaard_Mars_Image.jpg](files/Mikael_Svalgaard_Mars_Image.jpg)  
 
-<tbody>
 
-<tr>
+![Mikael_Svalgaard_Mars_Image_polar_view.jpg](files/Mikael_Svalgaard_Mars_Image_polar_view.jpg)  
 
-<td>Normal Screen  
-</td>
 
-<td>Polar View  
-</td>
+![Mikael_Svalgaard_mars250110_Lon-180to180_Lat90to-90.jpg](files/Mikael_Svalgaard_mars250110_Lon-180to180_Lat90to-90.jpg)  
 
-<td>Cylindrical Projection  
-</td>
 
-</tr>
-
-<tr>
-
-<td>![Mikael_Svalgaard_Mars_Image.jpg?size=64](files/Mikael_Svalgaard_Mars_Image.jpg)  
-</td>
-
-<td>[Mikael_Svalgaard_Mars_Image_polar_view.jpg](files/Mikael_Svalgaard_Mars_Image_polar_view.jpg)  
-</td>
-
-<td>[Mikael_Svalgaard_mars250110_Lon-180to180_Lat90to-90.jpg](files/Mikael_Svalgaard_mars250110_Lon-180to180_Lat90to-90.jpg)  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
 _(click on the thumbnails to see full-sized screenshots)_  
 
