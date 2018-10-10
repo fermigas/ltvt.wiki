@@ -42,6 +42,7 @@ The bright spot seems to be visible in essentially all images of Mare Crisium ta
 For each of the Earth-based images shown below, the following table identifies the altitude (above the horizontal) and azimuth (measured clockwise from lunar north) of the Sun as it would have been seen by an observer at the crater's location (54.45°E/ 22.69°N), and also the distance of the crater from the Moon's apparent center at the time of the photo. An azimuth near 90° indicates the lighting is from the east (sunrise illumination). An azimuth near 270° indicates the lighting is from the west (sunset illumination).  
 
 |Altitude|Azimuth|Center Distance|ID|Date|Time (UT)|Photographer|
+|--------|---------|---------|-------|-------|-------|-------|
 |11.4°|93.2°|53.8°|Henrik Bondo|2007 May 20|20:41|Fensmark, Denmark|
 |18.8°|96.9°|54.8°|Bob Pilz|2007 Apr 22|01:01|North Carolina|
 |21.0°|99.7°|50.2°|CLA Plate C2|1938 Jun 03|04:00:00|Lick Observatory, California|
