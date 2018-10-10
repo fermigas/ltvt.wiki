@@ -20,7 +20,8 @@ This page explains how to obtain the _Digital Elevation Model_ (DEM) files requi
 
 ## <a name="kaguya-DEMs"></a>Kaguya DEMs
 
-###UPDATE Oct 10, 2018:  Some links in the information below do not work.  Until we have a chance to find out the new locations of the data, these can help you get what you're looking for:
+### UPDATE Oct 10, 2018:  
+Some links in the information below do not work.  Until we have a chance to find out the new locations of the data, these can help you get what you're looking for:
 
 [SELENE Data Archive](https://darts.isas.jaxa.jp/planet/pdap/selene/)
 
@@ -102,13 +103,18 @@ LALT_GT_SP_IMG.IMG
 </table>
 
 
+These are contained within files of the same name, but with a ".sl2" extension, which have to be downloaded and unzipped, as explained below.  
+
+### UPDATE Oct 10, 2018:  The steps below might not be necessary.  Here are direct links to the above files: 
+
 [LALT_GGT_MAP.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/data/LALT_GGT_MAP.IMG)  
 
 [LALT_GT_NP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/data/LALT_GT_NP_IMG.IMG) 
 
 [LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG)
 
-These are contained within files of the same name, but with a ".sl2" extension, which have to be downloaded and unzipped, as explained below.  
+
+***
 
 The steps required are as follows:  
 
