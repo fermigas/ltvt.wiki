@@ -8,18 +8,18 @@
 
 [Changing Observer Location](#Changing%20Observer%20Location)
 
-[Description](Changing%20Observer%20Location#Changing%20Observer%20Location-Description)
+[Description](Changing%20Observer%20Location#description)
 
-[Details](Changing%20Observer%20Location#Changing%20Observer%20Location-Details)
+[Details](Changing%20Observer%20Location#details)
 
 [Additional Information](Changing%20Observer%20Location#additional-information)
 
 
-## <a name="Changing Observer Location-Description"></a>Description
+## <a name="description"></a>Description
 
 This form appears when you click the **Set Location** button in the [Main Screen](Main%20Screen). The observer location affects the computation of the Sub-observer point (the "librations), its percent illumination and the information about the Moon's position and size that appears in the Main Screen's upper right corner. This form lets you alter that selection.  
 
-## <a name="Changing Observer Location-Details"></a>Details
+## <a name="details"></a>Details
 
 ![ChangeLocationWindow-annotated.JPG](files/ChangeLocationWindow-annotated.JPG "ChangeLocationWindow-annotated.JPG")  
 
