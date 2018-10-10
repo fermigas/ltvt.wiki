@@ -18,7 +18,7 @@ For example, if Mars is selected, the LTVT geometry display box (and all other L
 
 ![Mars_Geometry_Display.GIF](files/Mars_Geometry_Display.GIF "Mars_Geometry_Display.GIF")  
 
-However, if _only_ the target planet is changed, the [dot file](/Dot-Files#IAUPlanetaryNamedFeatures), the [texture files](texture%20files), the DEM (if one has been loaded) and the list of [calibrated photos](Calibrated%20Photo%20Selection) will continue to be the one's for the Moon, which not make much sense in the new planetary geometry.  
+However, if _only_ the target planet is changed, the [dot file](Dot-Files#IAUPlanetaryNamedFeatures), the [texture files](texture%20files), the DEM (if one has been loaded) and the list of [calibrated photos](Calibrated%20Photo%20Selection) will continue to be the one's for the Moon, which not make much sense in the new planetary geometry.  
 
 To make a switch to a comprehensive new set of textures, calibrated photos, and so on, see the directions for [Saving options](Saving%20options) and [Changing INI file](Changing%20INI%20file).  
 
