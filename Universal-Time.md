@@ -1,16 +1,15 @@
-[LTVT function details](LTVT%20function%20details).. 
-* * * 
+## <a name="Universal Time-Description"></a>Description
 
-## <a name="Setting Time-Description"></a>Description 
+LTVT requires that dates and times be entered in [Universal Time](http://en.wikipedia.org/wiki/Universal_Time) (UT), which is essentially the current standard (i.e., non-daylight savings) date and time in Greenwich, England. As such it is the same for all observers at a given moment, even though their local clocks may display different dates and times.  
 
-Many of the LTVT windows have boxes for setting dates and times. Both the time and date must be supplied in [Universal Time](Universal%20Time). The date/time input box in the [Main Screen](Main%20Screen) can be set to the current date and time by clicking the **Now** button, or can be manually altered to any desired date and time. After the time has been manually changed, click [Compute Geometry](Compute%20Geometry) to update the viewing conditions. 
+## <a name="Universal Time-Details"></a>Details
 
-## <a name="Setting Time-Details"></a>Details 
+*   The distinctions of less than a second between UT1, UTC and GMT described on the [Wikipedia pages](http://en.wikipedia.org/wiki/Universal_Time) are unimportant to LTVT, although technically it interprets the input as being in UT1, which has to be obtained from the readily available UTC broadcasts by applying the small DUT1 correction (less than one second).
+*   Clicking the **_Current UT_** button on the LTVT [Main Screen](Main%20Screen.html) should set the date and time input boxes to the correct current time. It is read directly from the operating system's main clock, which is normally maintained in UT (independent of your local clock settings and display), and periodically synchronized via the computer's internet connection.
+*   Correcting from your local time to UT requires a knowledge of your [time zone](http://en.wikipedia.org/wiki/Time_zone)'s UT offset (usually an integral number of hours), which may be modified by one hour during times of daylight savings.
+*   If in doubt about the correction, or about whether the LTVT **_Current UT_** button is functioning correctly, check your result against an accurate UT clock, such as the US [NIST Master Clock](http://nist.time.gov/timezone.cgi?UTC/s/0/java).
+*   Computer files, including images, written to disk are normally stamped in UT, but converted to what the computer thinks is the correct local time for display. It is easy to misinterpret the results if they are displayed in a situation where the current UT offset is different than the one under which they were recorded.
 
-* Because of an idiosyncrasy in the way the Windows date input control, it is not possible to directly enter dates prior to 1752\. If you need to do this, press the **ESC** key (usually located in the upper left) on your keyboard while any LTVT date input box is highlighted. This will bring up a dialog box that looks like this: 
-![Set_Year.JPG](files/Set_Year.JPG "Set_Year.JPG") 
-This is a simple numeric input box, and you can enter any date you wish into it. Clicking the **_Set to_** button will attempt to transfer this information to the current date input box. In general, any date from 1601 on will transfer successfully. 
+* * *
 
-* LTVT is quite capable of accurately portraying the appearance of the Moon for date/times prior to 1601, but you will have to look up the coordinates of the sub-observer and sub-solar points in JPL's on-line [Horizons ephemeris system](http://the-moon.us/wiki/JPL_Horizons) and manually enter them into the [geometry input boxes](Geometry%20input-outputs) on the [Main Screen](Main%20Screen). 
-
-* * * This page has been edited 2 times. The last modification was made by <span class="membersnap">- [![JimMosher](files/external-39f6349cba31aa1be9c60f9a09377484.jpg)](http://www.wikispaces.com/user/view/JimMosher) [JimMosher](http://www.wikispaces.com/user/view/JimMosher)</span> on Nov 21, 2009 10:04 am</div>
+This page has been edited 1 times. The last modification was made by <span class="membersnap">- [![JimMosher](files/external-39f6349cba31aa1be9c60f9a09377484.jpg)](http://www.wikispaces.com/user/view/JimMosher) [JimMosher](http://www.wikispaces.com/user/view/JimMosher)</span> on Jun 18, 2008 5:00 pm</div>
