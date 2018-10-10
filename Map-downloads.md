@@ -6,11 +6,11 @@ Information on displaying lunar maps in LTVT.
 
 ### <a name="Map Downloads-Details-Historic Maps"></a>Historic Maps
 
-*   The sectional versions of the [Quadrant Maps](http://www.glrgroup.eu/old/domes/lunardomes.htm) from the _[System of Lunar Craters](http://the-moon.wikispaces.com/System%20of%20Lunar%20Craters)_, representing the [IAU lunar nomenclature](http://the-moon.wikispaces.com/IAU+nomenclature) circa 1964-1968\. The format of these maps is that of south-up zero-libration Earth-based views. The following files can be used to add a calibrated set of these images to your hard drive using the [LTVT Image Grabber](Image%20Grabber.html).
+*   The sectional versions of the [Quadrant Maps](http://www.glrgroup.eu/old/domes/lunardomes.htm) from the _[System of Lunar Craters](http://the-moon.us/wiki/System%20of%20Lunar%20Craters)_, representing the [IAU lunar nomenclature](http://the-moon.us/wiki/IAU_nomenclature) circa 1964-1968\. The format of these maps is that of south-up zero-libration Earth-based views. The following files can be used to add a calibrated set of these images to your hard drive using the [LTVT Image Grabber](Image%20Grabber).
     *   [SLC_Calibration_data.txt](files/SLC_Calibration_data.txt) -- LTVT calibrations _(8 kb; rev. 9 Jun 2008)_
     *   [SLC_URL_list.txt](files/SLC_URL_list.txt) -- URL list _(4 kb; <span style="color: #ff0000;">rev. 23 Feb 2009</span>)_
 
-*   The 22 sectional maps from [Neison](http://the-moon.wikispaces.com/Neison%2C+1876+Sheets) (1876) were an important component in developing the modern [IAU lunar nomenclature](http://the-moon.wikispaces.com/IAU+nomenclature). An example of using them can be found in the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-2588) Here are the data necessary for downloading and displaying copies of them with LTVT:
+*   The 22 sectional maps from [Neison](https://the-moon.us/wiki/Neison,_1876_Sheets) (1876) were an important component in developing the modern [IAU lunar nomenclature](http://the-moon.us/wiki/IAU_nomenclature). An example of using them can be found in the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-2588) Here are the data necessary for downloading and displaying copies of them with LTVT:
     *   [Neison_calibration_data.txt](files/Neison_calibration_data.txt) -- LTVT calibrations _(5 kb; <span style="color: #ff0000;">rev. 16 June 2009</span>)_
     *   [Neison_URL_list.txt](files/Neison_URL_list.txt) -- URL list _(2 kb; <span style="color: #ff0000;">rev. 16 June 2009</span>)_
 
