@@ -14,8 +14,8 @@ The craterlets on the floor of [Blancanus](http://the-moon.us/wiki/Blancanus) ar
 
 ## <a name="comparative-photos"></a>Comparative Photos
 
-[![CarmeloZannelli_20081108_Blancanus.JPG](files/CarmeloZannelli_20081108_Blancanus.JPG "CarmeloZannelli_20081108_Blancanus.JPG")](http://ltvt.wikispaces.com/file/detail/CarmeloZannelli_20081108_Blancanus.JPG)  
-[![CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG](files/CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG "CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG")](http://ltvt.wikispaces.com/file/detail/CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG)  
+[![CarmeloZannelli_20081108_Blancanus.JPG](files/CarmeloZannelli_20081108_Blancanus.JPG "CarmeloZannelli_20081108_Blancanus.JPG")](files/CarmeloZannelli_20081108_Blancanus.JPG)  
+[![CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG](files/CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG "CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG")](files/CarmeloZannelli_20081108_LO-IV-130H_Comparison.JPG)  
 
 At the top is a small detail from a photo taken by Italian amateur Carmelo Zannelli on 2008 Nov 8 at 21:20 UT using a homemade 412 mm aperture Newtonian reflector @ F/20 with a Lumenera Infinity 2-1M camera and Baader Red Filter with IR-Cut.  
 
