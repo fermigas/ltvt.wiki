@@ -61,78 +61,32 @@ _(Click on the thumbnails to see full-sized LTVT screenshots. In each section, t
 The following images have be remapped to zero libration views with an LTVT Zoom of 6\. The numbers above each thumbnail are the sun angles calculated at 15.3°W/4.0°S (a point near the center of each) based on the assumed time of the photo. Some of the images have been shifted slightly from their initial calibrated positions to achieve better registration.  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<td>21.2 @ 87.8°  
-</td>
-
-<td>2.9 @ 271.6°  
-</td>
-
-<td>1.9 @ 271.2°  
-</td>
-
-<td>1.5 @ 269.6°  
-</td>
-
-<td>1.3 @ 270.3° ?  
-</td>
-
-<td>1.0 @ 270.8°  
-</td>
-
+<td>21.2 @ 87.8° </td>
+<td>2.9 @ 271.6°  </td>
+<td>1.9 @ 271.2°  </td>
+<td>1.5 @ 269.6°  </td>
+<td>1.3 @ 270.3° ? </td>
+<td>1.0 @ 270.8° </td>
 </tr>
 
 <tr>
-
-<td>
-<a href="files/CurtissCross_LO-IV-120H_LTVT.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_CLA_E19_LTVT.JPG"><img src="files/CurtissCross_CLA_E19_LTVT.JPG" width="100"  /></a>
-<td>
-
-<a href="files/CurtissCross_AstronoMinsk_LTVT.JPG"><img src="files/CurtissCross_AstronoMinsk_LTVT.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_DanaThompson_LTVT.JPG"><img src="files/CurtissCross_DanaThompson_LTVT.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_RobertCurtiss_LTVT.JPG"><img src="files/CurtissCross_RobertCurtiss_LTVT.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_MichaelTheusner_LTVT.JPG.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT.JPG" width="100"  /></a>
-</td>
-
+<td><a href="files/CurtissCross_LO-IV-120H_LTVT.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_CLA_E19_LTVT.JPG"><img src="files/CurtissCross_CLA_E19_LTVT.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_AstronoMinsk_LTVT.JPG"><img src="files/CurtissCross_AstronoMinsk_LTVT.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_DanaThompson_LTVT.JPG"><img src="files/CurtissCross_DanaThompson_LTVT.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_RobertCurtiss_LTVT.JPG"><img src="files/CurtissCross_RobertCurtiss_LTVT.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_MichaelTheusner_LTVT.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT.JPG" width="100"  /></a></td>
 </tr>
 
 <tr>
-
-<td>LO-IV-120H  
-</td>
-
-<td>CLA Plate E19  
-</td>
-
-<td>AstronoMinsk  
-</td>
-
-<td>Dana Thompson  
-</td>
-
-<td>Robert Curtiss  
-</td>
-
-<td>Michael Theusner  
-</td>
-
+<td>LO-IV-120H  </td>
+<td>CLA Plate E19  </td>
+<td>AstronoMinsk  </td>
+<td>Dana Thompson  </td>
+<td>Robert Curtiss  </td>
+<td>Michael Theusner  </td>
 </tr>
 
 </tbody>
@@ -144,162 +98,58 @@ The following images have be remapped to zero libration views with an LTVT Zoom 
 Here are the images with an LTVT Zoom of 20.  
 
 <table class="wiki_table">
-
 <tbody>
 
 <tr>
-
-<td>4.5 @ 91.2°  
-</td>
-
-<td>16.2 @ 90.4°  
-</td>
-
-<td>21.2 @ 87.8°  
-</td>
-
-<td>--  
-</td>
-
-<td>--  
-</td>
-
-<td>15.1 @ 272.5°  
-</td>
-
-<td>13.7 @ 271.7°  
-</td>
-
-<td>3.7 @ 271.6°  
-</td>
-
-<td>2.9 @ 271.6°  
-</td>
-
-<td>1.9 @ 271.2°  
-</td>
-
-<td>1.5 @ 269.6°  
-</td>
-
-<td>1.3 @ 270.3° ?  
-</td>
-
-<td>1.0 @ 270.8°  
-</td>
-
+<td>4.5 @ 91.2°  </td>
+<td>16.2 @ 90.4°  </td>
+<td>21.2 @ 87.8°  </td>
+<td>--  </td>
+<td>--  </td>
+<td>15.1 @ 272.5°  </td>
+<td>13.7 @ 271.7°  </td>
+<td>3.7 @ 271.6°  </td>
+<td>2.9 @ 271.6°  </td>
+<td>1.9 @ 271.2°  </td>
+<td>1.5 @ 269.6°  </td>
+<td>1.3 @ 270.3° ?  </td>
+<td>1.0 @ 270.8°  </td>
 </tr>
 
 <tr>
-
-<td>
-<a href="files/CurtissCross_CLA_E14_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E14_LTVT-detail.JPG" width="100"  /></a>
-<td>
-
-<a href="files/CurtissCross_CLA_E17_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E17_LTVT-detail.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_LO-IV-120H_LTVT-detail.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-<a href="files/LM76_LTVT-detail.JPG"><img src="files/LM76_LTVT-detail.JPG" width="100"  /></a>
-
-<td>
-<a href="files/LAC76_LTVT-detail.JPG"><img src="files/LAC76_LTVT-detail.JPG" width="100"  /></a>
-<td>
-
-<a href="files/CurtissCross_CLA_E16_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E16_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-
-<a href="files/CurtissCross_MichaelTheusner_LTVT-detail2.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT-detail2.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-<a href="files/CurtissCross_CLA_D21_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_D21_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-<a href="files/CurtissCross_CLA_E19_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E19_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-
-<a href="files/CurtissCross_AstronoMinsk_LTVT-detail.JPG"><img src="files/CurtissCross_AstronoMinsk_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-<a href="files/CurtissCross_DanaThompson_LTVT-detail.JPG"><img src="files/CurtissCross_DanaThompson_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
-<td>
-<a href="files/CurtissCross_RobertCurtiss_LTVT-detail.JPG"><img src="files/CurtissCross_RobertCurtiss_LTVT-detail.JPG" width="100"  /></a>
-</td>
-
-<td>
-<a href="files/CurtissCross_MichaelTheusner_LTVT-detail.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT-detail.JPG" width="100"  /></a>
-
-</td>
-
+<td><a href="files/CurtissCross_CLA_E14_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E14_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_CLA_E17_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E17_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_LO-IV-120H_LTVT-detail.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/LM76_LTVT-detail.JPG"><img src="files/LM76_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/LAC76_LTVT-detail.JPG"><img src="files/LAC76_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_CLA_E16_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E16_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_MichaelTheusner_LTVT-detail2.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT-detail2.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_CLA_D21_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_D21_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_CLA_E19_LTVT-detail.JPG"><img src="files/CurtissCross_CLA_E19_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_AstronoMinsk_LTVT-detail.JPG"><img src="files/CurtissCross_AstronoMinsk_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_DanaThompson_LTVT-detail.JPG"><img src="files/CurtissCross_DanaThompson_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_RobertCurtiss_LTVT-detail.JPG"><img src="files/CurtissCross_RobertCurtiss_LTVT-detail.JPG" width="100"  /></a></td>
+<td><a href="files/CurtissCross_MichaelTheusner_LTVT-detail.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT-detail.JPG" width="100"  /></a></td>
 </tr>
 
 <tr>
-
-<td>CLA Plate E14 xxxxxxxxxxxxxxx 
-</td>
-
-<td>CLA Plate E17 xxxxxxxxxxxxxxx   
-</td>
-
-<td> LO-IV-120H xxxxxxxxxxxxxxx    
-</td>
-
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM-76  xxxxxxxxxxxxxxx </a> 
-</td>
-
-<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC-76  xxxxxxxxxxxxxxx </a> 
-</td>
-
-<td>CLA Plate E16  xxxxxxxxxxxxxxx   
-</td>
-
-<td>MichaelTheusner  xxxxxxxxxxxxxxx  
-</td>
-
-<td>CLA Plate D21  xxxxxxxxxxxxxxx   
-</td>
-
-<td>CLA Plate E19  xxxxxxxxxxxxxxx   
-</td>
-
-<td>AstronoMinsk  xxxxxxxxxxxxxxx  
-</td>
-
-<td>Dana Thompson  xxxxxxxxxxxxxxx  
-</td>
-
-<td>Robert Curtiss  xxxxxxxxxxxxxxx  
-</td>
-
-<td>MichaelTheusner  xxxxxxxxxxxxxxx  
-</td>
-
+<td>CLA Plate E14 xxxxxxxxxxxxxxx </td>
+<td>CLA Plate E17 xxxxxxxxxxxxxxx   </td>
+<td> LO-IV-120H xxxxxxxxxxxxxxx    </td>
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM-76  xxxxxxxxxxxxxxx </a> </td>
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC-76  xxxxxxxxxxxxxxx </a> </td>
+<td>CLA Plate E16  xxxxxxxxxxxxxxx   </td>
+<td>MichaelTheusner  xxxxxxxxxxxxxxx  </td>
+<td>CLA Plate D21  xxxxxxxxxxxxxxx   </td>
+<td>CLA Plate E19  xxxxxxxxxxxxxxx   </td>
+<td>AstronoMinsk  xxxxxxxxxxxxxxx  </td>
+<td>Dana Thompson  xxxxxxxxxxxxxxx  </td>
+<td>Robert Curtiss  xxxxxxxxxxxxxxx  </td>
+<td>MichaelTheusner  xxxxxxxxxxxxxxx  </td>
 </tr>
 
 </tbody>
-
 </table>
-
 
 Unfortunately, no good images with sunset angles between 4 and 13°, nor sunrise angles below 4°, have been found. In general, the "cross" seems to look most X-like when the sun angle is around 1.5° from the west. Yet it seems odd that with some monitors the feature looks remarkably X-like in the tiny thumbnail of the relatively high sun Consolidated Lunar Atlas Plate E19\. It does not look at all X-like in the full-sized screenshot of the same image. Low resolution seems to enhance the appearance.  
 
@@ -308,47 +158,33 @@ Unfortunately, no good images with sunset angles between 4 and 13°, nor sunrise
 The following views compare selected images to the topographic interpretation of this region in two maps prepared for NASA by the Defense Mapping Agency: [LM-76](http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76), which incorporates Lunar Orbiter data; and the earlier [LAC-76](http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76), which was based on Earth-based observations.  
 
 <table class="wiki_table">
-    <tr>
-        <td><a href="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG" width="100"  /></a>
-</td>
-        <td>
-<a href="files/LM76_LTVT-detail-50X.JPG">
-<img src="files/LM76_LTVT-detail-50X.JPG" width="100"  /></a>
-</td>
-        <td>
-<a href="files/LAC76_LTVT-detail-50X.JPG">
-<img src="files/LAC76_LTVT-detail-50X.JPG" width="100"/></a>
-</td>
-        <td>
-<a href="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG">
-<img src="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG" width="100" /></a>
-</td>
-    </tr>
-    <tr>
-        <td>LO-IV-120H<br />
-</td>
-        <td>LM-76<br />
-</td>
-        <td>LAC-76<br />
-</td>
-        <td>Michael Theusner<br />
-</td>
-    </tr>
+<tr>
+<td><a href="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG"><img src="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG" width="100"  /></a></td>
+<td><a href="files/LM76_LTVT-detail-50X.JPG"><img src="files/LM76_LTVT-detail-50X.JPG" width="100"  /></a></td>
+<td><a href="files/LAC76_LTVT-detail-50X.JPG"><img src="files/LAC76_LTVT-detail-50X.JPG" width="100"/></a></td>
+<td><a href="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG"><img src="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG" width="100" /></a></td>
+</tr>
+<tr>
+<td>LO-IV-120H</td>
+<td>LM-76</td>
+<td>LAC-76</td>
+<td>Michael Theusner</td>
+</tr>
 </table>
 
 ## <a name="Curtiss Cross-Illumination Predictions"></a>Illumination Predictions
 
-Based on this small collection of images it appears that this feature looks most cross-like at a sunset sun angle of about 1.5°. The following text file, prepared with the LTVT [Moon Event Predictor](Moon%20Event%20Predictor.html), lists the dates and times on which the sun angle at 15.3°W/4.0°S equals this value during the years 2000-2025:  
+Based on this small collection of images it appears that this feature looks most cross-like at a sunset sun angle of about 1.5°. The following text file, prepared with the LTVT [Moon Event Predictor](Moon%20Event%20Predictor), lists the dates and times on which the sun angle at 15.3°W/4.0°S equals this value during the years 2000-2025:  
 
 [CurtissCross_SunAngleTimes_2000-2025.txt](files/CurtissCross_SunAngleTimes_2000-2025.txt) _(14 kb; rev. 2008 Oct 4)_  
 
 Because this lighting occurs slightly after Last Quarter, and since Last Quarter Moons rise around midnight, the optimum viewing time for seeing the "Curtiss Cross" always comes after the observer's local midnight.  
 
-Illumination predictions are often given in terms of a parameter called the [colongitude](http://the-moon.wikispaces.com/Colongitude), which is a measure of the terminator's position at the equator. In general, the local sun angle at the feature position is a much more reliable indicator of lighting conditions. However, in the present case the feature is so close to the equator that either parameter will do. The colongitude values are listed in the text file. At times when the sun angle at the Curtiss Cross position is 1.5° the colongitude varies only from about 193.7° to 193.9°.  
+Illumination predictions are often given in terms of a parameter called the [colongitude](http://the-moon.us/wiki/Colongitude), which is a measure of the terminator's position at the equator. In general, the local sun angle at the feature position is a much more reliable indicator of lighting conditions. However, in the present case the feature is so close to the equator that either parameter will do. The colongitude values are listed in the text file. At times when the sun angle at the Curtiss Cross position is 1.5° the colongitude varies only from about 193.7° to 193.9°.  
 
 At around the time of this event, the sun angle (and colongitude) are changing by about 0.5° per hour. As a result, something resembling the images shown at sun angles of 2.0° and 1.0° should be seen 1 hour before and 1 hour after the time listed in the text file.  
 
-Most of the events listed in the table cannot be easily observed from a given location, either because the Moon is below the observer's horizon or the Sun is above it. Persons interested in observing the illumination conditions illustrated on this page should enter their observing location in the LTVT [Moon Event Predictor](Moon%20Event%20Predictor.html) and request dates on which the sun angle of interest can be seen from their location. The Moon Event Predictor will list the locations of both the Sun and Moon in the local sky at the time of the event.  
+Most of the events listed in the table cannot be easily observed from a given location, either because the Moon is below the observer's horizon or the Sun is above it. Persons interested in observing the illumination conditions illustrated on this page should enter their observing location in the LTVT [Moon Event Predictor](Moon%20Event%20Predictor) and request dates on which the sun angle of interest can be seen from their location. The Moon Event Predictor will list the locations of both the Sun and Moon in the local sky at the time of the event.  
 
 * * *
 
