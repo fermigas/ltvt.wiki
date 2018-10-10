@@ -251,63 +251,13 @@ For each of the Earth-based images shown below, the following table identifies t
 
 So that they can be superimposed on one another by opening in separate browser tabs or windows, the following screenshots have all been corrected to zero libration Earth-based views at a uniform LTVT zoom of 20\. The numbers in the first row are the sun angles from the previous table.  
 
-<table class="wiki_table">
+| 11.4°  |  18.8°  |  21.0°  |27.6°  |32.2°  |33.0°  | 20.0° | 
+|--------|---------|---------|-------|-------|-------|-------|
 
-<tbody>
+![](files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG) |![](files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG)  
+| ![](files/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG) 
+| ![](files/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG) | ![](files/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG) |  
 
-<tr>
-
-<td>11.4°  
-</td>
-
-<td>18.8°  
-</td>
-
-<td>21.0°  
-</td>
-
-<td>27.6°  
-</td>
-
-<td>32.2°  
-</td>
-
-<td>33.0°  
-</td>
-
-<td>20.0°  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG](files/external-32778a1103794cc38a08fc796643fbc9.JPG "external image NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG")](files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG](files/external-afd927017a2124964f5c636d200b260f.JPG "external image MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG")](files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG)  
-</td>
-
-<td>[![external image NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG](files/external-1eeeaa0b85e03b4d930966107d570fbd.JPG "external image NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG")](files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG](files/external-830147c60b76feecc97e73b62328c1ff.JPG "external image MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG)  
-</td>
-
-<td>[![external image NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG](files/external-90d6cf1679da948c42b889ceb97c918b.JPG "external image NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG)  
-</td>
-
-<td>[![external image MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG](files/external-edc8d5626a215b28f3db4e539140546b.JPG "external image MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG)  
-</td>
-
-<td>[![external image NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG](files/external-033eec9312c7fd494f37a45eb8e830cc.JPG "external image NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG)  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
 For comparison, the Maurice Collins image featured in the September 2008 _Lunar Observer_ was taken when the Sun's altitude was between 11.8 and 13.2° at an azimuth of 94.0 to 94.7°. The exact frame used for creating Maurice' mosaic of this region is shown in the [October issue](http://www.zone-vx.com/TLO200810.pdf) -- 2.2 MB PDF -- but the time is not indicated. A sun angle of 11.7° is also mentioned, but the position at which that sun angle was calculated is not specified. In any event, Maurice's image was apparently taken at a sun angle similar to the right-most image in the above presentation.  
 
