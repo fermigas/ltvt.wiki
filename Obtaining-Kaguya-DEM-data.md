@@ -20,6 +20,18 @@ This page explains how to obtain the _Digital Elevation Model_ (DEM) files requi
 
 ## <a name="kaguya-DEMs"></a>Kaguya DEMs
 
+###UPDATE Oct 10, 2018:  Some links in the information below do not work.  Until we have a chance to find out the new locations of the data, these can help you get what you're looking for:
+
+[SELENE Data Archive](https://darts.isas.jaxa.jp/planet/pdap/selene/)
+
+[SELENE Data File Index](https://darts.isas.jaxa.jp/pub/pds3/)
+ 
+[KAGUYA (SELENE) Product Format Description - Laser Altimeter (LALT) -](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/document/LALT_Format_en_V01.pdf)
+
+[SELENE Image Gallery](http://www.kaguya.jaxa.jp/gallery/index_e.html)
+
+***
+
 DEM's of the full lunar disk at a resolution of 1 point per degree, and of the regions within 5° of each pole at 64 points per degree, have been available in ASCII format (human readable lists of longitude, latitude and elevation) from a [Kaguya Image Gallery](http://wms.selene.jaxa.jp/selene_viewer/en/observation_mission/lalt/lalt_005.html) page since February 10, 2009\. Although the polar DEM's are quite useful, the 1° sampling interval of the global DEM is not really adequate for rendering any but the grossest details of the lunar disk.  
 
 As long promised, the full global DEM at 16 points per degree resolution was released on November 2, 2009\. It (and new versions of the polar DEMs extended to 10° from the poles) can be obtained from the [SELENE Data Archive](https://www.soac.selene.isas.jaxa.jp/archive/index.html.en). These files are mostly in a machine readable ("PDS") format, and unfortunately the interface for obtaining them is less than intuitive.  
@@ -48,7 +60,8 @@ The DEM files which LTVT can read (and the _only_ ones it can currently read) ar
 <td>LALT/Higher Level/Global Grid Topographic MAP of the Moon  
 </td>
 
-<td>LALT_GGT_MAP.IMG  
+<td>
+![LALT_GGT_MAP.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/data/LALT_GGT_MAP.IMG)  
 </td>
 
 <td>63.31 MB  
@@ -61,7 +74,8 @@ The DEM files which LTVT can read (and the _only_ ones it can currently read) ar
 <td>LALT/Higher Level/Topographic Image of the Lunar North Pole  
 </td>
 
-<td>LALT_GT_NP_IMG.IMG  
+<td>
+![LALT_GT_NP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/data/LALT_GT_NP_IMG.IMG) 
 </td>
 
 <td>56.28 MB  
@@ -74,7 +88,8 @@ The DEM files which LTVT can read (and the _only_ ones it can currently read) ar
 <td>LALT/Higher Level/Topographic Image of the Lunar South Pole  
 </td>
 
-<td>LALT_GT_SP_IMG.IMG  
+<td>
+![LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG]
 </td>
 
 <td>56.28 MB  
