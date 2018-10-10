@@ -3,8 +3,6 @@
 
 # Table of Contents
 
-[Examples of Using LTVT](#Examples of Using LTVT)
-
 [Description](#description)
 
 [On this Site](#on-this-site)
