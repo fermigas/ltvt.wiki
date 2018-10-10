@@ -268,7 +268,7 @@ Here are the images with an LTVT Zoom of 20.
 <td>CLA Plate E16  xxxxxxxxxxxxxxx   
 </td>
 
-<td>Michael Theusner  xxxxxxxxxxxxxxx  
+<td>MichaelTheusner  xxxxxxxxxxxxxxx  
 </td>
 
 <td>CLA Plate D21  xxxxxxxxxxxxxxx   
@@ -286,7 +286,7 @@ Here are the images with an LTVT Zoom of 20.
 <td>Robert Curtiss  xxxxxxxxxxxxxxx  
 </td>
 
-<td>Michael Theusner  xxxxxxxxxxxxxxx  
+<td>MichaelTheusner  xxxxxxxxxxxxxxx  
 </td>
 
 </tr>
