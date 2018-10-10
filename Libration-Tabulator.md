@@ -12,7 +12,7 @@ When the Libration Tabulator is running, the following window will be visible:
 
 ![Libration_Tabulator-annotated.GIF](files/Libration_Tabulator-annotated.GIF "Libration_Tabulator-annotated.GIF")  
 
-*   **1** : In this section one specifies the position of the feature of interest (which can be anywhere on the Moon), and the range of acceptable [sun angles](http://the-moon.wikispaces.com/Sun%20Angle) (in general, the sun angle has to near or above zero for a feature to be visible).
+*   **1** : In this section one specifies the position of the feature of interest (which can be anywhere on the Moon), and the range of acceptable [sun angles](http://the-moon.us/wiki/Sun_Angle) (in general, the sun angle has to near or above zero for a feature to be visible).
 *   **2** : Here one specifies the observing constraints: how high the Moon must be above the observer's horizon; how high the Sun is allowed to be (generally, this will be a value below zero), and how far the target feature can be from the Moon's apparent center (a distance of 89.75° is at the theoretical limb of a smooth Moon, and anything larger than that will be beyond the theoretical limb).
 *   **3** : The observer's location is automatically copied from the Main Screen, but can be modified here.
 *   **4** : The range of dates to be explored is specified here. LTVT re-evaluates the librations and observing geometry at intervals specified by the Search Step. A small search step will give more precise results, but require more computation.
