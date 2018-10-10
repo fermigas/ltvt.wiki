@@ -265,123 +265,12 @@ The bright crater appears to be hidden by shadow in the final image ([Consolidat
 
 The following LTVT screenshots are based on overhead images returned by satellites in lunar orbit, but LTVT has been used to re-map them to the same geometry (Earth-based zero libration views with a zoom of 20) as the photos in the previous section so that they can be overlain on them. The first two columns are again the altitude and azimuth of the Sun as viewed from the bright crater. The final column gives the altitude of the spacecraft above the lunar surface.  
 
-<table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>Altitude  
-</td>
-
-<td>Azimuth  
-</td>
-
-<td>ID  
-</td>
-
-<td>Date  
-</td>
-
-<td>Time (UT)  
-</td>
-
-<td>Spacecraft Altitude  
-</td>
-
-</tr>
-
-<tr>
-
-<td>?  
-</td>
-
-<td>?  
-</td>
-
-<td>Clementine  
-</td>
-
-<td>?  
-</td>
-
-<td>?  
-</td>
-
-<td>?  
-</td>
-
-</tr>
-
-<tr>
-
-<td>24.8°  
-</td>
-
-<td>102.1°  
-</td>
-
-<td>Apollo AS17-M-0287  
-</td>
-
-<td>1972 Dec 10  
-</td>
-
-<td>22:33:33  
-</td>
-
-<td>222 km  
-</td>
-
-</tr>
-
-<tr>
-
-<td>24.8°  
-</td>
-
-<td>102.1°  
-</td>
-
-<td>Apollo AS17-M-0291  
-</td>
-
-<td>1972 Dec 10  
-</td>
-
-<td>22:35:14  
-</td>
-
-<td>228 km  
-</td>
-
-</tr>
-
-<tr>
-
-<td>18.4°  
-</td>
-
-<td>262.9°  
-</td>
-
-<td>Lunar Orbiter LO-IV-191H  
-</td>
-
-<td>1967 May 25  
-</td>
-
-<td>09:47:06  
-</td>
-
-<td>5503 km  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+|Altitude|Azimuth | ID |Date |Time (UT)  |Spacecraft Altitude  |
+|-----|-----|-----|-----|-----|-----|
+|? |? |Clementine|? |? |? |
+|24.8° |102.1° |Apollo AS17-M-0287|1972 Dec 10 |22:33:33  |222 km  |
+|24.8° |102.1° |Apollo AS17-M-0291 |1972 Dec 10 |22:35:14 |228 km  |
+|18.4° |262.9° |Lunar Orbiter LO-IV-191H|1967 May 25 |09:47:06 |5503 km |
 
 The Clementine image was drawn using the ULCN 2005 [Warped Basemap](Clementine.html). It clearly represents a high sun angle, but the dates and times of the individual frames used to construct specific portions of the basemap are unknown.  
 
