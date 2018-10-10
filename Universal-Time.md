@@ -4,11 +4,9 @@
 
 # Table of Contents
 
-[Setting Time](#Setting%20Time)
-
+[Setting Time](Setting%20Time)
 [Description](Setting%20Time-Description)
-
-[Details](#Setting Time-Details)
+[Details](Setting%20Time-Details)
 
 
 
