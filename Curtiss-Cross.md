@@ -100,7 +100,7 @@ The following images have be remapped to zero libration views with an LTVT Zoom 
 </td>
 
 <td>
-<a href="files/CurtissCross_DanaThompson_LTVT.JPG"><img src="files/CurtissCross_DanaThompson_LTVT.JPG.JPG" width="100"  /></a>
+<a href="files/CurtissCross_DanaThompson_LTVT.JPG"><img src="files/CurtissCross_DanaThompson_LTVT.JPG" width="100"  /></a>
 </td>
 
 <td>
