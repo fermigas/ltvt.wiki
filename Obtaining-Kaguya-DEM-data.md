@@ -107,11 +107,11 @@ These are contained within files of the same name, but with a ".sl2" extension, 
 
 ### UPDATE Oct 10, 2018:  The steps below might not be necessary.  Here are direct links to the above files: 
 
-[LALT_GGT_MAP.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/data/LALT_GGT_MAP.IMG)  
+[LALT_GGT_MAP.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/data/LALT_GGT_MAP.IMG) taken from index [folder](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-ggt-map-v2.0/)
 
-[LALT_GT_NP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/data/LALT_GT_NP_IMG.IMG) 
+[LALT_GT_NP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/data/LALT_GT_NP_IMG.IMG) taken from index [folder](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/) 
 
-[LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG)
+[LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG) taken from index [folder](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/)
 
 
 ***
