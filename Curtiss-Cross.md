@@ -259,10 +259,10 @@ Here are the images with an LTVT Zoom of 20.
 <td>LO-IV-120H  
 </td>
 
-<td>[LM-76](http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76)  
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76">LM-76</a> 
 </td>
 
-<td>[LAC-76](http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76)  
+<td><a href="http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76">LAC-76</a> 
 </td>
 
 <td>CLA Plate E16  
@@ -294,6 +294,7 @@ Here are the images with an LTVT Zoom of 20.
 </tbody>
 
 </table>
+
 
 Unfortunately, no good images with sunset angles between 4 and 13°, nor sunrise angles below 4°, have been found. In general, the "cross" seems to look most X-like when the sun angle is around 1.5° from the west. Yet it seems odd that with some monitors the feature looks remarkably X-like in the tiny thumbnail of the relatively high sun Consolidated Lunar Atlas Plate E19\. It does not look at all X-like in the full-sized screenshot of the same image. Low resolution seems to enhance the appearance.  
 
