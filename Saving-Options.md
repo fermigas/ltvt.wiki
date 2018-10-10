@@ -10,7 +10,7 @@ Many of the settings of LTVT, such as what colors it uses and what files it atte
 
 ## <a name="Saving Options-Details"></a>Details
 
-*   In the [Files menu](Files%20menu.html) at the upper left of the LTVT [Main Screen](Main%20Screen.html) there is a clickable option to save **all** the current options. This produces a Windows file-saving dialog box:  
+*   In the [Files menu](Files%20menu) at the upper left of the LTVT [Main Screen](Main%20Screen) there is a clickable option to save **all** the current options. This produces a Windows file-saving dialog box:  
     ![Save_Options_dialog.gif](files/Save_Options_dialog.gif "Save_Options_dialog.gif")  
     The options are normally written to the file named **LTVT.ini**, but you can save the current options to a file of a different name and later [retrieve them](Changing%20INI%20file) from that file.
 
