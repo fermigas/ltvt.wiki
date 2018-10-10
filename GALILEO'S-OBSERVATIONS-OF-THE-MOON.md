@@ -14,11 +14,11 @@ Frequent reference will be made to certain images published by and thought to ha
 
 <td>Jan. 7, 1610 Letter (IMSS)</td>
 
-<td>[L1 - L3](files/GalileosMoonDrawingsFiles/10-274-1.jpg "Open drawings L1 - L3 from IMSS in a new window")</td>
+<td>![L1 - L3](files/GalileosMoonDrawingsFiles/10-274-1.jpg)</td>
 
-<td>[C1 - C4 & L4](files/GalileosMoonDrawingsFiles/10-275-1.jpg "Open drawings C1 - C4 & L4 from IMSS in a new window")</td>
+<td>![C1 - C4 & L4](files/GalileosMoonDrawingsFiles/10-275-1.jpg)</td>
 
-<td>[L5](files/GalileosMoonDrawingsFiles/10-276-1.jpg "Open drawing L5 from IMSS in a new window")</td>
+<td>![L5](files/GalileosMoonDrawingsFiles/10-276-1.jpg)</td>
 
 </tr>
 
