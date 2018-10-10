@@ -285,19 +285,19 @@ The following views compare selected images to the topographic interpretation of
     <tr>
         <td>
 <a href="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG">
-<img src="files/external-c69a06b2464b509547ba5757ec77acd7http://ltvt.wikispaces.com/file/thumbnail/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64"  /></a>
+<img src="files/CurtissCross_LO-IV-120H_LTVT-detail-50X.JPG?size=64"  /></a>
 </td>
         <td>
 <a href="files/LM76_LTVT-detail-50X.JPG">
-<img src="files/external-549b4dabbc6ef9aa150753af9854164chttp://ltvt.wikispaces.com/file/thumbnail/LM76_LTVT-detail-50X.JPG?size=64"  /></a>
+<img src="files/LM76_LTVT-detail-50X.JPG?size=64"  /></a>
 </td>
         <td>
 <a href="files/LAC76_LTVT-detail-50X.JPG">
-<img src="files/LAC76_LTVT-detail-50X.JPG" /></a>
+<img src="files/LAC76_LTVT-detail-50X.JPG" width="100"/></a>
 </td>
         <td>
 <a href="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG">
-<img src="files/external-8a19b4ac42e565a910ceee2b8aed8f65"  /></a>
+<img src="files/CurtissCross_MichaelTheusner_LTVT-detail-50X.JPG" width="100" /></a>
 </td>
     </tr>
     <tr>
