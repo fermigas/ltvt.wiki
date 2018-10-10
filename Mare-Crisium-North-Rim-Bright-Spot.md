@@ -254,7 +254,7 @@ So that they can be superimposed on one another by opening in separate browser t
 | 11.4°  |  18.8°  |  21.0°  |27.6°  |32.2°  |33.0°  | 20.0° | 
 |--------|---------|---------|-------|-------|-------|-------|
 
-![](files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG) |![](files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG)  
+|![](files/NorthCrisium_BrightSpot_Henrik_CLA_LTVT.JPG) |![](files/MareCrisium_NorthRim_BrightSpot_BobPilz_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C2_LTVT.JPG)  
 | ![](files/MareCrisium_NorthRim_BrightSpot_AchilleGiordano_LTVT.JPG) 
 | ![](files/NorthCrisium_BrightSpot_Henrik_CLA2_LTVT.JPG) | ![](files/MareCrisium_NorthRim_BrightSpot_AstronoMinsk_LTVT.JPG) | ![](files/NorthCrisium_BrightSpot_CLA_C1_LTVT.JPG) |  
 
