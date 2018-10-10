@@ -26,7 +26,7 @@ Program to assist in the calibration of individual Clementine frames.
     *   [ULCN2005-pixel-measures.dat](http://pubs.usgs.gov/of/2006/1367/solution/ULCN2005-pixel-measures.dat) _(44 MB; rev. 12 Dec 2005; in the "solution" directory)_
     *   [ID_KEY_FSC.csv](http://pubs.usgs.gov/of/2006/1367/derived/ID_KEY_FSC.csv) _(1.7 MB; rev. 10 Jan 2007; in the "derived" directory)_
 
-*   It also needs the LTVT-readable ULCN2005 dot file from the LTVT [dot files](dot%20files.html) download page.
+*   It also needs the LTVT-readable ULCN2005 dot file from the LTVT [dot files](dot%20files) download page.
 
 ## <a name="operation"></a>Operation
 
