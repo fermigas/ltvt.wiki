@@ -106,7 +106,7 @@ LALT_GT_SP_IMG.IMG
 
 [LALT_GT_NP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-np-img-v2.0/data/LALT_GT_NP_IMG.IMG) 
 
-[LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG]
+[LALT_GT_SP_IMG.IMG](https://darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/data/LALT_GT_SP_IMG.IMG)
 
 These are contained within files of the same name, but with a ".sl2" extension, which have to be downloaded and unzipped, as explained below.  
 
