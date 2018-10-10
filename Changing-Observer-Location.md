@@ -8,11 +8,11 @@
 
 [Changing Observer Location](#Changing%20Observer%20Location)
 
-[Description](#Changing%20Observer%20Location-Description)
+[Description](Changing%20Observer%20Location#Changing%20Observer%20Location-Description)
 
-[Details](#Changing%20Observer%20Location-Details)
+[Details](Changing%20Observer%20Location#Changing%20Observer%20Location-Details)
 
-[Additional Information](#Changing%20Observer%20Location-Additional%20Information)
+[Additional Information](Changing%20Observer%20Location#Changing%20Observer%20Location-Additional%20Information)
 
 
 ## <a name="Changing Observer Location-Description"></a>Description
