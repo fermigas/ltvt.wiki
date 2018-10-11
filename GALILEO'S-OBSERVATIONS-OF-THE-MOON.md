@@ -8,8 +8,8 @@ Frequent reference will be made to certain images published by and thought to ha
 | | | | |
 |---|---|---|---|
 |Jan. 7, 1610 Letter (IMSS)|![L1 - L3](files/GalileosMoonDrawingsFiles/10-274-1.jpg)|![C1 - C4 & L4](files/GalileosMoonDrawingsFiles/10-275-1.jpg)|![L5](files/GalileosMoonDrawingsFiles/10-276-1.jpg)|
-|Engravings (IMSS, Venice ed.)|![E1](files/GalileosMoonDrawingsFiles/03-63.jpg|![E2 E4](files/GalileosMoonDrawingsFiles/03-66.jpg)|![E3 & E4](files/GalileosMoonDrawingsFiles/03-67.jpg)|
-|Wash Drawings (BNCF)|[F1 - F6](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2328%23r|[F7](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2329%23v)|
+|Engravings (IMSS, Venice ed.)|![E1](files/GalileosMoonDrawingsFiles/03-63.jpg)|![E2 E4](files/GalileosMoonDrawingsFiles/03-66.jpg)|![E3 & E4](files/GalileosMoonDrawingsFiles/03-67.jpg)|
+|Wash Drawings (BNCF)|[F1 - F6](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2328%23r)|[F7](http://193.206.206.9/cgi-galileo/viewimg.pl?nfolio=48&frame=img&key=2%2329%23v)|
 |Perspective Sketches (IMSS)|[M1 - M5](http://moro.imss.fi.it/lettura/LetturaWEB.DLL?VOL=3&VOLPAG=950)|
 
 
