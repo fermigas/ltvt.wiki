@@ -17,7 +17,7 @@ Many resources that can enrich your use of the the program can be found here [Do
 
 If you want to learn how to use LTVT, you can hardly do better than [LTVT-function-details](LTVT-function-details).
 
-Source code can be obtained here: [Github LTVT Repository](https://github.com/fermigas/ltvt/tree/master).  You can find the source code for older versions by choosing its branch in the link above or by following links from the  [Source Code Archive](https://github.com/fermigas/ltvt/wiki/Download%20Archive#source-code) which contains zipped version of older source code.  
+Source code can be obtained here: [Github LTVT Repository](https://github.com/fermigas/ltvt/tree/master).  You can find the source code for older versions by choosing its branch in the link above or by following links from the  [Source Code Archive](https://github.com/fermigas/ltvt/wiki/Download%20Archive#source-code) which contains zipped versions of older source code.  
 
 Here's the Original Home Page Content, which you can also find on the [Wayback Machine](https://web.archive.org/web/20180605182439/https://ltvt.wikispaces.com/LTVT)
 ***
