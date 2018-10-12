@@ -92,6 +92,8 @@ LTVT is written in the Delphi 6 programming language (a Windows-oriented dialect
 
 *   [LTVT_Source_Code_v0_21_4.zip](files/LTVT_Source_Code_v0_21_4.zip) _(328 KB; <span style="color: #ff0000;">rev. 8 Nov 2010</span>)_
 
+* The latest source code is also available on [Github](https://github.com/fermigas/ltvt/tree/master)
+
 ## <a name="LTVT Program Download-Download Archive"></a>Download Archive
 
 [Archive](Download%20Archive) of past release files and source code  
