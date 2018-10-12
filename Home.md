@@ -13,7 +13,7 @@ So we took him up on it.  You'll likely see links that don't work and images tha
 
 If you want to get the program or code the [LTVT Program Downloads](LTVT%20Download) page has you covered.  
 
-Many resources that can enrich your use of the the program [Downloads](Downloads) can be found here.  
+Many resources that can enrich your use of the the program can be found here [Downloads](Downloads).  
 
 If you want to learn how to use LTVT, you can hardly do better than [LTVT-function-details](LTVT-function-details).
 
