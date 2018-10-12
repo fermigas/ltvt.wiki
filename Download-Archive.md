@@ -145,19 +145,27 @@ _(for current source code go to [LTVT Download page](LTVT%20Download#LatestSourc
 *   [LTVT_Source_Code_v0_19_9.zip](files/LTVT_Source_Code_v0_19_9.zip) _(290 KB; rev. 20 Mar 2009)_
 *      [Github branch MAR_20_2009_v0_19_9](https://github.com/fermigas/ltvt/tree/MAR_20_2009_v0_19_9)
 *   [LTVT_Source_Code_v0_19_8.zip](files/LTVT_Source_Code_v0_19_8.zip) _(290 KB; rev. 6 Mar 2009)_
-*      [Github branch MAR_06_2009_v0_19_8](https://github.com/fermigas/ltvt/tree/MAR_06_2009_v0_19_8)
+=====>   Github branch: [Github branch MAR_06_2009_v0_19_8](https://github.com/fermigas/ltvt/tree/MAR_06_2009_v0_19_8)
+
 *   [LTVT_Source_Code_v0_19_7.zip](files/LTVT_Source_Code_v0_19_7.zip) _(287 KB; rev. 28 Nov 2008-- replaces version released on 26 Nov)_
-*      [Github branch NOV_28_2008_v0_19_7](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_7)
+
+=====>   Github branch: [Github branch NOV_28_2008_v0_19_7](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_7)
+
 *   [LTVT_Source_Code_v0_19_6.zip](files/LTVT_Source_Code_v0_19_6.zip) _(285 KB; rev. 22 Nov 2008)_
-*      [Github branch NOV_28_2008_v0_19_6](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_6)
+
+=====>   Github branch: [Github branch NOV_28_2008_v0_19_6](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_6)
+
 *   [LTVT_Source_Code_v0_19_5.zip](files/LTVT_Source_Code_v0_19_5.zip) _(281 KB; rev. 20 Nov 2008)_
-*      [Github branch NOV_20_2008_v0_19_5](https://github.com/fermigas/ltvt/tree/NOV_20_2008_v0_19_5)
+
+=====>   Github branch: [Github branch NOV_20_2008_v0_19_5](https://github.com/fermigas/ltvt/tree/NOV_20_2008_v0_19_5)
 
 *   [LTVT_Source_Code_v0_19_4.zip](files/LTVT_Source_Code_v0_19_4.zip) _(281 KB; rev. 15 Nov 2008)_
-**   Github branch: [NOV_15_2008_v0_19_4](https://github.com/fermigas/ltvt/tree/NOV_15_2008_v0_19_4)
+
+=====>   Github branch: [NOV_15_2008_v0_19_4](https://github.com/fermigas/ltvt/tree/NOV_15_2008_v0_19_4)
 
 *   [LTVT_Source_Code_v0_19_3.zip](files/LTVT_Source_Code_v0_19_3.zip) _(278 KB; rev. 7 Nov 2008)_
-**   Github branch: [NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
+
+=====>   Github branch: [NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
 
 * * *
 
