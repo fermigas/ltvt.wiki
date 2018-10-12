@@ -50,14 +50,6 @@ Programming style is quite idiosyncratic, and attempting to make sense of other 
 
 Good luck to all those who try to make use of this information!  
 
-If you have any questions, I can be contacted at:
-
-  jimmosher@yahoo.com
-
-The website for the project is:
-
-  http://ltvt.wikispaces.com/
-
 
 Jim Mosher 
 March 6, 2008
