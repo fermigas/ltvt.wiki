@@ -33,8 +33,8 @@ _Note: the pixel scale of these images is identical to that of the scanned image
 
 **Composites of low resolution scans from the [LPI website](http://www.lpi.usra.edu/resources/lunar_orbiter/)**
 
-*   iv_027_h1_h2_h3.JPG _(29 Sep 2007, 558 kb)_ : [![external image iv_027_h1_h2_h3.JPG](files/external-a062d846e23377ff86b8e57b75f55b2b.JPG "external image iv_027_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/iv_027_h1_h2_h3.JPG)
-*   iv_038_h1_h2_h3.JPG _(19 Oct 2007, 544 kb)_ : [![external image iv_038_h1_h2_h3.JPG](files/external-e69b8ed5c5d74a73366dd32d0d98ecc3.JPG "external image iv_038_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/iv_038_h1_h2_h3.JPG)
+*   iv_027_h1_h2_h3.JPG _(29 Sep 2007, 558 kb)_ : ![iv_027_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/iv_027_h1_h2_h3.JPG)
+*   iv_038_h1_h2_h3.JPG _(19 Oct 2007, 544 kb)_ : ![iv_038_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/iv_038_h1_h2_h3.JPG)
 
 **Composites of high resolution scans from the [USGS website](http://astrogeology.usgs.gov/lo-cgi-bin/frameListPage.pl?listing=alpha)**
 
@@ -158,23 +158,23 @@ _Note: the pixel scale of these images is identical to that of the scanned image
 *   4193_h1_h2_h3.JPG _(27 Apr 2007, 6785 kb)_    [link](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/4193_h1_h2_h3.JPG)
 *   4194_h1_h2_h3.JPG _(20 Sep 2007, 7083 kb)_    [link](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/4194_h1_h2_h3.JPG)
 *   4195_h1_h2_h3.JPG _(20 Sep 2007, 8903 kb)_    [link](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/4195_h1_h2_h3.JPG)
-*   4196_h2_h3.JPG _(20 Sep 2007, 3008 kb)_ : [![external image 4196_h2_h3.JPG](files/external-539464289b9a2e1cbb57daa18df969c1.JPG "external image 4196_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/4196_h2_h3.JPG)
+*   4196_h2_h3.JPG _(20 Sep 2007, 3008 kb)_ : ![4196_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/4196_h2_h3.JPG)
 
 **Composites of high resolution scans from the [USGS HiRes website](http://astrogeology.usgs.gov/lo-cgi-bin/vhFrameListPage.pl?listing=alpha)**
 
-*   vhr_3132_h1_h2_h3.JPG _(30 Aug 2007, 7460 kb)_ : [![external image vhr_3132_h1_h2_h3.JPG](files/external-b522286251babce6a5d288e05415c97c.JPG "external image vhr_3132_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3132_h1_h2_h3.JPG)
-*   vhr_3133_h1_h2_h3.JPG _(30 Aug 2007, 8634 kb)_ : [![external image vhr_3133_h1_h2_h3.JPG](files/external-08ec332fae761bf0ab5140956eb7644f.JPG "external image vhr_3133_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3133_h1_h2_h3.JPG)
-*   vhr_3134_h1_h2_h3.JPG _(30 Aug 2007, 7630 kb)_ : [![external image vhr_3134_h1_h2_h3.JPG](files/external-c168ce1159dd29b013e912434a611310.JPG "external image vhr_3134_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3134_h1_h2_h3.JPG)
-*   vhr_3135_h1_h2_h3.JPG _(30 Aug 2007, 8984 kb)_ : [![external image vhr_3135_h1_h2_h3.JPG](files/external-96b466121302f08edf7efc2382b9a409.JPG "external image vhr_3135_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3135_h1_h2_h3.JPG)
-*   vhr_3153_h1_h2_h3.JPG _(25 Aug 2007, 9402 kb)_ : [![external image vhr_3153_h1_h2_h3.JPG](files/external-51d58ee2af95de39cd9add3077fbed0e.JPG "external image vhr_3153_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3153_h1_h2_h3.JPG)
+*   vhr_3132_h1_h2_h3.JPG _(30 Aug 2007, 7460 kb)_ : ![vhr_3132_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3132_h1_h2_h3.JPG)
+*   vhr_3133_h1_h2_h3.JPG _(30 Aug 2007, 8634 kb)_ : ![vhr_3133_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3133_h1_h2_h3.JPG)
+*   vhr_3134_h1_h2_h3.JPG _(30 Aug 2007, 7630 kb)_ : ![vhr_3134_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3134_h1_h2_h3.JPG)
+*   vhr_3135_h1_h2_h3.JPG _(30 Aug 2007, 8984 kb)_ : ![vhr_3135_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3135_h1_h2_h3.JPG)
+*   vhr_3153_h1_h2_h3.JPG _(25 Aug 2007, 9402 kb)_ : ![vhr_3153_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_3153_h1_h2_h3.JPG)
 
 *   5026_h1_h2_h3.JPG _(22 Sep 2007, 5132 kb)_    [link](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/5026_h1_h2_h3.JPG)
 *   5030_h1_h2_h3.JPG _(22 Sep 2007, 5667 kb)_    [link](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/5030_h1_h2_h3.JPG)
-*   vhr_5070_h1_h2_h3.JPG _(5 Sep 2007, 6479 kb)_ : [![external image vhr_5070_h1_h2_h3.JPG](files/external-23876ad150a75c43facfbf1e950d1f36.JPG "external image vhr_5070_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5070_h1_h2_h3.JPG)
-*   vhr_5075_h1_h2_h3.JPG _(26 Aug 2007, 9811 kb)_ : [![external image vhr_5075_h1_h2_h3.JPG](files/external-e3e57bb0a6b4cccf26a51a3376b37280.JPG "external image vhr_5075_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5075_h1_h2_h3.JPG)
-*   vhr_5076_h1_h2_h3.JPG _(26 Aug 2007, 10421 kb)_ : [![external image vhr_5076_h1_h2_h3.JPG](files/external-9a80191afcbd1daea288a815022284e6.JPG "external image vhr_5076_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5076_h1_h2_h3.JPG)
-*   vhr_5078_h1_h2_h3.JPG _(27 Aug 2007, 6320 kb)_ : [![external image vhr_5078_h1_h2_h3.JPG](files/external-fff4d59460f19d139f80f13f47accf5d.JPG "external image vhr_5078_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5078_h1_h2_h3.JPG)
-*   vhr_5125_h1_h2_h3.JPG _(17 Jul 2008, 6811 kb)_ : [![external image vhr_5125_h1_h2_h3.JPG](files/external-168f9e56e569dc9eca209e711a5df3db.JPG "external image vhr_5125_h1_h2_h3.JPG")](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5125_h1_h2_h3.JPG)
+*   vhr_5070_h1_h2_h3.JPG _(5 Sep 2007, 6479 kb)_ : ![vhr_5070_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5070_h1_h2_h3.JPG)
+*   vhr_5075_h1_h2_h3.JPG _(26 Aug 2007, 9811 kb)_ : ![vhr_5075_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5075_h1_h2_h3.JPG)
+*   vhr_5076_h1_h2_h3.JPG _(26 Aug 2007, 10421 kb)_ : ![vhr_5076_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5076_h1_h2_h3.JPG)
+*   vhr_5078_h1_h2_h3.JPG _(27 Aug 2007, 6320 kb)_ : ![vhr_5078_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5078_h1_h2_h3.JPG)
+*   vhr_5125_h1_h2_h3.JPG _(17 Jul 2008, 6811 kb)_ : ![vhr_5125_h1_h2_h3.JPG](https://raw.githubusercontent.com/wiki/fermigas/LunarOrbiterComposites/files/vhr_5125_h1_h2_h3.JPG)
 
 * * *
 
