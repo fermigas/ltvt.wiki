@@ -124,53 +124,69 @@ Previous versions (no longer current):
 
 _(for current source code go to [LTVT Download page](LTVT%20Download#LatestSourceCode))_  
 
-*   [LTVT_Source_Code_v0_21_3_1.zip](files/LTVT_Source_Code_v0_21_3_1.zip) _(324 KB; rev. 29 Apr 2010)_
-*      [Github branch APR_29_2010_v0_21_3_1](https://github.com/fermigas/ltvt/tree/APR_29_2010_v0_21_3_1)
-*   [LTVT_Source_Code_v0_21_2.zip](files/LTVT_Source_Code_v0_21_2.zip) _(324 KB; rev. 21 Mar 2010)_
-*      [Github branch MAR_21_201_v0_21_2](https://github.com/fermigas/ltvt/tree/MAR_21_201_v0_21_2)
-*   [LTVT_Source_Code_v0_21_1.zip](files/LTVT_Source_Code_v0_21_1.zip) _(321 KB; rev. 6 Mar 2010)_
-*      [Github branch MAR_06_2010_v0_21_1](https://github.com/fermigas/ltvt/tree/MAR_06_2010_v0_21_1)
-*   [LTVT_Source_Code_v0_21.zip](files/LTVT_Source_Code_v0_21.zip) _(320 KB; rev. 4 Mar 2010)_
-*      [Github branch MAR_4_2010_v0_21](https://github.com/fermigas/ltvt/tree/MAR_4_2010_v0_21)
-*   [LTVT_Source_Code_v0_20_2.zip](files/LTVT_Source_Code_v0_20_2.zip) _(292 KB; rev. 21 Jan 2010)_
-*      [Github branch JAN_22_2010_v0_20_2](https://github.com/fermigas/ltvt/tree/JAN_22_2010_v0_20_2)
-*   [LTVT_Source_Code_v0_20_1.zip](files/LTVT_Source_Code_v0_20_1.zip) _(291 KB; rev. 16 Jan 2010)_
-*      [Github branch JAN_16_2010_v0_20_1](https://github.com/fermigas/ltvt/tree/JAN_16_2010_v0_20_1)
+[LTVT_Source_Code_v0_21_3_1.zip](files/LTVT_Source_Code_v0_21_3_1.zip) _(324 KB; rev. 29 Apr 2010)_
+
+* Github branch: [APR_29_2010_v0_21_3_1](https://github.com/fermigas/ltvt/tree/APR_29_2010_v0_21_3_1)
+***
+[LTVT_Source_Code_v0_21_2.zip](files/LTVT_Source_Code_v0_21_2.zip) _(324 KB; rev. 21 Mar 2010)_
+
+* Github branch: [MAR_21_201_v0_21_2](https://github.com/fermigas/ltvt/tree/MAR_21_201_v0_21_2)
+***
+[LTVT_Source_Code_v0_21_1.zip](files/LTVT_Source_Code_v0_21_1.zip) _(321 KB; rev. 6 Mar 2010)_
+
+* Github branch: [MAR_06_2010_v0_21_1](https://github.com/fermigas/ltvt/tree/MAR_06_2010_v0_21_1)
+***
+[LTVT_Source_Code_v0_21.zip](files/LTVT_Source_Code_v0_21.zip) _(320 KB; rev. 4 Mar 2010)_
+
+* Github branch: [MAR_4_2010_v0_21](https://github.com/fermigas/ltvt/tree/MAR_4_2010_v0_21)
+***
+[LTVT_Source_Code_v0_20_2.zip](files/LTVT_Source_Code_v0_20_2.zip) _(292 KB; rev. 21 Jan 2010)_
+
+* Github branch: [JAN_22_2010_v0_20_2](https://github.com/fermigas/ltvt/tree/JAN_22_2010_v0_20_2)
+***
+[LTVT_Source_Code_v0_20_1.zip](files/LTVT_Source_Code_v0_20_1.zip) _(291 KB; rev. 16 Jan 2010)_
+
+* Github branch: [JAN_16_2010_v0_20_1](https://github.com/fermigas/ltvt/tree/JAN_16_2010_v0_20_1)
 ***
 [LTVT_Source_Code_v0_20.zip](files/LTVT_Source_Code_v0_20.zip) _(288 KB; rev. 28 Nov 2009)_
-Github branch: [NOV_28_2009_v0_20](https://github.com/fermigas/ltvt/tree/NOV_28_2009_v0_20)
+
+* Github branch: [NOV_28_2009_v0_20](https://github.com/fermigas/ltvt/tree/NOV_28_2009_v0_20)
 ***
 [LTVT_Source_Code_v0_19_10_1.zip](files/LTVT_Source_Code_v0_19_10_1.zip) _(299 KB; rev. 25 Mar 2009)_
-Github branch: [MAR_25_2009_v0_19_10_1](https://github.com/fermigas/ltvt/tree/MAR_25_2009_v0_19_10_1)
+
+* Github branch: [MAR_25_2009_v0_19_10_1](https://github.com/fermigas/ltvt/tree/MAR_25_2009_v0_19_10_1)
 ***
 [LTVT_Source_Code_v0_19_10.zip](files/LTVT_Source_Code_v0_19_10.zip) _(296 KB; rev. 24 Mar 2009)_
+
 * Github branch: [MAR_24_2009_v0_19_10](https://github.com/fermigas/ltvt/tree/MAR_24_2009_v0_19_10)
 ***
 [LTVT_Source_Code_v0_19_9.zip](files/LTVT_Source_Code_v0_19_9.zip) _(290 KB; rev. 20 Mar 2009)_
+
 * Github branch: [MAR_20_2009_v0_19_9](https://github.com/fermigas/ltvt/tree/MAR_20_2009_v0_19_9)
 ***
 [LTVT_Source_Code_v0_19_8.zip](files/LTVT_Source_Code_v0_19_8.zip) _(290 KB; rev. 6 Mar 2009)_
-Github branch: [MAR_06_2009_v0_19_8](https://github.com/fermigas/ltvt/tree/MAR_06_2009_v0_19_8)
+
+* Github branch: [MAR_06_2009_v0_19_8](https://github.com/fermigas/ltvt/tree/MAR_06_2009_v0_19_8)
 ***
 [LTVT_Source_Code_v0_19_7.zip](files/LTVT_Source_Code_v0_19_7.zip) _(287 KB; rev. 28 Nov 2008-- replaces version released on 26 Nov)_
 
-Github branch: [NOV_28_2008_v0_19_7](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_7)
+* Github branch: [NOV_28_2008_v0_19_7](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_7)
 ***
 [LTVT_Source_Code_v0_19_6.zip](files/LTVT_Source_Code_v0_19_6.zip) _(285 KB; rev. 22 Nov 2008)_
 
-Github branch: [NOV_28_2008_v0_19_6](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_6)
+* Github branch: [NOV_28_2008_v0_19_6](https://github.com/fermigas/ltvt/tree/NOV_28_2008_v0_19_6)
 ***
 [LTVT_Source_Code_v0_19_5.zip](files/LTVT_Source_Code_v0_19_5.zip) _(281 KB; rev. 20 Nov 2008)_
 
-Github branch: [NOV_20_2008_v0_19_5](https://github.com/fermigas/ltvt/tree/NOV_20_2008_v0_19_5)
+* Github branch: [NOV_20_2008_v0_19_5](https://github.com/fermigas/ltvt/tree/NOV_20_2008_v0_19_5)
 ***
 [LTVT_Source_Code_v0_19_4.zip](files/LTVT_Source_Code_v0_19_4.zip) _(281 KB; rev. 15 Nov 2008)_
 
-Github branch: [NOV_15_2008_v0_19_4](https://github.com/fermigas/ltvt/tree/NOV_15_2008_v0_19_4)
+* Github branch: [NOV_15_2008_v0_19_4](https://github.com/fermigas/ltvt/tree/NOV_15_2008_v0_19_4)
 ***
 [LTVT_Source_Code_v0_19_3.zip](files/LTVT_Source_Code_v0_19_3.zip) _(278 KB; rev. 7 Nov 2008)_
 
-Github branch: [NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
+* Github branch: [NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
 
 * * *
 
