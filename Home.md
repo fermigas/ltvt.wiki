@@ -11,41 +11,33 @@ October 2018 Update:  Welcome to a fork of the LTVT wiki.  LTVT lost their home 
 Source code can be obtained here: [Github LTVT Repository](https://github.com/fermigas/ltvt/tree/master).  You can find the source code for older versions by choosing its branch in the link above or by following links from the  [Source Code Archive](https://github.com/fermigas/ltvt/wiki/Download%20Archive#source-code) which contains zipped version of older source code.  
 
 
-Original Home Page Content
-
-<div class="wiki wikiPage" id="content_view">
+# Original Home Page Content
 
 # <a name="Lunar Terminator Visualization Tool"></a>Lunar Terminator Visualization Tool
 
-<div id="toc">
-
 # Table of Contents
 
-<div style="margin-left: 1em;">[Lunar Terminator Visualization Tool](#Lunar Terminator Visualization Tool)</div>
+[Description](#description)
 
-<div style="margin-left: 2em;">[Description](#Lunar Terminator Visualization Tool-Description)</div>
+[Design Goals](#design-goals)
 
-<div style="margin-left: 2em;">[Design Goals](#Lunar Terminator Visualization Tool-Design Goals)</div>
+[Features](#features)
 
-<div style="margin-left: 2em;">[Features](#Lunar Terminator Visualization Tool-Features)</div>
+[System Requirements](#system-requirements)
 
-<div style="margin-left: 2em;">[System Requirements](#Lunar Terminator Visualization Tool-System Requirements)</div>
+[Additional Information](#additional-information)
 
-<div style="margin-left: 2em;">[Additional Information](#Lunar Terminator Visualization Tool-Additional Information)</div>
-
-</div>
-
-## <a name="Lunar Terminator Visualization Tool-Description"></a>Description
+## <a name="description"></a>Description
 
 The **Lunar Terminator Visualization Tool** (**LTVT**) is a free software tool for the intermediate to advanced student of lunar topography. It permits Moon images in a variety of formats to be located, viewed and compared with a uniform set of tools. It also permits highly accurate measurements to be made on those images.  
 
-## <a name="Lunar Terminator Visualization Tool-Design Goals"></a>Design Goals
+## <a name="design-goals"></a>Design Goals
 
 *   Accuracy
 *   Configurable and expandable by end user
 *   Ease of use
 
-## <a name="Lunar Terminator Visualization Tool-Features"></a>Features
+## <a name="features"></a>Features
 
 *   Displays orthographic views of the Moon from any user-selected angle
 *   Can paint the lunar sphere with a variety of user-supplied imagery:
@@ -77,14 +69,14 @@ The **Lunar Terminator Visualization Tool** (**LTVT**) is a free software tool f
     *   Counting number of displayed dots.
     *   Saving annotated version of current screen display.
 
-## <a name="Lunar Terminator Visualization Tool-System Requirements"></a>System Requirements
+## <a name="system-requirements"></a>System Requirements
 
 *   LTVT works only on Windows-compatible PC's
 *   It displays best using the "Windows Classic" desktop theme (simple window borders)
 
-## <a name="Lunar Terminator Visualization Tool-Additional Information"></a>Additional Information
+## <a name="additional-information"></a>Additional Information
 
-*   [History of LTVT](/web/20180605182439/https://ltvt.wikispaces.com/History%20of%20LTVT)
+*   [History of LTVT](History%20of%20LTVT)
 
 * * *
 
