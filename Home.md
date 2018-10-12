@@ -1,21 +1,30 @@
-### Lunar Terminator Visualization Tool
+# Lunar Terminator Visualization Tool
 
-October 2018 Update:  Welcome to a fork of the LTVT wiki.  LTVT lost their home when wikispaces shut down, as did several other terrific websites  ([LPOD](https://www2.lpod.org/wiki/)  [The Moon Wiki](https://the-moon.us/wiki/Main_Page)).  Luckily, they are back up and we'll try here to get the LTVT site on its feet.  You'll likely see links that don't work and images that aren't loading.  As long as you're reading this sentence we're working on it.     
+## October 2018 Update 
+(click [here](#ltvt) to skip to the original home page's content)  
 
-[Downloads](Downloads)
+Welcome to a fork of the LTVT wiki.  LTVT lost their home when wikispaces shut down, as did several other terrific websites  ([LPOD](https://www2.lpod.org/wiki/)  [The Moon Wiki](https://the-moon.us/wiki/Main_Page)).  Luckily, they are back up and we're trying here to get the LTVT site on its feet. 
 
-[LTVT Program Downloads](LTVT%20Download)
+This isn't the official site, but the original author Jim Mosher was kind enough to provide permission and a huge archive of files (through John Moore on [Cloudy Nights](https://www.cloudynights.com/topic/623894-long-term-status-of-lunar-terminator-visualization-tool/#entry8879915)): 
 
-[LTVT-function-details](LTVT-function-details)
+_"None of this was ever intended to be proprietary, so anyone who would like to is welcome to post it wherever they like, and do with it whatever they like." Jim Mosher_ 
+
+So we took him up on it.  You'll likely see links that don't work and images that aren't loading.  As long as you're reading this sentence we're working on it.     
+
+If you want to get the program or code the [LTVT Program Downloads](LTVT%20Download) page has you covered.  
+
+Many resources that can enrich your use of the the program [Downloads](Downloads) can be found here.  
+
+If you want to learn how to use LTVT, you can hardly do better than [LTVT-function-details](LTVT-function-details).
 
 Source code can be obtained here: [Github LTVT Repository](https://github.com/fermigas/ltvt/tree/master).  You can find the source code for older versions by choosing its branch in the link above or by following links from the  [Source Code Archive](https://github.com/fermigas/ltvt/wiki/Download%20Archive#source-code) which contains zipped version of older source code.  
 
+Here's the Original Home Page Content:
+***
 
-# Original Home Page Content
+## <a name="ltvt"></a>Lunar Terminator Visualization Tool
 
-# <a name="Lunar Terminator Visualization Tool"></a>Lunar Terminator Visualization Tool
-
-# Table of Contents
+### Table of Contents
 
 [Description](#description)
 
@@ -27,17 +36,17 @@ Source code can be obtained here: [Github LTVT Repository](https://github.com/fe
 
 [Additional Information](#additional-information)
 
-## <a name="description"></a>Description
+### <a name="description"></a>Description
 
 The **Lunar Terminator Visualization Tool** (**LTVT**) is a free software tool for the intermediate to advanced student of lunar topography. It permits Moon images in a variety of formats to be located, viewed and compared with a uniform set of tools. It also permits highly accurate measurements to be made on those images.  
 
-## <a name="design-goals"></a>Design Goals
+### <a name="design-goals"></a>Design Goals
 
 *   Accuracy
 *   Configurable and expandable by end user
 *   Ease of use
 
-## <a name="features"></a>Features
+### <a name="features"></a>Features
 
 *   Displays orthographic views of the Moon from any user-selected angle
 *   Can paint the lunar sphere with a variety of user-supplied imagery:
@@ -69,12 +78,12 @@ The **Lunar Terminator Visualization Tool** (**LTVT**) is a free software tool f
     *   Counting number of displayed dots.
     *   Saving annotated version of current screen display.
 
-## <a name="system-requirements"></a>System Requirements
+### <a name="system-requirements"></a>System Requirements
 
 *   LTVT works only on Windows-compatible PC's
 *   It displays best using the "Windows Classic" desktop theme (simple window borders)
 
-## <a name="additional-information"></a>Additional Information
+### <a name="additional-information"></a>Additional Information
 
 *   [History of LTVT](History%20of%20LTVT)
 
