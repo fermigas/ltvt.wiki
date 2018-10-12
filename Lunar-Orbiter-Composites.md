@@ -38,7 +38,7 @@ _Note: the pixel scale of these images is identical to that of the scanned image
 
 **Composites of high resolution scans from the [USGS website](http://astrogeology.usgs.gov/lo-cgi-bin/frameListPage.pl?listing=alpha)**
 
-*   4005_h1_h2_h3.jpg _(11 May 2007, 6688 kb)_ : [link](files/4005_h1_h2_h3.jpg)
+*   4005_h1_h2_h3.jpg _(11 May 2007, 6688 kb)_ : [link](https://github.com/fermigas/LunarOrbiterComposites/raw/master/4005_h1_h2_h3.JPG)
 *   4006_h1_h2_h3.jpg _(21 Sep 2007, 6992 kb)_ : [link](files/4006_h1_h2_h3.jpg)
 *   4009_h1_h2_h3.jpg _(11 May 2007, 6671 kb)_ : [link](files/4009_h1_h2_h3.jpg)
 *   4011_h1_h2_h3.jpg _(1 May 2007, 8660 kb)_ : [link](files/4011_h1_h2_h3.jpg)
