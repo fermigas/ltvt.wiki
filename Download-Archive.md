@@ -155,7 +155,7 @@ _(for current source code go to [LTVT Download page](LTVT%20Download#LatestSourc
 *   [LTVT_Source_Code_v0_19_4.zip](files/LTVT_Source_Code_v0_19_4.zip) _(281 KB; rev. 15 Nov 2008)_
 *      [Github branch NOV_15_2008_v0_19_4](https://github.com/fermigas/ltvt/tree/NOV_15_2008_v0_19_4)
 *   [LTVT_Source_Code_v0_19_3.zip](files/LTVT_Source_Code_v0_19_3.zip) _(278 KB; rev. 7 Nov 2008)_
-*      [Github branch NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
+[Github branch NOV_07_2008_v0_19_3](https://github.com/fermigas/ltvt/tree/NOV_07_2008_v0_19_3)
 
 * * *
 
