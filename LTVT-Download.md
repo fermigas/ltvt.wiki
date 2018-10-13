@@ -1,4 +1,30 @@
-## <a name="LTVT Program Download-Description"></a>Description
+[Description](#description)
+
+[Development Version](development-version)
+
+[Revision History](#revision-history)
+
+[Upgrades](#upgrades)
+
+[Latest Release Files](#latest-release-files)
+
+[Newest](#newest)
+
+[Older](#older)
+
+["Full" Download](#full-download)
+
+[Source Code](#source-code)
+
+[Download Archive](#download-archive)
+
+[Special Versions](#special-versions)
+
+[Instruction Manuals](#instruction-manuals)</div>
+
+[Additional Resources](#additional-resources)</div>
+
+## <a name="description"></a>Description
 
 LTVT is _not_ a "self-installing" program, yet it is an easy to install program. It consists of a number of separate components which the user is free to place in whatever folders they want on their computer system. The only files that need to be in the same folder are the current program executable and help file.  
 
@@ -10,7 +36,7 @@ _<span style="color: #ff0000;">Note: if you are interested in using LTVT primari
 
 <a name="DevelopmentVersion"></a>  
 
-## <a name="LTVT Program Download-Development Version"></a>Development Version
+## <a name="development-version"></a>Development Version
 
 The development version builds on the most recent release (LTVT_v0_21_4.exe), correcting errors and adding new features. To run the development version, simply download this file and double-click on it instead of the current executable in your LTVT folder (the older executable can be deleted, but does not need to be). LTVT_v0_21_5x.exe adds, for each IAU-named dot, [a link](Additional%20Information%20about%20Nearest%20Dot) to the related IAU Gazetteer web page, and also a new [script-reading](LTVT%20scripts) capability that can be used to automate operations:  
 
@@ -23,7 +49,7 @@ _Note: those having problems with unwanted scroll bars appearing around the LTVT
 For further details of corrections and innovations in the development version, see the end of the [Revision History](files/LTVT_Revision_History.txt) file.  
 <a name="RevisionHistory"></a>  
 
-## <a name="LTVT Program Download-Revision History"></a>Revision History
+## <a name="revision-history"></a>Revision History
 
 The changes that the program has undergone, including those in the most recent development version, are detailed in the following text file:  
 
@@ -42,17 +68,17 @@ Reading the last part of it will let you know if the latest version has any new 
 [more...](Download%20Archive#More_revision_info)  
 <a name="Upgrades"></a>  
 
-## <a name="LTVT Program Download-Upgrades"></a>Upgrades
+## <a name="upgrades"></a>Upgrades
 
 If you have an existing installation, upgrading LTVT to the latest release requires only replacing those files that have more recent revision dates. Typically this will consist of the program executable and help files. Less frequently the Named_Lunar_Features and TAI_Offset files may be updated to reflect changes in the source data. Any existing installation will do. Only the files provided here that are newer than the existing ones need to be replaced. Please also note that if a file (like LTVT.exe) has been revised multiple times you _do not_ need to download the intermediate versions -- the old ones are kept here for completeness, but you only need the latest one. If you find it is working to your satisfaction you can delete any older versions.  
 <a name="LatestRelease"></a>  
 
-## <a name="LTVT Program Download-Latest Release Files"></a>Latest Release Files
+## <a name="latest-release-files"></a>Latest Release Files
 
 Placing the following files (listed here for convenience only in reverse chronological order) in a single folder on a Windows PC creates a small, but functional, implementation of LTVT:  
 <a name="Newest"></a>  
 
-### <a name="LTVT Program Download-Latest Release Files-Newest"></a>Newest
+### <a name="newest"></a>Newest
 
 *   [Named_Lunar_Features.csv](files/Named_Lunar_Features.csv) -- LTVT [dot file](Dot%20Files) representing all lunar features named in the [IAU Planetary Gazetteer](http://the-moon.us/wiki/IAU%20Planetary%20Gazetteer) _(<span style="color: #ff0000;">rev. 18 Dec 2012</span> -- LOLA coordinates & new minor features)_  
     Note: in addition to listing all IAU-named features, this file "flags" certain somewhat arbitrarily-selected landmarks for display when the LTVT feature size threshold is set to -1\. You are free to open the file (with a text editor) and change the flagging to suit your own taste. For example, an alternative version flagging instead selected features whose names appear on the Sky and Telescope Field Map of the (nearside of the) Moon can be found in [dot files](dot%20files). The IAU feature names have been upgraded to include the information in the IAU "name origin" field, which can be displayed by LTVT_v0_21 and higher, but will be ignored by earlier versions of LTVT.
@@ -63,7 +89,7 @@ Placing the following files (listed here for convenience only in reverse chronol
 *   [LTVT_v0_21_4.exe](files/LTVT_v0_21_4.exe) -- program executable for Windows PC's _(1229 KB; <span style="color: #ff0000;">rev. 8 Nov 2010</span> -- to incorporate the latest improvements you may wish to replace this with the most recent development version)_
 *   _[LTVT_UserGuide.chm](files/LTVT_UserGuide.chm) -- compiled help file for v0_21_4 -- can be opened separately or from within program on any recent Windows PC_ (379 KB; <span style="color: #ff0000;">rev. 8 Nov 2010</span>)
 
-### <a name="LTVT Program Download-Latest Release Files-Older"></a>Older
+### <a name="older"></a>Older
 
 *   [Observatory_List.txt](files/Observatory_List.txt) -- (optional) an example list of observing sites for selection from the drop-down list on the main LTVT form -- you can add additional lines from within the program or with a text editor _(1 KB; rev. 25 Mar 2009)_
     *   _Note: a much more extensive Observatory List is available [here](Calibrated%20Full%20Disk%20Images#ObservingLocations)._
@@ -76,7 +102,7 @@ Placing the following files (listed here for convenience only in reverse chronol
 
 <a name="FullDownload"></a>  
 
-### <a name="LTVT Program Download-Latest Release Files-&quot;Full&quot; Download"></a>"Full" Download
+### <a name="full-download"></a>"Full" Download
 
 Should it prove more convenient, the entire preceding file set (with the older "Named_Lunar_Features.csv") can be downloaded as a single zipped package:  
 
@@ -86,7 +112,7 @@ Note that this is a "full" download only in the sense that the folder contains a
 
 <a name="LatestSourceCode"></a>  
 
-## <a name="LTVT Program Download-Source Code"></a>Source Code
+## <a name="source-code"></a>Source Code
 
 LTVT is written in the Delphi 6 programming language (a Windows-oriented dialect of Pascal). The source files from which it was compiled are available here:  
 
@@ -94,23 +120,23 @@ LTVT is written in the Delphi 6 programming language (a Windows-oriented dialect
 
 * The latest source code is also available on [Github](https://github.com/fermigas/ltvt/tree/master)
 
-## <a name="LTVT Program Download-Download Archive"></a>Download Archive
+## <a name="download-archive"></a>Download Archive
 
 [Archive](Download%20Archive) of past release files and source code  
 <a name="SpecialVersions"></a>  
 
-## <a name="LTVT Program Download-Special Versions"></a>Special Versions
+## <a name="special-versions"></a>Special Versions
 
 *   [Special version](Special%20Version%20-%20Constant%20Illumination) of LTVT_v0_21_3.exe making it possible to generate DEM simulations with "constant" illumination.
 
-## <a name="LTVT Program Download-Instruction Manuals"></a>Instruction Manuals
+## <a name="instruction-manuals"></a>Instruction Manuals
 
 The most in depth directions for use of LTVT are currently in the built in [Help File](Help%20Menu) mentioned near the top of this page. For additional instruction see:  
 
 *   George Tarsoudis' Greek language [PDF Manual](http://www.astrothraki.gr/images/stories/Diafora/PDF_Files/SolarSystem/Moon/07_egxeiridio_ltvt_tar.pdf) _(1.36Mb)_
 *   Maurice Collins' [directions](https://holdfenyarnyek.files.wordpress.com/2015/11/ltvt-setup.pdf) (758 Kb) for making [DEM simulations](Digital%20Topography) combining LOLA topography with the Clementine "albedo" map.
 
-## <a name="LTVT Program Download-Additional Resources"></a>Additional Resources
+## <a name="additional-resources"></a>Additional Resources
 
 The LTVT experience can be greatly enhanced by downloading files of interest from the following pages:  
 
