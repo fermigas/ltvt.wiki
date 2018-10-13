@@ -24,17 +24,13 @@ Here's the Original Home Page Content, which you can also find on the [Wayback M
 
 ## <a name="ltvt"></a>Lunar Terminator Visualization Tool
 
-### Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Design Goals](#design-goals)
-
-[Features](#features)
-
-[System Requirements](#system-requirements)
-
-[Additional Information](#additional-information)
+* [Description](#description)
+* [Design Goals](#design-goals)
+* [Features](#features)
+* [System Requirements](#system-requirements)
+* [Additional Information](#additional-information)
 
 ### <a name="description"></a>Description
 
