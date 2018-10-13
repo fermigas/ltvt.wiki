@@ -1,8 +1,5 @@
-[How to](How%20to)..  
 
-* * *
-
-# Table of Contents
+## Table of Contents
 
 * [Description](#description)
 * [Details](#details)
