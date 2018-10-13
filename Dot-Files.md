@@ -10,8 +10,8 @@
    * [Domes](#Domes)
    * [Others](#Others)
    * [IAU Named Features on Other Planets](#IAU-Named-Features-on-Other-Planets)
-   * [External Sources](#Available-Dot-Files-External-Sources)
-   * [For the Future](#Dot-Files-Available-Dot-Files-For-the-Future)
+   * [External Sources](#External-Sources)
+   * [For the Future](#For-the-Future)
 
 ## <a name="Description"></a>Description
 
