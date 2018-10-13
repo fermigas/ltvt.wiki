@@ -99,7 +99,7 @@ _(click on the thumbnails to see full-sized LTVT screenshots)_
 
 ## <a name="lunar-leometry"></a>Lunar Geometry
 
-The following parameters express the geometry of the Moon as viewed from the [IRTF](IRTF.html) site on Mauna Kea (geographic location: 155.47220W, 19.82612N, 4212.4 m elevation per JPL Horizons) at the start and end of each training session night.  
+The following parameters express the geometry of the Moon as viewed from the [IRTF](IRTF) site on Mauna Kea (geographic location: 155.47220W, 19.82612N, 4212.4 m elevation per JPL Horizons) at the start and end of each training session night.  
 
 <table class="wiki_table">
 
@@ -348,7 +348,7 @@ The following parameters express the geometry of the Moon as viewed from the [IR
 
 </table>
 
-The main target of interest during this training exercise appears to be the crater [Faustini](Faustini.html), and the "Center Distance" is the angle to that crater from the apparent center of the lunar disk, using a position for the center of Faustini of 84.87E, -87.22S (selenographic with respect to the ULCN2005). The "Sun Angle" gives the altitude of the Sun (above the local horizontal) and its azimuth (measured clockwise from the great circle pointing towards the Moon's north pole) as seen from the center of Faustini.  
+The main target of interest during this training exercise appears to be the crater [Faustini](Faustini), and the "Center Distance" is the angle to that crater from the apparent center of the lunar disk, using a position for the center of Faustini of 84.87E, -87.22S (selenographic with respect to the ULCN2005). The "Sun Angle" gives the altitude of the Sun (above the local horizontal) and its azimuth (measured clockwise from the great circle pointing towards the Moon's north pole) as seen from the center of Faustini.  
 
 ## <a name="simulations"></a>Simulations
 
@@ -805,7 +805,7 @@ This is undoubtedly only a very small sampling of the amateur images that have b
 
 ## <a name="LCROSS December 2008 Training Exercise-LTVT loading/calibration information"></a>LTVT loading/calibration information
 
-*   The photos used for painting the background were chosen from Earth-based images with similar lighting and libration. The images are identified after the simulations, and files are providing for batch automatically downloading and calibration of them with the LTVT [Image Grabber](Image%20Grabber.html).
+*   The photos used for painting the background were chosen from Earth-based images with similar lighting and libration. The images are identified after the simulations, and files are providing for batch automatically downloading and calibration of them with the LTVT [Image Grabber](Image%20Grabber).
 
 *   [URL List](files/LCROSS_Dec2008_URL_List.txt)
 *   [Calibration Data](files/LCROSS_Dec2008_LTVT_CalData.txt)

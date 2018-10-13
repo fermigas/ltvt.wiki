@@ -5,7 +5,7 @@
 
 ## <a name="description"></a>Description
 
-This page is under construction. For the present, visit Henrik Bondo's [website](http://inet.uni2.dk/~d120588/henrik/jim_ltvt.html) for a short overview of what LTVT does, and how it can be used. The most detailed directions for how to operate LTVT will be found in the [User's Guide](LTVT%20Download.html) distributed with the program executable. The Help File is in compiled HTML format and can be opened separately from LTVT by downloading and double-clicking on it on any Windows PC.  
+This page is under construction. For the present, visit Henrik Bondo's [website](http://inet.uni2.dk/~d120588/henrik/jim_ltvt.html) for a short overview of what LTVT does, and how it can be used. The most detailed directions for how to operate LTVT will be found in the [User's Guide](LTVT%20download) distributed with the program executable. The Help File is in compiled HTML format and can be opened separately from LTVT by downloading and double-clicking on it on any Windows PC.  
 
 ## <a name="details"></a>Details
 

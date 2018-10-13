@@ -72,7 +72,7 @@ When correctly loaded, the LTVT [DEM Options](DEM%20Options) menu should describ
 
 The "Cylindrical" directory also includes large gridded DEM files with names like LDEM_256_0_180_0N_90N.IMG. These cover limited rectangular ranges of longitude and latitude at higher resolution than the global DEM's -- in the example, 0 to 180° in east longitude and 0 to +90° in north latitude at 256 pixels per degree. LTVT _**should**_ be able to read these, but that has not yet been checked.  
 <a name="LOLA_polar_DEMS"></a>  
-LTVT ([versions 0_21_2](LTVT%20Download.html) from March 20, 2010 and later) _**can also read**_ the *.IMG files in the "[Polar](http://imbrium.mit.edu/DATA/LOLA_GDR/POLAR/IMG/)" directory (which are gridded in polar stereographic projection). Again, the corresponding *.LBL files have to be downloaded and placed in the same directory. These files represent the topography in limited zones around the poles (where the sampling available from LRO's polar orbits is more complete) at higher resolution -- to as fine as 5 meters per step. The file names denote the longitude range and scale (again, only the "LDEM" files are wanted, the "LDEC" ones can be ignored). For example, for the topography from 75°N to the north pole with a point every 240 meters, download:  
+LTVT ([versions 0_21_2](LTVT%20download) from March 20, 2010 and later) _**can also read**_ the *.IMG files in the "[Polar](http://imbrium.mit.edu/DATA/LOLA_GDR/POLAR/IMG/)" directory (which are gridded in polar stereographic projection). Again, the corresponding *.LBL files have to be downloaded and placed in the same directory. These files represent the topography in limited zones around the poles (where the sampling available from LRO's polar orbits is more complete) at higher resolution -- to as fine as 5 meters per step. The file names denote the longitude range and scale (again, only the "LDEM" files are wanted, the "LDEC" ones can be ignored). For example, for the topography from 75°N to the north pole with a point every 240 meters, download:  
 
 *   [LDEM_75N_240M.IMG](http://imbrium.mit.edu/DATA/LOLA_GDR/POLAR/IMG/LDEM_75N_240M.IMG) (28 MB)
 
@@ -85,7 +85,7 @@ The internal format of the *.LBL files has gone through a number of iterations, 
 
 Note that the size of the gridded files is determined by the grid spacing, and hence does not change as new data is added. The effect of the new data is to increase the accuracy of the values stated for the grid points (many of which have to be guessed at when the data are incomplete).  
 
-The 16 points per pixel DEM from March 2010 has been transformed to a [gray scale](Additional%20Textures.html#LOLA_Global) texture suitable for display with LTVT or other programs. The MIT site also has color-coded texture maps intended for use with [Celestia](http://imbrium.mit.edu/EXTRAS/CELESTIA/).  
+The 16 points per pixel DEM from March 2010 has been transformed to a [gray scale](Additional%20Textures#LOLA_Global) texture suitable for display with LTVT or other programs. The MIT site also has color-coded texture maps intended for use with [Celestia](http://imbrium.mit.edu/EXTRAS/CELESTIA/).  
 
 As an example of use of the polar data, here is the area around the Moon's north pole covered by LDEM_75N_240M.IMG:  
 
@@ -111,7 +111,7 @@ Between these are strips where the orbital tracks were more closely spaced and t
 
 The files on the MIT site with extensions of *.JP2 and *.GDR represent the same data in alternative formats. The *.JP2 files are reportedly identical to the *.IMG files, but saved with JPEG2000 compression. In theory they can be downloaded in a shorter time, then de-compressed to the *.IMG format on the user's computer. However care would have to be exercised that the resulting *.IMG format agrees with that specified in the *.LBL file (signed versus unsigned integers, byte order, and so on). Otherwise the *.LBL file would have to be edited for LTVT to operate correctly.  
 
-LRO is also producing lunar DEM's of selected areas by stereo mapping of [LROC](http://lroc.sese.asu.edu/) photography (similar to the Mars [HIRISE DEM's](Sources%20of%20Planetary%20DEM%20Data.html#HIRISE) mentioned below and the Kaguya Terrain Camera ones sometimes shown on [LPOD](http://lpod.wikispaces.com)), but these do not seem to have been publicly released.  
+LRO is also producing lunar DEM's of selected areas by stereo mapping of [LROC](http://lroc.sese.asu.edu/) photography (similar to the Mars [HIRISE DEM's](Sources%20of%20Planetary%20DEM%20Data#HIRISE) mentioned below and the Kaguya Terrain Camera ones sometimes shown on [LPOD](http://lpod.wikispaces.com)), but these do not seem to have been publicly released.  
 
 * * *
 

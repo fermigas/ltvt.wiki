@@ -28,7 +28,7 @@ The observer location is given as (0°E, 90°S, elevation="-999") telling LTVT h
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Screenshots"></a>Screenshots
 
-Here are some examples comparing the reduced resolution radar mosaic to the [version 2 Clementine basemap](http://webgis.wr.usgs.gov/pigwad/down/moon_clementine_750nm_basemapV2.htm) from [Map-a-Planet](http://the-moon.wikispaces.com/Map-a-Planet) (in which the [Clementine](http://the-moon.wikispaces.com/Clementine) features have supposedly been "warped" to their correct selenodetic positions). In each example the identical region is shown with both textures, and dots from the "1994 ULCN Supplement v2.csv" [dot file](dot%20files.html) have been superimposed to indicate the differences in registration.  
+Here are some examples comparing the reduced resolution radar mosaic to the [version 2 Clementine basemap](http://webgis.wr.usgs.gov/pigwad/down/moon_clementine_750nm_basemapV2.htm) from [Map-a-Planet](http://the-moon.wikispaces.com/Map-a-Planet) (in which the [Clementine](http://the-moon.wikispaces.com/Clementine) features have supposedly been "warped" to their correct selenodetic positions). In each example the identical region is shown with both textures, and dots from the "1994 ULCN Supplement v2.csv" [dot file](dot%20files) have been superimposed to indicate the differences in registration.  
 
 *   _click on the following thumbnails to see full-sized images_
 

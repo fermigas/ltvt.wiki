@@ -8,7 +8,7 @@
 
 ## <a name="description"></a>Description
 
-This is a complete listing of all [News](News.html) announcements that have been posted regarding changes to the [LTVT program](LTVT.html) and to the Wiki site.  
+This is a complete listing of all [News](News) announcements that have been posted regarding changes to the [LTVT program](HOME) and to the Wiki site.  
 <a name="ProgramUpdates"></a>  
 
 * * *
@@ -17,11 +17,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **July 18, 2011**  
 
-*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a logic error in the March 19th version which in [3D lunar DEM](Digital%20Topography) renderings hid the [mouse readout](mouse%20readout.html) of longitude, latitude and height information beyond the nominal geometric limb circle.
+*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a logic error in the March 19th version which in [3D lunar DEM](Digital%20Topography) renderings hid the [mouse readout](mouse%20readout) of longitude, latitude and height information beyond the nominal geometric limb circle.
 
 **March 19, 2011**  
 
-*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a longstanding problem with the [mouse readout](mouse%20readout.html) giving incorrect map references when [3D lunar DEM](Digital%20Topography.html)'s were being displayed.
+*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a longstanding problem with the [mouse readout](mouse%20readout) giving incorrect map references when [3D lunar DEM](Digital%20Topography)'s were being displayed.
 
 **December 17, 2010**  
 
@@ -33,7 +33,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 8, 2010**  
 
-*   _LTVT_v0_21_4.exe_ has been promoted to the new [standard version](LTVT-Download#LatestRelease), and a first [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_5.exe_ has been posted. _LTVT_v0_21_5.exe_ provides access to IAU Gazetteer [web pages](Additional%20Information%20about%20Nearest%20Dot.html) for named features, and automation of LTVT operations by means of [scripts](LTVT%20scripts.html).
+*   _LTVT_v0_21_4.exe_ has been promoted to the new [standard version](LTVT-Download#LatestRelease), and a first [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_5.exe_ has been posted. _LTVT_v0_21_5.exe_ provides access to IAU Gazetteer [web pages](Additional%20Information%20about%20Nearest%20Dot) for named features, and automation of LTVT operations by means of [scripts](LTVT%20scripts).
 
 **September 3, 2010**  
 
@@ -57,7 +57,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **April 29, 2010**  
 
-*   Post revised versions of the [current release](LTVT-Download#FullDownload) ("LTVT_v0_21_3_1.exe") and [Constant Illumination special](Special%20Version%20-%20Constant%20Illumination.html) ("LTVT_v0_21_3_1MC.exe") correcting a problem causing loss of part of the annotations on saved 3D DEM simulations in which the DEM is multiplied by a second texture.
+*   Post revised versions of the [current release](LTVT-Download#FullDownload) ("LTVT_v0_21_3_1.exe") and [Constant Illumination special](Special%20Version%20-%20Constant%20Illumination) ("LTVT_v0_21_3_1MC.exe") correcting a problem causing loss of part of the annotations on saved 3D DEM simulations in which the DEM is multiplied by a second texture.
 
 **April 26, 2010**  
 
@@ -69,71 +69,71 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **April 17, 2010**  
 
-*   Since the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) LBL files have been unchanged since 31 Mar 2010, promoted a very slightly revised version of the most recent development file (_LTVT_v0_21_3x.exe_) -- which is compatible with them -- to be the current [release file](LTVT%20download.html). It is now available in the ["full" download](LTVT-Download#FullDownload) (_LTVT_v0_21_3.exe_ replacing _LTVT_v0_21_2.exe_), as well as [separately](LTVT-Download#LatestRelease).
+*   Since the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) LBL files have been unchanged since 31 Mar 2010, promoted a very slightly revised version of the most recent development file (_LTVT_v0_21_3x.exe_) -- which is compatible with them -- to be the current [release file](LTVT%20download). It is now available in the ["full" download](LTVT-Download#FullDownload) (_LTVT_v0_21_3.exe_ replacing _LTVT_v0_21_2.exe_), as well as [separately](LTVT-Download#LatestRelease).
 
 **March 26, 2010**  
 
-*   A new [development version](LTVT%20download.html) of _LTVT_v0_21_3.exe_ has been uploaded to cope with changes in the content of the *.LBL files uploaded to [LOLA MIT site](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) on 25 Mar 2010\. A change in the unit assigned to the MAP_SCALE in the polar DEM's made them unreadable by earlier versions of LTVT.
+*   A new [development version](LTVT%20download) of _LTVT_v0_21_3.exe_ has been uploaded to cope with changes in the content of the *.LBL files uploaded to [LOLA MIT site](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) on 25 Mar 2010\. A change in the unit assigned to the MAP_SCALE in the polar DEM's made them unreadable by earlier versions of LTVT.
 
 **March 23, 2010**  
 
-*   A new [development version](LTVT%20download.html) of _LTVT_v0_21_3.exe_ has been uploaded to cope with [errors](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA_bugs) in the most recent *.LBL files uploaded to [LOLA MIT site](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA).
+*   A new [development version](LTVT%20download) of _LTVT_v0_21_3.exe_ has been uploaded to cope with [errors](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA_bugs) in the most recent *.LBL files uploaded to [LOLA MIT site](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA).
 
 **March 22, 2010**  
 
-*   A development version of _LTVT_v0_21_3.exe_ that is more economical of memory for loading [LOLA DEM's](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) is available on the [LTVT download](LTVT%20download.html) page.
+*   A development version of _LTVT_v0_21_3.exe_ that is more economical of memory for loading [LOLA DEM's](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) is available on the [LTVT download](LTVT%20download) page.
 
 **March 21, 2010**  
 
-*   A final revision of _LTVT version 0_21_2_, posted today, is the current [release file](LTVT%20download.html).
+*   A final revision of _LTVT version 0_21_2_, posted today, is the current [release file](LTVT%20download).
 
 **March 20, 2010**  
 
-*   The development version of _[LTVT_v0_21_2x.exe](LTVT%20download.html)_ can now read (and use) the LOLA [high-resolution DEM's](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA_polar_DEMS) of the Moon's poles in stereographic projection.
+*   The development version of _[LTVT_v0_21_2x.exe](LTVT%20download)_ can now read (and use) the LOLA [high-resolution DEM's](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA_polar_DEMS) of the Moon's poles in stereographic projection.
 
 **March 18, 2010**  
 
-*   The development version of _[LTVT_v0_21_2x.exe](LTVT%20download.html)_ released since March 16th should be able to read the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) global [DEM's](http://ltvt.wikispaces.com/Digital+topography) of the Moon.
+*   The development version of _[LTVT_v0_21_2x.exe](LTVT%20download)_ released since March 16th should be able to read the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) global [DEM's](http://ltvt.wikispaces.com/Digital+topography) of the Moon.
 
 **March 6, 2010**  
 
-*   Promoted _LTVT version 0_21_1_ to be the current [release file](LTVT%20download.html), and posted a development version, _LTVT_v0_21_2x.exe_, of the program executable with further corrections and improvements.
+*   Promoted _LTVT version 0_21_1_ to be the current [release file](LTVT%20download), and posted a development version, _LTVT_v0_21_2x.exe_, of the program executable with further corrections and improvements.
 
 **March 4, 2010**  
 
-*   _LTVT version 0_21_ has been formally "released", including source code and a revised help file on the [LTVT download](LTVT%20download.html) page. The changes that it introduces are summarized there. Pages illustrating the new features will be added as time permits.
+*   _LTVT version 0_21_ has been formally "released", including source code and a revised help file on the [LTVT download](LTVT%20download) page. The changes that it introduces are summarized there. Pages illustrating the new features will be added as time permits.
 
 **February 25, 2010**  
 
-*   A test version of _LTVT version 0_21_, the next expected release, has been made available on the [LTVT download](LTVT%20download.html) page. The latest revision is uploaded whenever substantive changes are made.
+*   A test version of _LTVT version 0_21_, the next expected release, has been made available on the [LTVT download](LTVT%20download) page. The latest revision is uploaded whenever substantive changes are made.
 
 **January 21, 2010**  
 
-*   The current development file, _LTVT version 0_20_2_, has been made available on the [LTVT download](LTVT%20download.html) page. The [DEM options](DEM%20options.html) have been expanded to include two new models of variation of brightness with sun angle and surface slope.
+*   The current development file, _LTVT version 0_20_2_, has been made available on the [LTVT download](LTVT%20download) page. The [DEM options](DEM%20options) have been expanded to include two new models of variation of brightness with sun angle and surface slope.
 
 **January 16, 2010**  
 
-*   The current development file, _LTVT version 0_20_1_, has been made available on the [LTVT download](LTVT%20download.html) page. It has small improvements in the mouse readout and GoTo functions for 3D simulations, as well as some additional fields/search options in the Libration Tabulator.
+*   The current development file, _LTVT version 0_20_1_, has been made available on the [LTVT download](LTVT%20download) page. It has small improvements in the mouse readout and GoTo functions for 3D simulations, as well as some additional fields/search options in the Libration Tabulator.
 
 **November 28, 2009**  
 
-*   The latest development file has been formally released as [LTVT version 0_20](LTVT%20download.html#LatestRelease). This incorporates the ability to re-size the main LTVT window and to generate computer-synthesized predictions of the Moon's appearance (including in three dimensions) based on [digital topography](digital%20topography.html) files.
+*   The latest development file has been formally released as [LTVT version 0_20](LTVT%20download#LatestRelease). This incorporates the ability to re-size the main LTVT window and to generate computer-synthesized predictions of the Moon's appearance (including in three dimensions) based on [digital topography](digital%20topography) files.
 
 **November 27, 2009**  
 
-*   The new version of the development file for _LTVT version 0_20_ (#4) has been made available on the [LTVT download](LTVT%20download.html) page. This corrects a typo in earlier versions which affected the limb display in the 3D mode.
+*   The new version of the development file for _LTVT version 0_20_ (#4) has been made available on the [LTVT download](LTVT%20download) page. This corrects a typo in earlier versions which affected the limb display in the 3D mode.
 
 **November 22, 2009**  
 
-*   Yet another version of the development file for _LTVT version 0_20_ (#3) has been made available on the [LTVT download](LTVT%20download.html) page. All previous versions using the Kaguya DEM data contained an error causing calibrated satellite photos to load incorrectly. That has been corrected here. This version also allows the last texture loaded to be multiplied by the computed DEM intensities if that option has been selected on the [DEM Options](DEM%20Options.html) page.
+*   Yet another version of the development file for _LTVT version 0_20_ (#3) has been made available on the [LTVT download](LTVT%20download) page. All previous versions using the Kaguya DEM data contained an error causing calibrated satellite photos to load incorrectly. That has been corrected here. This version also allows the last texture loaded to be multiplied by the computed DEM intensities if that option has been selected on the [DEM Options](DEM%20Options) page.
 
 **November 21, 2009**  
 
-*   The new version of the development file for _LTVT version 0_20_ has been made available on the [LTVT download](LTVT%20download.html) page. The previous version had an error in the "Save/Restore as Defaults" buttons on the new [DEM Options](DEM%20Options.html) page which were inadvertently overwriting (and likely corrupting) the defaults for the [Cartographic Options](Cartographic%20Options.html) page. If this happened, the [Cartographic Options](Cartographic%20Options.html) can be reset, as desired, and re-saved from that page.
+*   The new version of the development file for _LTVT version 0_20_ has been made available on the [LTVT download](LTVT%20download) page. The previous version had an error in the "Save/Restore as Defaults" buttons on the new [DEM Options](DEM%20Options) page which were inadvertently overwriting (and likely corrupting) the defaults for the [Cartographic Options](Cartographic%20Options) page. If this happened, the [Cartographic Options](Cartographic%20Options) can be reset, as desired, and re-saved from that page.
 
 **November 20, 2009**  
 
-*   The current development file for _LTVT version 0_20_ has been made available on the [LTVT download](LTVT%20download.html) page. It allows the main screen to be re-sized, and can generate [synthesized images](http://ltvt.wikispaces.com/Digital+Topography#KaguyaTests) of the Moon based on Kaguya [digital elevation data](Obtaining%20Kaguya%20DEM%20data.html).
+*   The current development file for _LTVT version 0_20_ has been made available on the [LTVT download](LTVT%20download) page. It allows the main screen to be re-sized, and can generate [synthesized images](http://ltvt.wikispaces.com/Digital+Topography#KaguyaTests) of the Moon based on Kaguya [digital elevation data](Obtaining%20Kaguya%20DEM%20data.html).
 
 **July 13, 2009**  
 
@@ -145,19 +145,19 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 25, 2009**  
 
-*   [LTVT v0_19_10_1](LTVT%20Download.html) available for download -- Corrects certain deficiencies in v0_19_10's method for adding [observer locations](Changing%20Observer%20Location.html) from within the program by adding a [New Site Name](New%20Site%20Name.html) input box.
+*   [LTVT v0_19_10_1](LTVT%20download) available for download -- Corrects certain deficiencies in v0_19_10's method for adding [observer locations](Changing%20Observer%20Location) from within the program by adding a [New Site Name](New%20Site%20Name) input box.
 
 **March 24, 2009**  
 
-*   [LTVT v0_19_10](LTVT%20Download.html) available for download -- improved observer location input, correction of minor errors in [Moon Event Predictor](Moon%20Event%20Predictor.html) and addition (in MEP) of lunar "age" and illumination printout for geocentric observers.
+*   [LTVT v0_19_10](LTVT%20download) available for download -- improved observer location input, correction of minor errors in [Moon Event Predictor](Moon%20Event%20Predictor) and addition (in MEP) of lunar "age" and illumination printout for geocentric observers.
 
 **March 20, 2009**  
 
-*   [LTVT v0_19_9](LTVT%20Download.html) available for download -- improved control of sorting calibrated photos by colongitude.
+*   [LTVT v0_19_9](LTVT%20download) available for download -- improved control of sorting calibrated photos by colongitude.
 
 **March 6, 2009**  
 
-*   [LTVT v0_19_8](LTVT%20Download.html) available for download -- improved [Libration Tabulator](Libration%20Tabulator.html) and option for sorting calibrated photos by colongitude.
+*   [LTVT v0_19_8](LTVT%20download) available for download -- improved [Libration Tabulator](Libration%20Tabulator) and option for sorting calibrated photos by colongitude.
 
 **January 24, 2009**  
 
@@ -173,32 +173,32 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 26, 2008**  
 
-*   [LTVT v0_19_7](LTVT%20Download.html) available for download -- add [option](http://ltvt.wikispaces.com/Tools+Menu) for automatically drawing limit of observer's visibility (limb) on aerial views, and continuous map zone indication in [mouse readout](mouse%20readout.html). Add Moon's librations as viewed from current mouse point to [Earth Viewer](Earth%20Viewer.html) readout.
+*   [LTVT v0_19_7](LTVT%20download) available for download -- add [option](http://ltvt.wikispaces.com/Tools+Menu) for automatically drawing limit of observer's visibility (limb) on aerial views, and continuous map zone indication in [mouse readout](mouse%20readout.html). Add Moon's librations as viewed from current mouse point to [Earth Viewer](Earth%20Viewer.html) readout.
 
 **November 22, 2008**  
 
-*   [LTVT v0_19_6](LTVT%20Download.html) available for download -- improves annotation of saved images using the new orientation modes, and adds a completely new feature for showing the [Earth as viewed from the Moon](Earth%20Viewer.html). This is very convenient for quickly visualizing the parts of the world from which a given phase can be observed, and the variation in observational geometry from those locations.
+*   [LTVT v0_19_6](LTVT%20download) available for download -- improves annotation of saved images using the new orientation modes, and adds a completely new feature for showing the [Earth as viewed from the Moon](Earth%20Viewer). This is very convenient for quickly visualizing the parts of the world from which a given phase can be observed, and the variation in observational geometry from those locations.
 
 **November 20, 2008**  
 
-*   [LTVT v0_19_5](LTVT%20Download.html) available for download -- a new message warns when shadow measurements are attempted with non-current data, and new status line makes the orientation in which the Moon is being displayed more apparent.
+*   [LTVT v0_19_5](LTVT%20download) available for download -- a new message warns when shadow measurements are attempted with non-current data, and new status line makes the orientation in which the Moon is being displayed more apparent.
 
 **November 15, 2008**  
 
-*   [LTVT v0_19_4](LTVT%20Download.html) available for download -- two new orientation modes (equatorial and alt-az) permit simulating naked eye and telescopic views; new labeling option can identify all satellites of a given feature.
+*   [LTVT v0_19_4](LTVT%20download) available for download -- two new orientation modes (equatorial and alt-az) permit simulating naked eye and telescopic views; new labeling option can identify all satellites of a given feature.
 
 **November 7, 2008**  
 
-*   [LTVT v0_19_3](LTVT%20Download.html) available for download -- improvements in shadow measurements, labeling and photo accessibility.
-*   Add [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html) -- a new utility for predicting the expected shadow patterns in craters of various shapes
+*   [LTVT v0_19_3](LTVT%20download) available for download -- improvements in shadow measurements, labeling and photo accessibility.
+*   Add [Crater Shadows Simulator](Crater%20Shadows%20Simulator) -- a new utility for predicting the expected shadow patterns in craters of various shapes
 
 **June 12, 2008**  
 
-*   Update [Named_Lunar_Features.csv](LTVT%20Download.html) to reflect minor change in IAU Gazetteer
+*   Update [Named_Lunar_Features.csv](LTVT%20download) to reflect minor change in IAU Gazetteer
 
 **June 3, 2008**  
 
-*   [LTVT v0_19_2](LTVT%20Download.html) available -- corrects error in shadow drawing tool
+*   [LTVT v0_19_2](LTVT%20download) available -- corrects error in shadow drawing tool
 
 <a name="WikiUpdates"></a>  
 
@@ -220,15 +220,15 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **February 3, 2012**  
 
-*   The [Image Grabber](Image%20Grabber.html) utility program has been upgraded to Version 1.8.2\. This minor revision permits retrieving files from internet sites in which there is an embedded comma in the URL (for further details, see "Image Grabber Directions.txt" in the program download package).
+*   The [Image Grabber](Image%20Grabber) utility program has been upgraded to Version 1.8.2\. This minor revision permits retrieving files from internet sites in which there is an embedded comma in the URL (for further details, see "Image Grabber Directions.txt" in the program download package).
 
 **June 19, 2011**  
 
-*   A new LTVT [dot file](dot%20files.html) of [Mars names](http://ltvt.wikispaces.com/Dot+Files#IAUPlanetaryNamedFeatures) have been uploaded to reflect recent changes in IAU nomenclature.
+*   A new LTVT [dot file](dot%20files) of [Mars names](http://ltvt.wikispaces.com/Dot+Files#IAUPlanetaryNamedFeatures) have been uploaded to reflect recent changes in IAU nomenclature.
 
 **March 28, 2011**  
 
-*   A new IAU-compliant LTVT [dot files](dot%20files.html) have been uploaded for feature names on Mercury, Venus, the Moon and Mars, as well as a version of the [IAU Names Checker](http://ltvt.wikispaces.com/Utility+Programs#IAU_Names_Checker) utility program, which can be used to check an LTVT dot file against the latest data downloads from the [IAU site](http://planetarynames.wr.usgs.gov/AdvancedSearch). The changes to the Moon file are extremely slight. The others incorporate changes announced on the [IAU News page](http://astrogeology.usgs.gov/HotTopics/) through 23 Mar 2011.
+*   A new IAU-compliant LTVT [dot files](dot%20files) have been uploaded for feature names on Mercury, Venus, the Moon and Mars, as well as a version of the [IAU Names Checker](http://ltvt.wikispaces.com/Utility+Programs#IAU_Names_Checker) utility program, which can be used to check an LTVT dot file against the latest data downloads from the [IAU site](http://planetarynames.wr.usgs.gov/AdvancedSearch). The changes to the Moon file are extremely slight. The others incorporate changes announced on the [IAU News page](http://astrogeology.usgs.gov/HotTopics/) through 23 Mar 2011.
 
 **March 12, 2011**  
 
@@ -244,11 +244,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 22, 2010**  
 
-*   Add instructions for [Making DEM Simulations](Making%20DEM%20Simulations.html).
+*   Add instructions for [Making DEM Simulations](Making%20DEM%20Simulations).
 
 **November 8, 2010**  
 
-*   New versions of the IAU-named planetary surface features [dot files](dot%20files.html) have been posted, synchronized to the IAU database as of 6 Nov 2010\. The new dot files for the [Moon](http://ltvt.wikispaces.com/dot+files#IAUNamedFeatures) and [planets](http://ltvt.wikispaces.com/dot+files#IAUPlanetaryNamedFeatures) include unique IAU feature numbers making possible links to the related IAU Gazetteer web pages in LTVT_v0_21_5x.exe and beyond.
+*   New versions of the IAU-named planetary surface features [dot files](dot%20files) have been posted, synchronized to the IAU database as of 6 Nov 2010\. The new dot files for the [Moon](http://ltvt.wikispaces.com/dot+files#IAUNamedFeatures) and [planets](http://ltvt.wikispaces.com/dot+files#IAUPlanetaryNamedFeatures) include unique IAU feature numbers making possible links to the related IAU Gazetteer web pages in LTVT_v0_21_5x.exe and beyond.
 
 **October 20, 2010**  
 
@@ -308,15 +308,15 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **August 4, 2010**  
 
-*   The [dot files](Dot%20files.html) of IAU-approved lunar names have been updated to include three [new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/401-Three-New-Names-Approved-for-the-Moon.html) approved by the IAU on August 2, 2010\. One of these [Cai Lun](http://planetarynames.wr.usgs.gov/Feature/14749) is marginally visible from Earth (beyond [Nansen](http://the-moon.wikispaces.com/Nansen)) with favorable libration.
+*   The [dot files](dot%20files) of IAU-approved lunar names have been updated to include three [new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/401-Three-New-Names-Approved-for-the-Moon.html) approved by the IAU on August 2, 2010\. One of these [Cai Lun](http://planetarynames.wr.usgs.gov/Feature/14749) is marginally visible from Earth (beyond [Nansen](http://the-moon.wikispaces.com/Nansen)) with favorable libration.
 
 **July 15, 2010**  
 
-*   [Dot file](Dot%20files.html) with IAU-approved [Mars names](http://ltvt.wikispaces.com/Dot+Files#Dot%20Files-Available%20Dot%20Files-IAU%20Named%20Features%20on%20Other%20Planets) updated to include newly named crater [Harris](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/398-Martian-Crater-Named-Harris.html).
+*   [Dot file](dot%20files) with IAU-approved [Mars names](http://ltvt.wikispaces.com/Dot+Files#Dot%20Files-Available%20Dot%20Files-IAU%20Named%20Features%20on%20Other%20Planets) updated to include newly named crater [Harris](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/398-Martian-Crater-Named-Harris.html).
 
 **June 25, 2010**  
 
-*   The IAU feature name [dot files](dot%20files.html) for the Moon, Mercury, Venus and Mars have been updated to incorporate [1 new name](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/394-New-Name-for-a-Small-Crater-on-Venus.html) on Venus, [6 new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/396-Six-New-Names-Approved-for-Features-on-Mars.html) on Mars, and minor changes made by the IAU to several [Origin](http://the-moon.wikispaces.com/IAU%20Name%20Origins) fields.
+*   The IAU feature name [dot files](dot%20files) for the Moon, Mercury, Venus and Mars have been updated to incorporate [1 new name](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/394-New-Name-for-a-Small-Crater-on-Venus.html) on Venus, [6 new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/396-Six-New-Names-Approved-for-Features-on-Mars.html) on Mars, and minor changes made by the IAU to several [Origin](http://the-moon.wikispaces.com/IAU%20Name%20Origins) fields.
 
 **May 4, 2010**  
 
@@ -332,11 +332,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **April 16, 2010**  
 
-*   Add page using LOLA DEM simulations to interpret [April 14 2010 New Moon](April%2014%202010%20New%20Moon.html).
+*   Add page using LOLA DEM simulations to interpret [April 14 2010 New Moon](April%2014%202010%20New%20Moon).
 
 **April 15, 2010**  
 
-*   Updated [dot files](dot%20files.html) of [Man-made Objects](http://ltvt.wikispaces.com/Dot+Files#LandingSites) on the Moon, and [IAU names](http://ltvt.wikispaces.com/Dot+Files#IAUPlanetaryNamedFeatures) on Mercury and Venus.
+*   Updated [dot files](dot%20files) of [Man-made Objects](http://ltvt.wikispaces.com/Dot+Files#LandingSites) on the Moon, and [IAU names](http://ltvt.wikispaces.com/Dot+Files#IAUPlanetaryNamedFeatures) on Mercury and Venus.
 
 **April 9, 2010**  
 
@@ -344,11 +344,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 22, 2010**  
 
-*   The IAU names files on the [LTVT download](LTVT%20download.html) and [Dot Files](Dot%20Files.html) pages have been updated to incorporate two very minor spelling changes made by the IAU.
+*   The IAU names files on the [LTVT download](LTVT%20download) and [Dot Files](Dot%20Files) pages have been updated to incorporate two very minor spelling changes made by the IAU.
 
 **March 19, 2010**  
 
-*   Several examples using the 64 samples per degree LRO LOLA DEM have been added to the [Digital Topography](Digital%20Topography.html) page for comparison with the earlier 16 samples per degree Kaguya DEM.
+*   Several examples using the 64 samples per degree LRO LOLA DEM have been added to the [Digital Topography](Digital%20Topography) page for comparison with the earlier 16 samples per degree Kaguya DEM.
 
 **March 18, 2010**  
 
@@ -356,11 +356,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 6, 2010**  
 
-*   Illustrated the page of [Sources of Planetary DEM Data](Sources%20of%20Planetary%20DEM%20Data.html) with examples of DEM's that can be opened with LTVT_v0_21.exe and above.
+*   Illustrated the page of [Sources of Planetary DEM Data](Sources%20of%20Planetary%20DEM%20Data) with examples of DEM's that can be opened with LTVT_v0_21.exe and above.
 
 **March 1, 2010**  
 
-*   IAU lunar feature name lists including the "name origin" field have been [uploaded](dot%20files.html) in preparation for the release of [LTVT_v0_21](LTVT%20Download.html), which will be capable of displaying this information from the [Right Click Image Menu](Right%20Click%20Image%20Menu.html). Earlier versions will ignore it.
+*   IAU lunar feature name lists including the "name origin" field have been [uploaded](dot%20files) in preparation for the release of [LTVT_v0_21](LTVT%20download), which will be capable of displaying this information from the [Right Click Image Menu](Right%20Click%20Image%20Menu). Earlier versions will ignore it.
 
 **February 25, 2010**  
 
@@ -368,7 +368,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **January 14, 2010**  
 
-*   Added new page describing the lighting expected in [thin lunar crescents](Crescent%20Lighting.html) (and at the Moon's poles), based on simulations with the Kaguya DEM.
+*   Added new page describing the lighting expected in [thin lunar crescents](Crescent%20Lighting) (and at the Moon's poles), based on simulations with the Kaguya DEM.
 
 **January 11, 2010**  
 
@@ -384,7 +384,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 28, 2009**  
 
-*   The latest development file has been formally released as [LTVT version 0_20](LTVT%20download.html#LatestRelease). This incorporates the ability to re-size the main LTVT window and to generate computer-synthesized predictions of the Moon's appearance (including in three dimensions) based on [digital topography](digital%20topography.html) files.
+*   The latest development file has been formally released as [LTVT version 0_20](LTVT%20download#LatestRelease). This incorporates the ability to re-size the main LTVT window and to generate computer-synthesized predictions of the Moon's appearance (including in three dimensions) based on [digital topography](digital%20topography) files.
 
 **November 23, 2009**  
 
@@ -396,31 +396,31 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 19, 2009**  
 
-*   Add grayscale versions of the [Kaguya topographic maps](Additional%20textures.html) of the Moon's north and south polar regions, suitable for use as LTVT textures.
+*   Add grayscale versions of the [Kaguya topographic maps](Additional%20textures) of the Moon's north and south polar regions, suitable for use as LTVT textures.
 
 **November 18, 2009**  
 
-*   Add a preliminary example of a [three-dimensional simulation](http://ltvt.wikispaces.com/Digital+Topography#3DTests) of the lunar limb and directions for [Obtaining Kaguya DEM Data](Obtaining%20Kaguya%20DEM%20Data.html). The version of LTVT capable of reading and using this data has not yet been released.
+*   Add a preliminary example of a [three-dimensional simulation](http://ltvt.wikispaces.com/Digital+Topography#3DTests) of the lunar limb and directions for [Obtaining Kaguya DEM Data](Obtaining%20Kaguya%20DEM%20Data). The version of LTVT capable of reading and using this data has not yet been released.
 
 **November 17, 2009**  
 
-*   Add examples of simulations of the lunar surface and terminator created using the full Kaguya [digital elevation model](Digital%20Topography.html), including recreations of how the Moon's terminator would have looked to [Galileo](Simulating%20Galileo%27s%20Views.html). The version of LTVT used to create these drawings has not yet been released.
+*   Add examples of simulations of the lunar surface and terminator created using the full Kaguya [digital elevation model](Digital%20Topography), including recreations of how the Moon's terminator would have looked to [Galileo](Simulating%20Galileo%27s%20Views). The version of LTVT used to create these drawings has not yet been released.
 
 **November 9, 2009**  
 
-*   Add global 16 points per degree grayscale [Kaguya topographic map](Additional%20textures.html) suitable for use as an LTVT texture.
+*   Add global 16 points per degree grayscale [Kaguya topographic map](Additional%20textures) suitable for use as an LTVT texture.
 
 **October 8, 2009**  
 
-*   Remove now irrelevant references to Cabeus "A1" and add images for locating impact site to the [LCROSS Impact](LCROSS%20Impact.html) page.
+*   Remove now irrelevant references to Cabeus "A1" and add images for locating impact site to the [LCROSS Impact](LCROSS%20Impact) page.
 
 **September 17, 2009**  
 
-*   Add [depth measurements](http://ltvt.wikispaces.com/LCROSS+Impact#Depth_measurements) of "Cabeus A1" to the [LCROSS Impact](LCROSS%20Impact.html) page.
+*   Add [depth measurements](http://ltvt.wikispaces.com/LCROSS+Impact#Depth_measurements) of "Cabeus A1" to the [LCROSS Impact](LCROSS%20Impact) page.
 
 **September 12, 2009**  
 
-*   Add images of [LCROSS target](LCROSS%20Impact.html) location.
+*   Add images of [LCROSS target](LCROSS%20Impact) location.
 
 **August 26, 2009**  
 
@@ -441,11 +441,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **August 12, 2009**  
 
-*   Begin new page with Calibration Data and URL lists for [Amateur Lunar Photos](Amateur%20Lunar%20Photos.html) covering less than the full disk.
+*   Begin new page with Calibration Data and URL lists for [Amateur Lunar Photos](Amateur%20Lunar%20Photos) covering less than the full disk.
 
 **August 11, 2009**  
 
-*   Update [Image Grabber](Image%20Grabber.html) to Version 1.7.
+*   Update [Image Grabber](Image%20Grabber) to Version 1.7.
 *   Add Set 12 to [Calibrated Full Disk Images](http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images#Set12) (the URL list that is provided is in a new format, and requires Image Grabber version 1.7 or later to automatically download the calibrated images from the internet).
 
 **July 30, 2009**  
@@ -470,7 +470,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **July 13, 2009**  
 
-*   IAU-based [dot files](dot%20files.html) updated to include [Euclides D](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/368-Euclides-D-Reinstated-for-Lunar-Crater-Formerly-Named-Eppinger.html).
+*   IAU-based [dot files](dot%20files) updated to include [Euclides D](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/368-Euclides-D-Reinstated-for-Lunar-Crater-Formerly-Named-Eppinger.html).
 
 **June 16, 2009**  
 
@@ -478,21 +478,21 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **June 10, 2009**  
 
-*   [Kaguya Impact](Kaguya%20Impact.html) page is being updated to reflect breaking news regarding the event.
+*   [Kaguya Impact](Kaguya%20Impact) page is being updated to reflect breaking news regarding the event.
 
 **June 7, 2009**  
 
-*   Add Set 7 to [Calibrated Full Disk Images](http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images#Set7) and update [Calibrated Full Disk Images Index](Calibrated%20Full%20Disk%20Images%20Index.html) accordingly.
+*   Add Set 7 to [Calibrated Full Disk Images](http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images#Set7) and update [Calibrated Full Disk Images Index](Calibrated%20Full%20Disk%20Images%20Index) accordingly.
 
 **June 5, 2009**  
 
-*   Set [Kaguya Impact](Kaguya%20Impact.html) point back to 80ºE/ 63ºS per latest information.
-*   Upload slightly revised versions of support data for some earlier sets of [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images.html).
-*   Add new [Index](Calibrated%20Full%20Disk%20Images%20Index.html) page to [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images.html).
+*   Set [Kaguya Impact](Kaguya%20Impact) point back to 80ºE/ 63ºS per latest information.
+*   Upload slightly revised versions of support data for some earlier sets of [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images).
+*   Add new [Index](Calibrated%20Full%20Disk%20Images%20Index) page to [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images).
 
 **June 3, 2009**  
 
-*   Update marker location in closeups of predicted [Kaguya Impact](Kaguya%20Impact.html) position to 80ºE/ 64ºS.
+*   Update marker location in closeups of predicted [Kaguya Impact](Kaguya%20Impact) position to 80ºE/ 64ºS.
 *   Add one image to Set 6 of [Calibrated Full Disk Images](http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images#Set6)
 
 **May 30, 2009**  
@@ -501,15 +501,15 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **May 27, 2009**  
 
-*   Update [LCROSS impact](LCROSS%20Impact.html) page based on new announcement of possbile impact times.
+*   Update [LCROSS impact](LCROSS%20Impact) page based on new announcement of possbile impact times.
 
 **May 23, 2009**  
 
-*   Add pages with simulations of Moon's appearance on expected dates of [Kaguya](Kaguya%20Impact.html) and [LCROSS](LCROSS%20Impact.html) impacts.
+*   Add pages with simulations of Moon's appearance on expected dates of [Kaguya](Kaguya%20Impact) and [LCROSS](LCROSS%20Impact) impacts.
 
 **April 17, 2009**  
 
-*   IAU name [dot files](dot%20files.html) updated to include three [newly-approved](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/360-Three-New-Names-Approved-for-Earths-Moon.html) crater names.
+*   IAU name [dot files](dot%20files) updated to include three [newly-approved](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/360-Three-New-Names-Approved-for-Earths-Moon.html) crater names.
 
 **March 28, 2009**  
 
@@ -517,7 +517,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 26, 2009**  
 
-*   Add a page about [Identifying Features on a Daytime Photo](Identifying%20Features%20on%20a%20Daytime%20Photo.html).
+*   Add a page about [Identifying Features on a Daytime Photo](Identifying%20Features%20on%20a%20Daytime%20Photo).
 
 **March 20, 2009**  
 
@@ -526,7 +526,7 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 17, 2009**  
 
-*   Improved version of [Image Grabber](Image%20Grabber.html).
+*   Improved version of [Image Grabber](Image%20Grabber).
 
 **March 13, 2009**  
 
@@ -534,181 +534,181 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **March 11, 2009**  
 
-*   Add eleven images to [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images.html), making a total of about 97.
+*   Add eleven images to [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images), making a total of about 97.
 
 **March 9, 2009**  
 
-*   [Image Grabber](Image%20Grabber.html) v1.5 uploaded.
+*   [Image Grabber](Image%20Grabber) v1.5 uploaded.
 
 **March 8, 2009**  
 
-*   Added information regarding possible LCROSS imaging runs in [May](LCROSS%20May%202009%20Campaign.html) and [July](LCROSS%20Jul%202009%20Campaign.html).
+*   Added information regarding possible LCROSS imaging runs in [May](LCROSS%20May%202009%20Campaign) and [July](LCROSS%20Jul%202009%20Campaign).
 
 **March 4, 2009**  
 
-*   Improved version of [Image Grabber](Image%20Grabber.html).
-*   Added one new image to [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas.html)
+*   Improved version of [Image Grabber](Image%20Grabber).
+*   Added one new image to [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas)
 
 **March 2, 2009**  
 
-*   New page for [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas.html)
-*   Updated 1994 ULCN Supplement and Manmade Objects in [Dot Files](Dot%20Files.html)
-*   New version of Image Grabber, with more graceful "abort", in [Utility Programs](Utility%20Programs.html)
+*   New page for [Henrik's Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas)
+*   Updated 1994 ULCN Supplement and Manmade Objects in [Dot Files](Dot%20Files)
+*   New version of Image Grabber, with more graceful "abort", in [Utility Programs](Utility%20Programs)
 *   Refined download lists for full disk images.
 
 **March 1, 2009**  
 
-*   Moved upload site for Henrik's Atlas, and added 65 additional calibrated full disk images to new page: [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images.html)
+*   Moved upload site for Henrik's Atlas, and added 65 additional calibrated full disk images to new page: [Calibrated Full Disk Images](Calibrated%20Full%20Disk%20Images)
 
 **February 23, 2009**  
 
-*   Uploaded Henrik's full disk images to Wiki site and created new [URL list](Earth-based%20image%20downloads.html) for them. Also uploaded new URL list for the [System of Lunar Craters maps](http://ltvt.wikispaces.com/Map+Downloads), pointing to archived GRL website.
+*   Uploaded Henrik's full disk images to Wiki site and created new [URL list](Earth-based%20image%20downloads) for them. Also uploaded new URL list for the [System of Lunar Craters maps](http://ltvt.wikispaces.com/Map+Downloads), pointing to archived GRL website.
 
 **February 1, 2009**  
 
-*   Note that Henrik's full disk images mentioned at [Earth-based image downloads](Earth-based%20image%20downloads.html) are no longer available.
+*   Note that Henrik's full disk images mentioned at [Earth-based image downloads](Earth-based%20image%20downloads) are no longer available.
 
 **December 18, 2008**  
 
-*   Update [Dot Files](Dot%20Files.html) with IAU named features to include two [newly named craters](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/346-Two-New-Crater-Names-Approved-for-Earths-Moon.html).
+*   Update [Dot Files](Dot%20Files) with IAU named features to include two [newly named craters](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/346-Two-New-Crater-Names-Approved-for-Earths-Moon.html).
 
 **December 7, 2008**  
 
-*   Add Chuck Wood's Lunar 100 and Rükl map sheet center positions to [Dot Files](Dot%20Files.html).
+*   Add Chuck Wood's Lunar 100 and Rükl map sheet center positions to [Dot Files](Dot%20Files).
 
 **December 4, 2008**  
 
-*   Add several pages in support of the [LCROSS](LCROSS.html) training exercises for observing the Moon's south pole; including specifically simulations of the images expected during the [Dec. 6-8, 2008](http://ltvt.wikispaces.com/LCROSS+Dec+2008+Campaign) (UT) campaign.
+*   Add several pages in support of the [LCROSS](LCROSS) training exercises for observing the Moon's south pole; including specifically simulations of the images expected during the [Dec. 6-8, 2008](http://ltvt.wikispaces.com/LCROSS+Dec+2008+Campaign) (UT) campaign.
 
 **November 12, 2008**  
 
-*   [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html) utility program updated from v1.1 to v1.2 to permit warping profiles to curved lunar surface.
+*   [Crater Shadows Simulator](Crater%20Shadows%20Simulator) utility program updated from v1.1 to v1.2 to permit warping profiles to curved lunar surface.
 
 **November 10, 2008**  
 
-*   Add [dot file](Dot%20Files.html) with all primary IAU names flagged, making it easy to omit lettered craters (if desired) from map labels.
-*   Add example comparing shadow patterns expected with the four basic shapes to the [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html) page.
+*   Add [dot file](Dot%20Files) with all primary IAU names flagged, making it easy to omit lettered craters (if desired) from map labels.
+*   Add example comparing shadow patterns expected with the four basic shapes to the [Crater Shadows Simulator](Crater%20Shadows%20Simulator) page.
 
 **November 8, 2008**  
 
-*   [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html) utility program updated from v1.0 to v1.1 for better display of profiles of positive relief (outward bulging) features.
+*   [Crater Shadows Simulator](Crater%20Shadows%20Simulator) utility program updated from v1.0 to v1.1 for better display of profiles of positive relief (outward bulging) features.
 
 **November 7, 2008**  
 
-*   Some pages added and updated to describe new features in [LTVT v0_19_3](LTVT%20Download.html) and the [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html).
+*   Some pages added and updated to describe new features in [LTVT v0_19_3](LTVT%20download) and the [Crater Shadows Simulator](Crater%20Shadows%20Simulator).
 
 **October 6, 2008**  
 
-*   Add [Sinus Iridum](Sinus%20Iridum.html) sunrise sequence.
+*   Add [Sinus Iridum](Sinus%20Iridum) sunrise sequence.
 
 **September 28, 2008**  
 
-*   Add pages illustrating the use of LTVT to identify features in images of [Mare Orientale](Mare%20Orientale.html), and for displaying images with changing illumination, as for the [Curtiss Cross](Curtiss%20Cross.html) region.
+*   Add pages illustrating the use of LTVT to identify features in images of [Mare Orientale](Mare%20Orientale), and for displaying images with changing illumination, as for the [Curtiss Cross](Curtiss%20Cross) region.
 
 **August 13, 2008**  
 
-*   Add new page demonstrating theortical advantages of imaging the Moon in [blue light](blue%20imaging.html).
+*   Add new page demonstrating theortical advantages of imaging the Moon in [blue light](blue%20imaging).
 
 **August 9, 2008**  
 
-*   [Moon Event Predictor](Moon%20Event%20Predictor.html) explained (many other pages still need explanatory text).
+*   [Moon Event Predictor](Moon%20Event%20Predictor) explained (many other pages still need explanatory text).
 
 **August 4, 2008**  
 
-*   Add second version of Chuck Wood's basin ring diameters list to [dot files](dot%20files.html).
-*   Add notes regarding [August 4 LPOD](LPOD%20Notes.html#x4Aug2008).
+*   Add second version of Chuck Wood's basin ring diameters list to [dot files](dot%20files).
+*   Add notes regarding [August 4 LPOD](LPOD%20Notes#x4Aug2008).
 
 **July 31, 2008**  
 
-*   Add annotated images, and file of measurements of craterlet diameters in the vicinity of [Apollo 11 landing site](Apollo%2011%20Area%20Resolution%20Examples.html).
+*   Add annotated images, and file of measurements of craterlet diameters in the vicinity of [Apollo 11 landing site](Apollo%2011%20Area%20Resolution%20Examples).
 
 **July 30, 2008**  
 
-*   Add annotated images, and file of measurements of craterlet diameters in the vicinity of [Hadley Rille](Hadley%20Area%20Resolution%20Examples.html).
+*   Add annotated images, and file of measurements of craterlet diameters in the vicinity of [Hadley Rille](Hadley%20Area%20Resolution%20Examples).
 
 **July 26, 2008**  
 
-*   Update [Crater Resolution](Crater%20Resolution.html) chart and add [Plato Craterlet Resolution Examples](Plato%20Craterlet%20Resolution%20Examples.html).
+*   Update [Crater Resolution](Crater%20Resolution) chart and add [Plato Craterlet Resolution Examples](Plato%20Craterlet%20Resolution%20Examples).
 
 **July 23, 2008**  
 
-*   Add new page on [Crater Resolution](Crater%20Resolution.html) measurements with LTVT
+*   Add new page on [Crater Resolution](Crater%20Resolution) measurements with LTVT
 
 **July 21, 2008**  
 
-*   Add Henrik's special IAU features [dot file](dot%20files.html) with the features named on _Sky and Telescope's Field Map of the Moon_ flagged for automatic labeling
-*   Add belated notes regarding librations in [July 14 LPOD](LPOD%20Notes.html#x14Jul2008).
+*   Add Henrik's special IAU features [dot file](dot%20files) with the features named on _Sky and Telescope's Field Map of the Moon_ flagged for automatic labeling
+*   Add belated notes regarding librations in [July 14 LPOD](LPOD%20Notes#x14Jul2008).
 
 **July 19, 2008**  
 
 *   Jim was on vacation from July 4-15\. Editing of Wiki pages was not possible during that time.
-*   Since his return, some comments on the the July 17th and 18th LPOD's, describing Kaguya observations of Tycho, have been added to the [LPOD Notes](LPOD%20Notes.html#x18Jul2008).
-*   A related high-resolution view of Tycho's floor from Lunar Orbiter V has been added to [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites.html).
+*   Since his return, some comments on the the July 17th and 18th LPOD's, describing Kaguya observations of Tycho, have been added to the [LPOD Notes](LPOD%20Notes#x18Jul2008).
+*   A related high-resolution view of Tycho's floor from Lunar Orbiter V has been added to [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites).
 *   Work on the on-line LTVT documentation pages should resume soon.
 
 **July 2, 2008**  
 
-*   Jim has been busy doing other things, so development of the present Wiki has languished a bit, but images and files related to the June 29th and July 2nd LPOD's have been added to the [LPOD Notes](LPOD%20Notes.html#x2Jul2008).
+*   Jim has been busy doing other things, so development of the present Wiki has languished a bit, but images and files related to the June 29th and July 2nd LPOD's have been added to the [LPOD Notes](LPOD%20Notes#x2Jul2008).
 
 **June 25, 2008**  
 
-*   Add images related to June 25th [LPOD](LPOD%20Notes.html#x25Jun2008).
+*   Add images related to June 25th [LPOD](LPOD%20Notes#x25Jun2008).
 
 **June 24, 2008**  
 
-*   Add information for June 23rd and June 24th [LPOD's](LPOD%20Notes.html#x24Jun2008).
+*   Add information for June 23rd and June 24th [LPOD's](LPOD%20Notes#x24Jun2008).
 
 **June 21, 2008**  
 
-*   Add Head and Gifford, and ALPO, dome lists to [dot files](dot%20files.html)
+*   Add Head and Gifford, and ALPO, dome lists to [dot files](dot%20files)
 
 **June 20, 2008**  
 
-*   Add software for estimating [spacecraft position](Spacecraft%20Angles.html) in oblique views to [utility programs](utility%20programs.html)
-*   Add new GLR Consolidated Dome Catalog to [dot files](dot%20files.html)
+*   Add software for estimating [spacecraft position](Spacecraft%20Angles) in oblique views to [utility programs](utility%20programs)
+*   Add new GLR Consolidated Dome Catalog to [dot files](dot%20files)
 
 **June 17, 2008**  
 
 *   Modify Navigation Panel
-*   Henrik's Calibrated Lunar Atlas images added to [Earth-based image downloads](Earth-based%20image%20downloads.html)
-*   [Clementine-ULCN2005 Point Lister](Clementine-ULCN2005%20Point%20Lister.html) and [IAU Names Checker](IAU%20Names%20Checker.html) added to [utility programs](utility%20programs.html)
+*   Henrik's Calibrated Lunar Atlas images added to [Earth-based image downloads](Earth-based%20image%20downloads)
+*   [Clementine-ULCN2005 Point Lister](Clementine-ULCN2005%20Point%20Lister) and [IAU Names Checker](IAU%20Names%20Checker) added to [utility programs](utility%20programs)
 *   Begin adding text to program operation explanation pages
 
 **June 14, 2008**  
 
-*   Upload revised [Image Grabber](utility%20programs.html) correcting error in "Cal File + URL list" mode
+*   Upload revised [Image Grabber](utility%20programs) correcting error in "Cal File + URL list" mode
 
 **June 12, 2008**  
 
-*   Add URL lists for calibrated [Lunar Orbiter Medium Resolution](Lunar%20Orbiter.html) and [Apollo Metric](Apollo%20Metric%20images.html) images.
+*   Add URL lists for calibrated [Lunar Orbiter Medium Resolution](Lunar%20Orbiter) and [Apollo Metric](Apollo%20Metric%20images) images.
 
 **June 10, 2008**  
 
-*   Add complete(?) dot file for [man-made objects](Dot%20Files.html) with known impact points on Moon.
-*   Add calibration data for selected [Lunar Orbiter](Lunar%20Orbiter.html) Medium Resolution camera views.
-*   Add calibration data for selected [Apollo Metric images](Apollo%20Metric%20images.html)
+*   Add complete(?) dot file for [man-made objects](dot%20files) with known impact points on Moon.
+*   Add calibration data for selected [Lunar Orbiter](Lunar%20Orbiter) Medium Resolution camera views.
+*   Add calibration data for selected [Apollo Metric images](Apollo%20Metric%20images)
 
 **June 9, 2008**  
 
 *   Add [URL lists](Image%20Resources.html) for automated downloading of map series from the [LPI Map Catalog](http://www.lpi.usra.edu/resources/mapcatalog/)
-*   Slightly updated [utility programs](utility%20programs.html): _Image Grabber_, _LTO Retrieval_ and _Calibration Data Lister_
+*   Slightly updated [utility programs](utility%20programs): _Image Grabber_, _LTO Retrieval_ and _Calibration Data Lister_
 
 **June 8, 2008**  
 
-*   Add [Dot Files](Dot%20Files.html) for lunar pyroclastics, impact basins and volcanoes
+*   Add [Dot Files](dot%20files) for lunar pyroclastics, impact basins and volcanoes
 
 **June 7, 2008**  
 
-*   Updated [Image Grabber](Utility%20Programs.html) for downloading originals of calibrated images from the web -- can now correlate web URL's with filenames in calibration list
+*   Updated [Image Grabber](Utility%20Programs) for downloading originals of calibrated images from the web -- can now correlate web URL's with filenames in calibration list
 
 **June 6, 2008**  
 
-*   [Lunar Orbiter](Lunar%20Orbiter.html) composite frames uploaded
+*   [Lunar Orbiter](Lunar%20Orbiter) composite frames uploaded
 
 **June 5, 2008**  
 
-*   [Utility Programs](Utility%20Programs.html) added
-*   URL list and calibration data for [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html) plates added
+*   [Utility Programs](Utility%20Programs) added
+*   URL list and calibration data for [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas) plates added
 
 **May 30, 2008**  
 

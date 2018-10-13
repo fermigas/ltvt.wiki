@@ -63,7 +63,7 @@ The LTVT [Earth viewer](Earth%20viewer) can be used to visualize the regions of 
 
 ### <a name="how-moon-will-look"></a>How Moon will look
 
-The following LTVT simulations at 10X zoom approximate the appearance of the Moon's south pole as seen from Hawaii at the stated dates and times. They were obtained by entering this information and asking LTVT to "[Compute Geometry](Main%20Screen.html)". They were painted using Earth-based images taken with similar lighting conditions, remapped to the expected librations. They are shown south up.  
+The following LTVT simulations at 10X zoom approximate the appearance of the Moon's south pole as seen from Hawaii at the stated dates and times. They were obtained by entering this information and asking LTVT to "[Compute Geometry](Main%20Screen)". They were painted using Earth-based images taken with similar lighting conditions, remapped to the expected librations. They are shown south up.  
 
 <span style="color: #ff0000;">Note: these simulations were prepared many months in advance. The official [count-down clock](http://www.nasa.gov/mission_pages/LCROSS/main/index.html) now predicts an impact time of 11:31:19 UT (07:31:19 am EDT / 04:31:19 am PDT) on October 9th. The impact plume, if visible from Earth should appear by 11:32 UT, and last for perhaps a couple of minutes more.</span>  
 
