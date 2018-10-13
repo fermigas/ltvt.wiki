@@ -13,7 +13,7 @@ The area around [Rima Hadley](https://the-moon.us/wiki/Hadley_Rille) (Hadley Ril
 
 ## <a name="measured-craterlet-diameters"></a>Measured Craterlet Diameters
 
-The diameters of 80 representative craterlets were measured using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool) on the [USGS high-resolution scan](http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/statusmaps_veryhigh.html) of [Lunar Orbiter V](Lunar%20Orbiter.html) medium resolution frame [LO-V-105M](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?5105). LTVT calibration data for this image is available on the [Lunar Orbiter](Lunar%20Orbiter) page. Diameters were measured using zooms of 500 to 1000 giving ~0.02 km precision.  
+The diameters of 80 representative craterlets were measured using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool) on the [USGS high-resolution scan](http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/statusmaps_veryhigh.html) of [Lunar Orbiter V](Lunar%20Orbiter) medium resolution frame [LO-V-105M](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?5105). LTVT calibration data for this image is available on the [Lunar Orbiter](Lunar%20Orbiter) page. Diameters were measured using zooms of 500 to 1000 giving ~0.02 km precision.  
 
 The data, presented as an LTVT dot file with the measured craterlets listed and numbered in order of descending size, can be downloaded here:  
 [Hadley_craterlets-LTVT_dot_file.txt](files/Hadley_craterlets-LTVT_dot_file.txt) _(3 kb; rev. 30 Jul 2008)_  
