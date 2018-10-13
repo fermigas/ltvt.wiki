@@ -9,7 +9,7 @@
 
 ## <a name="description"></a>Description
 
-The area around [Rima Hadley](http://the-moon.us/wiki/Rima%20Hadley) (Hadley Rille) is a popular target for amateur images, and especially suitable for resolution studies because of the great number of excellent space-based photos of the region that are available -- making possible very accurate crater diameter measurements.  
+The area around [Rima Hadley](https://the-moon.us/wiki/Hadley_Rille) (Hadley Rille, [Rükl 22](https://the-moon.us/wiki/R%C3%BCkl_22)) is a popular target for amateur images, and especially suitable for resolution studies because of the great number of excellent space-based photos of the region that are available -- making possible very accurate crater diameter measurements.  
 
 ## <a name="measured-craterlet-diameters"></a>Measured Craterlet Diameters
 
