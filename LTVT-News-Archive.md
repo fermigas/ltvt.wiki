@@ -29,47 +29,47 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **November 27, 2010**  
 
-*   The most recent [Development Version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) includes an optional override to prevent the sun angle in DEM simulations from reverting to "Norm" when textures are drawn.
+*   The most recent [Development Version](LTVT-Download#DevelopmentVersion) includes an optional override to prevent the sun angle in DEM simulations from reverting to "Norm" when textures are drawn.
 
 **November 8, 2010**  
 
-*   _LTVT_v0_21_4.exe_ has been promoted to the new [standard version](http://ltvt.wikispaces.com/LTVT+Download#LatestRelease), and a first [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_5.exe_ has been posted. _LTVT_v0_21_5.exe_ provides access to IAU Gazetteer [web pages](Additional%20Information%20about%20Nearest%20Dot.html) for named features, and automation of LTVT operations by means of [scripts](LTVT%20scripts.html).
+*   _LTVT_v0_21_4.exe_ has been promoted to the new [standard version](LTVT-Download#LatestRelease), and a first [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_5.exe_ has been posted. _LTVT_v0_21_5.exe_ provides access to IAU Gazetteer [web pages](Additional%20Information%20about%20Nearest%20Dot.html) for named features, and automation of LTVT operations by means of [scripts](LTVT%20scripts.html).
 
 **September 3, 2010**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct a long-standing error causing the mirror-inversion code to be ignored when calibrated satellite images are loaded.
+*   The [development version](hLTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct a long-standing error causing the mirror-inversion code to be ignored when calibrated satellite images are loaded.
 
 **June 21, 2010**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct an error noted by [Maurice Collins](http://moonscience.yolasite.com/) (the software was ignoring the Gamma Boost input in the [DEM Options](DEM%20Options.html) window).
+*   The [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct an error noted by [Maurice Collins](http://moonscience.yolasite.com/) (the software was ignoring the Gamma Boost input in the [DEM Options](DEM%20Options.html) window).
 
 **June 19, 2010**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to include a new radial illumination feature requested by [Maurice Collins](http://moonscience.yolasite.com/).
+*   The [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to include a new radial illumination feature requested by [Maurice Collins](http://moonscience.yolasite.com/).
 
 **May 28, 2010**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct a minor error.
+*   The [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ has been re-posted to correct a minor error.
 
 **May 5, 2010**  
 
-*   Post a [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ adding the constant illumination option, and other refinements, to the mainstream program.
+*   Post a [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ adding the constant illumination option, and other refinements, to the mainstream program.
 
 **April 29, 2010**  
 
-*   Post revised versions of the [current release](http://ltvt.wikispaces.com/LTVT+Download#FullDownload) ("LTVT_v0_21_3_1.exe") and [Constant Illumination special](Special%20Version%20-%20Constant%20Illumination.html) ("LTVT_v0_21_3_1MC.exe") correcting a problem causing loss of part of the annotations on saved 3D DEM simulations in which the DEM is multiplied by a second texture.
+*   Post revised versions of the [current release](LTVT-Download#FullDownload) ("LTVT_v0_21_3_1.exe") and [Constant Illumination special](Special%20Version%20-%20Constant%20Illumination.html) ("LTVT_v0_21_3_1MC.exe") correcting a problem causing loss of part of the annotations on saved 3D DEM simulations in which the DEM is multiplied by a second texture.
 
 **April 26, 2010**  
 
-*   Post a [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ offering DEM simulations with greater control over lighting and viewing geometry.
+*   Post a [development version](LTVT-Download#DevelopmentVersion) of _LTVT_v0_21_4.exe_ offering DEM simulations with greater control over lighting and viewing geometry.
 
 **April 25, 2010**  
 
-*   Posted a [special version](Special%20Version%20-%20Constant%20Illumination.html) of _LTVT_v0_21_3.exe_ capable of drawing planetary DEM simulations with constant illumination.
+*   Posted a [special version](Special%20Version%20-%20Constant%20Illumination) of _LTVT_v0_21_3.exe_ capable of drawing planetary DEM simulations with constant illumination.
 
 **April 17, 2010**  
 
-*   Since the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) LBL files have been unchanged since 31 Mar 2010, promoted a very slightly revised version of the most recent development file (_LTVT_v0_21_3x.exe_) -- which is compatible with them -- to be the current [release file](LTVT%20download.html). It is now available in the ["full" download](http://ltvt.wikispaces.com/LTVT+Download#FullDownload) (_LTVT_v0_21_3.exe_ replacing _LTVT_v0_21_2.exe_), as well as [separately](http://ltvt.wikispaces.com/LTVT+Download#LatestRelease).
+*   Since the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) LBL files have been unchanged since 31 Mar 2010, promoted a very slightly revised version of the most recent development file (_LTVT_v0_21_3x.exe_) -- which is compatible with them -- to be the current [release file](LTVT%20download.html). It is now available in the ["full" download](LTVT-Download#FullDownload) (_LTVT_v0_21_3.exe_ replacing _LTVT_v0_21_2.exe_), as well as [separately](LTVT-Download#LatestRelease).
 
 **March 26, 2010**  
 
@@ -137,11 +137,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **July 13, 2009**  
 
-*   [IAU feature names](http://ltvt.wikispaces.com/LTVT+Download#Newest) file updated to include [Euclides D](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/368-Euclides-D-Reinstated-for-Lunar-Crater-Formerly-Named-Eppinger.html).
+*   [IAU feature names](LTVT-Download#Newest) file updated to include [Euclides D](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/368-Euclides-D-Reinstated-for-Lunar-Crater-Formerly-Named-Eppinger.html).
 
 **April 17, 2009**  
 
-*   [IAU feature names](http://ltvt.wikispaces.com/LTVT+Download#Newest) file updated to include three [newly named craters](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/360-Three-New-Names-Approved-for-Earths-Moon.html).
+*   [IAU feature names](LTVT-Download#Newest) file updated to include three [newly named craters](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/360-Three-New-Names-Approved-for-Earths-Moon.html).
 
 **March 25, 2009**  
 
