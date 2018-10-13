@@ -2,27 +2,18 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Procedure](#procedure)
-
-[Amateur Websites](#amateur-websites)
-
-[Elia Cozzi](#elia-cozzi)</div>
-
-[Tom and Jennifer Polakis](#tom-and-jennifer-olakis)
-
-[AstronoMinsk Imagers](#astronoMinsk-imagers)
-
-[Tony Gondola](#tony-gondola)
-
-[Carmelo Zannelli](#carmelo-zannelli)
-
-[Observing Locations](#observing-locations)
-
-[Additional Amateur Websites](#additional-amateur-websites)
+* [Description](#description)
+* [Procedure](#procedure)
+* [Amateur Websites](#amateur-websites)
+* [Elia Cozzi](#elia-cozzi)
+* [Tom and Jennifer Polakis](#tom-and-jennifer-olakis)
+* [AstronoMinsk Imagers](#astronoMinsk-imagers)
+* [Tony Gondola](#tony-gondola)
+* [Carmelo Zannelli](#carmelo-zannelli)
+* [Observing Locations](#observing-locations)
+* [Additional Amateur Websites](#additional-amateur-websites)
 
 
 ## <a name="description"></a>Description

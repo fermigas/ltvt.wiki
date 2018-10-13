@@ -4,14 +4,11 @@
 
 # <a name="Image Controls"></a>Image Controls
 
-# Table of Contents
+## Table of Contents
 
-[Image Controls](#Image Controls)
-
-[Description](#description)
-
-[Details](#details)
-
+* [Image Controls](#Image Controls)
+* [Description](#description)
+* [Details](#details)
 
 ## <a name="description"></a>Description
 

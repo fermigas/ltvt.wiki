@@ -4,16 +4,12 @@
 
 # <a name="New Site Name Input Form"></a>New Site Name Input Form
 
-# Table of Contents
+## Table of Contents
 
-[New Site Name Input Form](#input-form)
-
-[Description](#description)
-
-[Details](#details)
-
-[Additional Information](#additional-information)
-
+* [New Site Name Input Form](#input-form)
+* [Description](#description)
+* [Details](#details)
+* [Additional Information](#additional-information)
 
 ## <a name="description"></a>Description
 

@@ -2,11 +2,10 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Comparative Photos](#comparative-photos)
+* [Description](#description)
+* [Comparative Photos](#comparative-photos)
 
 ## <a name="description"></a>Description
 

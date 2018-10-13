@@ -1,8 +1,7 @@
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Amateur Websites](#amateur-websites)
+* [Description](#description)
+* [Amateur Websites](#amateur-websites)
 
 ## <a name="description"></a>Description
 

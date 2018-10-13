@@ -1,11 +1,10 @@
 [Downloads](Downloads).. [Satellite images](Satellite%20image%20downloads).. [Image Resources](Image%20Resources).. [Clementine](Clementine)..  
 
 * * *
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Details](#details)
+* [Description](#description)
+* [Details](#details)
 
 ## <a name="description"></a>Description
 

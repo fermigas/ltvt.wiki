@@ -4,15 +4,11 @@
 
 # <a name="Changing Observer Location"></a>Changing Observer Location
 
-# Table of Contents
+## Table of Contents
 
-[Changing Observer Location](#Changing%20Observer%20Location)
-
-[Description](Changing%20Observer%20Location#description)
-
-[Details](Changing%20Observer%20Location#details)
-
-[Additional Information](Changing%20Observer%20Location#additional-information)
+* [Description](#description)
+* [Details](#details)
+* [Additional Information](additional-information)
 
 
 ## <a name="description"></a>Description

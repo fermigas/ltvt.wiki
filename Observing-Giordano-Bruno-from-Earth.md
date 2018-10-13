@@ -2,17 +2,13 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Nearside Rays](#nearside-rays)
-
-[The Crater](#the-crater)
-
-[Finding Optimum Times](#finding-optimum-times)
-
-[Simulating Appearance](#simulating-appearance)
-
-[Conclusion](#conclusion)
+* [Nearside Rays](#nearside-rays)
+* [The Crater](#the-crater)
+* [Finding Optimum Times](#finding-optimum-times)
+* [Simulating Appearance](#simulating-appearance)
+* [Conclusion](#conclusion)
 
 A posting on the Cloudy Nights [Lunar Forum](http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/4582779) noted that farside crater [Giordano Bruno](http://the-moon.wikispaces.com/Giordano%20Bruno) is on the [NexStar Lunar List](http://www.nexstarsite.com/NexStar50/nexstar50lunarlist.htm) of objects for Earth-based amateur's to seek, and asked for guidance as to what one should look for.  
 

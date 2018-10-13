@@ -2,18 +2,13 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Details](#details)
-
-[Operation](#operation)
-
-[Frame number look-up mode](#operation-frame-number-look-up-mode)
-
-[Dot file generation mode](#operation-dot-file-generation-mode)
-
+* [Description](#description)
+* [Details](#details)
+* [Operation](#operation)
+* [Frame number look-up mode](#operation-frame-number-look-up-mode)
+* [Dot file generation mode](#operation-dot-file-generation-mode)
 
 ## <a name="description"></a>Description
 

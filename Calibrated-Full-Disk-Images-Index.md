@@ -2,18 +2,13 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Details](#details)
-
-[Organization](#organization)
-
-[Index](#index)</div>
-
-[Other formats](#other-formats)</div>
-
+* [Description](#description)
+* [Details](#details)
+* [Organization](#organization)
+* [Index](#index)
+* [Other formats](#other-formats)
 
 ## <a name="description"></a>Description
 

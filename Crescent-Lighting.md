@@ -2,26 +2,17 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Lighting Effects](#lighting-effects)
-
-[A Typical Young Crescent](#a-typical-young-crescent)
-
-[The North Polar Limb](#the-north-polar-limb)
-
-[The Northeastern Limb](#the-northeastern-limb)
-
-[Eastern Limb](#eastern-limb)</div>
-
-[The Southeastern Limb](#the-southeastern-limb)
-
-[The South Polar Limb](#the-south-polar-limb)</div>
-
-[A Note about the Animations](#a-note-about-the-animations)</div>
-
+* [Description](#description)
+* [Lighting Effects](#lighting-effects)
+* [A Typical Young Crescent](#a-typical-young-crescent)
+* [The North Polar Limb](#the-north-polar-limb)
+* [The Northeastern Limb](#the-northeastern-limb)
+* [Eastern Limb](#eastern-limb)
+* [The Southeastern Limb](#the-southeastern-limb)
+* [The South Polar Limb](#the-south-polar-limb)
+* [A Note about the Animations](#a-note-about-the-animations)
 
 ## <a name="description"></a>Description
 
@@ -31,7 +22,7 @@ The eminent French astronomer [André Danjon](http://the-moon.us/wiki/Danjon%20L
 
 LTVT's capability for rendering [simulations](digital%20topography) based on digital measurements of the actual lunar topography provide an objective means of assessing how the lighting at the limb in the thin crescent phases _should_ appear from Earth under idealized conditions.  
 
-## <a name="Crescent Lighting-Lighting Effects"></a>Lighting Effects
+## <a name="lighting-effects"></a>Lighting Effects
 
 The accuracy of the simulations depends on the accuracy and completeness of the digital height information upon which it is based, which is not exceptionally good near the Moon's equator, where the crescent is first (and last) visible. To avoid this problem, some simulations were created using the higher resolution Kaguya polar topography, but lighting it as if it were at the equator.  
 

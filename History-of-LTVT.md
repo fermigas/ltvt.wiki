@@ -1,6 +1,6 @@
-# Table of Contents
+## Table of Contents
 
-[History of LTVT](#History of LTVT)
+* [History of LTVT](#History of LTVT)
 
 LTVT descends from a simple graphics application created by Jim Mosher in 2005 for the purpose of checking whether certain [lunar images](http://www.pacifier.com/~tpope/Moon_Page.htm) attributed to Galileo Galilei, and assigned by historians to specific dates in 1609-1610, were plausible representations of what the Moon might have looked like on those dates. Because the Moon is an unchanging, airless ball, a recreation of what it would have looked like requires only a knowledge of the position of the observer and Sun relative to the lunar features -- parameters described by specifying the coordinates of the [sub-observer](http://the-moon.wikispaces.com/Sub-Earth%20Point) and [sub-solar points](http://the-moon.wikispaces.com/subsolar%20point) on the Moon. Although both these parameters could be readily retrieved from the authoritative [JPL database](http://the-moon.wikispaces.com/JPL%20Horizons), all the lunar simulation software readily available at that time insisted on calculating these parameters themselves, and the results seldom agreed with JPL. In particular, the then-current version of the popular [Virtual Moon Atlas](http://the-moon.wikispaces.com/Virtual%20Moon%20Atlas) missed the orientation of the Moon by tens of degrees. Out of frustration, a new lunar simulation software, permitting manual input of the orientation and lighting parameters, was born.  
 

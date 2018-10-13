@@ -4,15 +4,12 @@
 
 # <a name="Moon Event Predictor"></a>Moon Event Predictor
 
-# Table of Contents
+## Table of Contents
 
-[Moon Event Predictor](#Moon%20Event%20Predictor)
-
-[Description](#description)
-
-[Details](#details)
-
-[Additional Information](#additional-information)
+* [Moon Event Predictor](#Moon%20Event%20Predictor)
+* [Description](#description)
+* [Details](#details)
+* [Additional Information](#additional-information)
 
 
 ## <a name="description"></a>Description

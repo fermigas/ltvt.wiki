@@ -2,30 +2,19 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Background](#background)
-
-[April 14, 2010 Conjunction](#conjunction)
-
-[Avoiding Undersampling](#avoiding-undersampling)
-
-[Need to Correct Perspective?](#need-to-correct-perspective)
-
-[Making a composite simulation](#making-a-composite-simulation)
-
-[Interpreting the Crescent](#interpreting-the-crescent)
-
-[Identity of Patch "a"](#identity-of-patch "a")
-
-[Identity of Patches "b" and "c"](#interpreting-the-crescent-identity-of-patches)
-
-[Other Features in Crescent](#other-features-in-crescent)
-
-[Conclusions](#conclusions)
-
+* [Description](#description)
+* [Background](#background)
+* [April 14, 2010 Conjunction](#conjunction)
+* [Avoiding Undersampling](#avoiding-undersampling)
+* [Need to Correct Perspective?](#need-to-correct-perspective)
+* [Making a composite simulation](#making-a-composite-simulation)
+* [Interpreting the Crescent](#interpreting-the-crescent)
+* [Identity of Patch "a"](#identity-of-patch "a")
+* [Identity of Patches "b" and "c"](#interpreting-the-crescent-identity-of-patches)
+* [Other Features in Crescent](#other-features-in-crescent)
+* [Conclusions](#conclusions)
 
 ## <a name="description"></a>Description
 

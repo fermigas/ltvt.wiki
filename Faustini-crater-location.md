@@ -1,17 +1,12 @@
 [Examples](Examples-of-Using-LTVT)... [LCROSS](LCROSS)...  
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Selenographic Coordinates](#selenographic-coordinates)
-
-[Method](#selenographic-coordinates-method)
-
-[Results](#location-selenographic-coordinates-results)
-
-[Additional Information](#additional-information)</div>
-
+* [Description](#description)
+* [Selenographic Coordinates](#selenographic-coordinates)
+* [Method](#selenographic-coordinates-method)
+* [Results](#location-selenographic-coordinates-results)
+* [Additional Information](#additional-information)
 
 ## <a name="description"></a>Description
 

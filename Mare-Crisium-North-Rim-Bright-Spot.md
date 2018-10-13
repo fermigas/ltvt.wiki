@@ -2,24 +2,16 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Location](#location)
-
-[Images](#images)
-
-[Earth-based Images](#earth-based-images)
-
-[Images from Lunar Orbit](#images-from-lunar-orbit)
-
-[Orbital Close-ups](#orbital-close-ups)
-
-[Stereo Views](#stereo-views)
-
-[Calibration Data](#calibration-data)
-
+* [Description](#description)
+* [Location](#location)
+* [Images](#images)
+* [Earth-based Images](#earth-based-images)
+* [Images from Lunar Orbit](#images-from-lunar-orbit)
+* [Orbital Close-ups](#orbital-close-ups)
+* [Stereo Views](#stereo-views)
+* [Calibration Data](#calibration-data)
 
 ## <a name="description"></a>Description
 

@@ -2,11 +2,10 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Details](#details)
+* [Description](#description)
+* [Details](#details)
 
 
 ## <a name="description"></a>Description

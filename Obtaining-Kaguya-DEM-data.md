@@ -4,15 +4,11 @@
 
 # <a name="Obtaining Kaguya DEM data"></a>Obtaining Kaguya DEM data
 
-# Table of Contents
+## Table of Contents
 
-[Obtaining Kaguya DEM data](#Obtaining%20Kaguya%20DEM%20data)
+* [Description](#description)
+* [Kaguya DEMs](#kaguya-DEMs)
 
-[Description](#description)
-
-[Kaguya DEMs](#kaguya-DEMs)
-
-</div>
 
 ## <a name="description"></a>Description
 

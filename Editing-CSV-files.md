@@ -2,11 +2,10 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Internationalization Problems](#internationalization-problems)
+* [Description](#description)
+* [Internationalization Problems](#internationalization-problems)
 
 
 ## <a name="description"></a>Description
