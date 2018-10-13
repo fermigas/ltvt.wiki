@@ -1,5 +1,3 @@
-## <a name="Examples of Using LTVT"></a>Examples of Using LTVT
-
 ## Table of Contents
 
 * [Description](#description)
