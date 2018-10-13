@@ -7,7 +7,7 @@
    * [Topography/Elevations](#Topography-Elevations)
    * [Landing Site Related](#Landing-Site-Related)
    * [Lunar Reconnaissance Orbiter Camera](#Lunar-Reconnaissance-Orbiter-Camera)
-   * [Domes](#Available-Dot-Files-Domes)
+   * [Domes](#Domes)
    * [Others](#Others)
    * [IAU Named Features on Other Planets](#IAU-Named-Features-on-Other-Planets)
    * [External Sources](#Available-Dot-Files-External-Sources)
