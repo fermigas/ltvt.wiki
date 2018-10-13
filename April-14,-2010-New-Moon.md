@@ -134,11 +134,11 @@ Here, for example, is a series of normal 641x641 pixel 3D simulations of pieces 
 
 </table>
 
-To make the mosaic easier to assemble, the normal annotations at the top and bottom of the saved LTVT images have been turned of in the [Dot/Label Options](Dot%20Preferences.html).  
+To make the mosaic easier to assemble, the normal annotations at the top and bottom of the saved LTVT images have been turned of in the [Dot/Label Options](Dot%20Preferences).  
 
 ## <a name="April 14, 2010 New Moon-Interpreting the Crescent"></a>Interpreting the Crescent
 
-In the reduced [mosaic simulation](http://ltvt.wikispaces.com/file/detail/Legault_crescent_Zoom_4_8_simulation_reduced.jpg) three particularly prominent patches of brightness in Thierry's image have been labeled "a", "b" and "c". In moving the mouse over the live 3D image, LTVT displays the longitude, latitude and elevation of the surface point accounting for the pixel being pointed to. [Right-clicking](Right%20Click%20Image%20Menu.html) and using the [Go to](Go%20To%20Tool.html) option allows on to create an aerial view of that area, which makes it much easier to identify the features.  
+In the reduced [mosaic simulation](http://ltvt.wikispaces.com/file/detail/Legault_crescent_Zoom_4_8_simulation_reduced.jpg) three particularly prominent patches of brightness in Thierry's image have been labeled "a", "b" and "c". In moving the mouse over the live 3D image, LTVT displays the longitude, latitude and elevation of the surface point accounting for the pixel being pointed to. [Right-clicking](Right%20Click%20Image%20Menu) and using the [Go to](Go%20To%20Tool) option allows on to create an aerial view of that area, which makes it much easier to identify the features.  
 
 ### <a name="April 14, 2010 New Moon-Interpreting the Crescent-Identity of Patch &quot;a&quot;"></a>Identity of Patch "a"
 
