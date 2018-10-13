@@ -66,7 +66,7 @@ The following LTVT screenshots are based on overhead images returned by satellit
 |24.8° |102.1° |Apollo AS17-M-0291 |1972 Dec 10 |22:35:14 |228 km  |
 |18.4° |262.9° |Lunar Orbiter LO-IV-191H|1967 May 25 |09:47:06 |5503 km |
 
-The Clementine image was drawn using the ULCN 2005 [Warped Basemap](Clementine.html). It clearly represents a high sun angle, but the dates and times of the individual frames used to construct specific portions of the basemap are unknown.  
+The Clementine image was drawn using the ULCN 2005 [Warped Basemap](Clementine). It clearly represents a high sun angle, but the dates and times of the individual frames used to construct specific portions of the basemap are unknown.  
 
 |Clementine |AS17-M-0287 |AS17-M-0291  |LO-IV-191H|
 |-----|-----|-----|-----|
