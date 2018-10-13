@@ -17,8 +17,8 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
 
 |**Sample**|**Imager**|**Aperture [mm]**|**Wavelength**|**Moon Diam [arc-sec]**|**Dawes [km]**|**Min Crater [km]**|**Min Crater/Dawes**|
 |--- |--- |--- |--- |--- |--- |--- |--- |
-|<a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="160" />|<a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a>|356|?|1883|0.60|1.5|2.5|
-|<a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="160" />|<a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a>|1550|?|1966|0.13|1.4|11|
+|<a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="200" />|<a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a>|356|?|1883|0.60|1.5|2.5|
+|<a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="200" />|<a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a>|1550|?|1966|0.13|1.4|11|
 ||Bart Declercq|235|?|1962|0.87|1.3|1.5|
 ||Stefan Lammel|254|?|1870|0.85|1.1+|1.4|
 ||Bob Pilz|200|blue|1945|1.03|1.1-|1.0|
