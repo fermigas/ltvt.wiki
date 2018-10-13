@@ -50,7 +50,7 @@ These two files can be used with the LTVT [Image Grabber](Image%20Grabber) to re
 
 _(Click on the thumbnails to see full-sized LTVT screenshots. In each section, the screenshots are at an identical scale and registered. To superimpose or blink between them, open them in separate browser windows or tabs. In LTVT itself, this is accomplished by running several instances of LTVT simultaneously, with one photo being displayed in each.)_  
 
-## <a name="Curtiss Cross-Overview at 6X"></a>Overview at 6X
+## <a name="overview-at-6X"></a>Overview at 6X
 
 The following images have be remapped to zero libration views with an LTVT Zoom of 6\. The numbers above each thumbnail are the sun angles calculated at 15.3°W/4.0°S (a point near the center of each) based on the assumed time of the photo. Some of the images have been shifted slightly from their initial calibrated positions to achieve better registration.  
 
@@ -87,7 +87,7 @@ The following images have be remapped to zero libration views with an LTVT Zoom 
 
 </table>
 
-## <a name="Curtiss Cross-Details at 20X"></a>Details at 20X
+## <a name="details-at-20X"></a>Details at 20X
 
 Here are the images with an LTVT Zoom of 20.  
 
@@ -147,7 +147,7 @@ Here are the images with an LTVT Zoom of 20.
 
 Unfortunately, no good images with sunset angles between 4 and 13°, nor sunrise angles below 4°, have been found. In general, the "cross" seems to look most X-like when the sun angle is around 1.5° from the west. Yet it seems odd that with some monitors the feature looks remarkably X-like in the tiny thumbnail of the relatively high sun Consolidated Lunar Atlas Plate E19\. It does not look at all X-like in the full-sized screenshot of the same image. Low resolution seems to enhance the appearance.  
 
-## <a name="Curtiss Cross-Topography at 50X"></a>Topography at 50X
+## <a name="topography-at-50X"></a>Topography at 50X
 
 The following views compare selected images to the topographic interpretation of this region in two maps prepared for NASA by the Defense Mapping Agency: [LM-76](http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76), which incorporates Lunar Orbiter data; and the earlier [LAC-76](http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76), which was based on Earth-based observations.  
 
@@ -166,7 +166,7 @@ The following views compare selected images to the topographic interpretation of
 </tr>
 </table>
 
-## <a name="Curtiss Cross-Illumination Predictions"></a>Illumination Predictions
+## <a name="illumination-predictions"></a>Illumination Predictions
 
 Based on this small collection of images it appears that this feature looks most cross-like at a sunset sun angle of about 1.5°. The following text file, prepared with the LTVT [Moon Event Predictor](Moon%20Event%20Predictor), lists the dates and times on which the sun angle at 15.3°W/4.0°S equals this value during the years 2000-2025:  
 
