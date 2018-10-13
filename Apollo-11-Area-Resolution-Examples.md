@@ -45,18 +45,16 @@ Comparison of Earth-based photos with the preceding reference images is helpful 
 <td>**Corrected [km]**  </td>
 </tr>
 <tr>
-<td>![external image Collins_area_craterlets_Lammel.JPG](files/Collins_area_craterlets_Lammel.JPG)  </td>
-<td>[Stefan Lammel](http://www.pbase.com/slammel/image/94988716)  </td>
+<td><a href="files/Collins_area_craterlets_Lammel.JPG"><img src="files/Collins_area_craterlets_Lammel.JPG" width="160" /></a></td>
+<td><a href="http://www.pbase.com/slammel/image/94988716">Stefan Lammel</a>  </td>
 <td style="text-align: center;">254  </td>
 <td style="text-align: center;">green  </td>
 <td style="text-align: center;">1953  </td>
 <td style="text-align: center;">1.1  </td>
 <td style="text-align: center;">1.1  </td>
 </tr>
-<tr>
-<td>![](files/Collins_area_craterlets_Daversin.JPG)  </td>
-<td style="text-align: center;">[Bruno Daversin](http://www.lpod.org/archive/LPOD-2004-12-15.htm)  
-</td>
+<tr><a href="files/Collins_area_craterlets_Daversin.JPG"><img src="files/Collins_area_craterlets_Daversin.JPG" width="160" /></a></td>
+<td><a href="http://www.lpod.org/archive/LPOD-2004-12-15.htm">Bruno Daversin</a> </td>
 
 <td style="text-align: center;">600  
 </td>
