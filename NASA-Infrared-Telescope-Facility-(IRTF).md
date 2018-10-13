@@ -13,7 +13,7 @@ The [IRTF](http://irtfweb.ifa.hawaii.edu/) is a 3.0 m infrared telescope atop Ma
 
 ## <a name="additional-information"></a>Additional Information
 
-*   Dr. Wooden recommends using the coordinates for site #568 (Mauna Kea) from [JPL Horizons](http://the-moon.is/wiki/JPL_Horizons):
+*   Dr. Wooden recommends using the coordinates for site #568 (Mauna Kea) from [JPL Horizons](http://the-moon.us/wiki/JPL_Horizons):
     *   204°31'40.1"E, 19°49'34.0"N, 4212.4 m
 *   The [IRTF site](http://irtfweb.ifa.hawaii.edu/IRrefdata/telescope_ref_data.html) itself quotes the possibly more precise (NAD 83) values of:
     *   155 28 19.19564 W, 19 49 34.38594 N, 13674.76 ft
