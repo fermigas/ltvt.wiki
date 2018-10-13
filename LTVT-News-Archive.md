@@ -17,11 +17,11 @@ This is a complete listing of all [News](News.html) announcements that have been
 
 **July 18, 2011**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) has been updated to correct a logic error in the March 19th version which in [3D lunar DEM](Digital%20Topography.html) renderings hid the [mouse readout](mouse%20readout.html) of longitude, latitude and height information beyond the nominal geometric limb circle.
+*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a logic error in the March 19th version which in [3D lunar DEM](Digital%20Topography) renderings hid the [mouse readout](mouse%20readout.html) of longitude, latitude and height information beyond the nominal geometric limb circle.
 
 **March 19, 2011**  
 
-*   The [development version](http://ltvt.wikispaces.com/LTVT+Download#DevelopmentVersion) has been updated to correct a longstanding problem with the [mouse readout](mouse%20readout.html) giving incorrect map references when [3D lunar DEM](Digital%20Topography.html)'s were being displayed.
+*   The [development version](LTVT-Download#DevelopmentVersion) has been updated to correct a longstanding problem with the [mouse readout](mouse%20readout.html) giving incorrect map references when [3D lunar DEM](Digital%20Topography.html)'s were being displayed.
 
 **December 17, 2010**  
 
