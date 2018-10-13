@@ -5,8 +5,8 @@
 * [Specific LPOD's](#specific-LPODs)</div>
    * [4 August 2008](#4-August-2008)</div>
    * [24 July 2008](#24-July-2008)</div>
-   * [23 July 2008](#3-July 2008)</div>
-   * [17-18 July 2008](#17-18-July 2008)</div>
+   * [23 July 2008](#3-July-2008)</div>
+   * [17-18 July 2008](#17-18-July-2008)</div>
    * [14 July 2008](#14-July-2008)</div>
    * [2 July 2008](#2-July-2008)</div>
    * [29 June 2008](#29-June-2008)</div>
