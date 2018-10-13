@@ -88,25 +88,16 @@ The first examples show the performance of a perfect telescope of fixed size ope
 <th>Point Spread Function </th>
 </tr>
 <tr>
-<td><a href="files/Spot_118mm_no_aberration.jpg"><img src="files/Spot_118mm_no_aberration.jpg" width="100" /></a></td>
-<td><a href="files/TI_118mm_no_aberration.jpg"><img src="files/TI_118mm_no_aberration.jpg" width="100" /></a>
+<td><a href="files/Spot_118mm_no_aberration.jpg"><img src="files/Spot_118mm_no_aberration.jpg" width="150" /></a></td>
+<td><a href="files/TI_118mm_no_aberration.jpg"><img src="files/TI_118mm_no_aberration.jpg" width="150" /></a>
 </td>
-<td><a href="files/TI_68mm_no_aberration.jpg"><img src="files/TI_68mm_no_aberration.jpg" width="100" /></a> 
+<td><a href="files/TI_68mm_no_aberration.jpg"><img src="files/TI_68mm_no_aberration.jpg" width="150" /></a> 
 </td>
-<td><a href="files/Spot_68mm_no_aberration.jpg"><img src="files/Spot_68mm_no_aberration.jpg" width="100" /></a>
+<td><a href="files/Spot_68mm_no_aberration.jpg"><img src="files/Spot_68mm_no_aberration.jpg" width="150" /></a>
 </td>
 </tr>
 </tbody>
 </table>
-
-
-![Spot_118mm_no_aberration.jpg](files/Spot_118mm_no_aberration.jpg "Spot_118mm_no_aberration.jpg")  
-
-![TI_118mm_no_aberration.jpg](files/TI_118mm_no_aberration.jpg "TI_118mm_no_aberration.jpg")  
-
-![TI_68mm_no_aberration.jpg](files/TI_68mm_no_aberration.jpg "TI_68mm_no_aberration.jpg")  
-
-![Spot_68mm_no_aberration.jpg](files/Spot_68mm_no_aberration.jpg "Spot_68mm_no_aberration.jpg")  
 
 * * *
 
