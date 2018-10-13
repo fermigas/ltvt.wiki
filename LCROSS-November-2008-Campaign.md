@@ -170,7 +170,7 @@ The following parameters express the geometry of the Moon as viewed from the IRT
 
 </table>
 
-The main target of interest during this training exercise appears to have been the crater [Faustini](Faustini), and the "Center Distance" is the angle to that crater from the apparent center of the lunar disk, using a position for the center of Faustini of 84.87E, -87.22S (selenographic with respect to the ULCN2005).  
+The main target of interest during this training exercise appears to have been the crater [Faustini](Faustini-crater-location), and the "Center Distance" is the angle to that crater from the apparent center of the lunar disk, using a position for the center of Faustini of 84.87E, -87.22S (selenographic with respect to the ULCN2005).  
 
 ## <a name="results"></a>Results
 
@@ -182,7 +182,7 @@ Given an image taken with similar lighting, LTVT can be used to create a simulat
 
 _(Click on the following thumbnails to see full-sized LTVT screenshots. In each section, the screenshots are at an identical scale and registered. To superimpose or blink between them, open them in separate browser windows or tabs. In LTVT itself, this is accomplished by running several instances of LTVT simultaneously, with one photo being displayed in each.)_  
 
-The following images show the released IRTF slit-viewing imager mosaic with and without ellipses corresponding to the known positions of a number of landmark craters superimposed. These are not IAU-named craters, but rather features whose longitudes, latitudes and diameters were carefully read from the UCLN2005 warped Clementine mosaic. The numbers are arbitrary ones assigned to the measured features in the LTVT dot file (see [Faustini crater location](Faustini) page for details).  
+The following images show the released IRTF slit-viewing imager mosaic with and without ellipses corresponding to the known positions of a number of landmark craters superimposed. These are not IAU-named craters, but rather features whose longitudes, latitudes and diameters were carefully read from the UCLN2005 warped Clementine mosaic. The numbers are arbitrary ones assigned to the measured features in the LTVT dot file (see [Faustini crater location](Faustini-crater-location) page for details).  
 
 <table class="wiki_table">
 
