@@ -34,64 +34,27 @@ The actual Apollo 11 landing site is near the bottom of the detailed field, a li
 Comparison of Earth-based photos with the preceding reference images is helpful for verifying claims of sub-kilometer crater detection. For example, here are cropped samples from two very good amateur images showing exactly the same area as the Lunar Orbiter detail:  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<td>**Sample**  
-</td>
-
-<td>**Imager**  
-</td>
-
-<td>**Aperture [mm]**  
-</td>
-
-<td>**Wavelength**  
-</td>
-
-<td>**Moon Diam [arc-sec]**  
-</td>
-
-<td>**Min Crater [km]**  
-</td>
-
-<td>**Corrected [km]**  
-</td>
-
+<td>**Sample**  </td>
+<td>**Imager**  </td>
+<td>**Aperture [mm]**  </td>
+<td>**Wavelength**  </td>
+<td>**Moon Diam [arc-sec]**  </td>
+<td>**Min Crater [km]**  </td>
+<td>**Corrected [km]**  </td>
 </tr>
-
 <tr>
-
-<td>[![external image Collins_area_craterlets_Lammel.JPG](files/external-9f4ed8ca7880d665f7f276ea0e98f5c6.JPG "external image Collins_area_craterlets_Lammel.JPG")](http://ltvt.wikispaces.com/space/showimage/Collins_area_craterlets_Lammel.JPG)  
-</td>
-
-<td style="text-align: center;">[Stefan Lammel](http://www.pbase.com/slammel/image/94988716)  
-</td>
-
-<td style="text-align: center;">254  
-</td>
-
-<td style="text-align: center;">green  
-</td>
-
-<td style="text-align: center;">1953  
-</td>
-
-<td style="text-align: center;">1.1  
-</td>
-
-<td style="text-align: center;">1.1  
-</td>
-
+<td>![external image Collins_area_craterlets_Lammel.JPG](files/Collins_area_craterlets_Lammel.JPG)  </td>
+<td>[Stefan Lammel](http://www.pbase.com/slammel/image/94988716)  </td>
+<td style="text-align: center;">254  </td>
+<td style="text-align: center;">green  </td>
+<td style="text-align: center;">1953  </td>
+<td style="text-align: center;">1.1  </td>
+<td style="text-align: center;">1.1  </td>
 </tr>
-
 <tr>
-
-<td>[![external image Collins_area_craterlets_Daversin.JPG](files/external-36240a5389c79cee4e9975a9d438ff18.JPG "external image Collins_area_craterlets_Daversin.JPG")](http://ltvt.wikispaces.com/space/showimage/Collins_area_craterlets_Daversin.JPG)  
-</td>
-
+<td>![](files/Collins_area_craterlets_Daversin.JPG)  </td>
 <td style="text-align: center;">[Bruno Daversin](http://www.lpod.org/archive/LPOD-2004-12-15.htm)  
 </td>
 
