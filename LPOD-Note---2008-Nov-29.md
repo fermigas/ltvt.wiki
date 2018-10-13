@@ -1,11 +1,11 @@
 ## Table of Contents
 
-* [Description](#LPOD Note - 2008 Nov 29-Description)
-* [Details](#LPOD Note - 2008 Nov 29-Details)
+* [Description](#description)
+* [Details](#details)
 
 ## <a name="description"></a>Description
 
-## <a name="Ldetails"></a>Details
+## <a name="details"></a>Details
 
 Clementine frame LUB0195B.191 -- taken 3/31/1994 at 22:34:07 UT from 1563 km:  
 
