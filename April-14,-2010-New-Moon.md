@@ -98,7 +98,7 @@ The following examples show simulations on the wide-screen display with the norm
 
 These "errors" in the LTVT simulations do not appear to have a major effect on the expected pattern of light and shadow.  
 
-Note: LTVT versions 0_21_4 and beyond provide controls for exploring both the effects of the Sun's finite angular size and for automatically [correcting](Digital%29Topography#PerspectiveCorrection) for the varying viewing directions imposed by the Moon's finite distance from the observer.  
+Note: LTVT versions 0_21_4 and beyond provide controls for exploring both the effects of the Sun's finite angular size and for automatically [correcting](Digital%20Topography#PerspectiveCorrection) for the varying viewing directions imposed by the Moon's finite distance from the observer.  
 
 ## <a name="April 14, 2010 New Moon-Making a composite simulation"></a>Making a composite simulation
 
