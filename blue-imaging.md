@@ -88,13 +88,10 @@ The first examples show the performance of a perfect telescope of fixed size ope
 <th>Point Spread Function </th>
 </tr>
 <tr>
-<td><a href="files/Spot_118mm_no_aberration.jpg"><img src="files/Spot_118mm_no_aberration.jpg" width="150" /></a></td>
-<td><a href="files/TI_118mm_no_aberration.jpg"><img src="files/TI_118mm_no_aberration.jpg" width="150" /></a>
-</td>
-<td><a href="files/TI_68mm_no_aberration.jpg"><img src="files/TI_68mm_no_aberration.jpg" width="150" /></a> 
-</td>
-<td><a href="files/Spot_68mm_no_aberration.jpg"><img src="files/Spot_68mm_no_aberration.jpg" width="150" /></a>
-</td>
+<td><a href="files/Spot_118mm_no_aberration.jpg"><img src="files/Spot_118mm_no_aberration.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_no_aberration.jpg"><img src="files/TI_118mm_no_aberration.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_no_aberration.jpg"><img src="files/TI_68mm_no_aberration.jpg" width="160" /></a> </td>
+<td><a href="files/Spot_68mm_no_aberration.jpg"><img src="files/Spot_68mm_no_aberration.jpg" width="160" /></a></td>
 </tr>
 </tbody>
 </table>
@@ -106,138 +103,55 @@ The second set of examples makes the same comparison, but with the diffractional
 **Table 3: 1/4 wave Peak-to-Valley Wavefront Error at 530 nm**  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<td>  
-</td>
-
-<th colspan="2">Performance at 450 nm  
-</th>
-
-<th colspan="2">Performance at 780 nm  
-</th>
-
+<td> </td>
+<th colspan="2">Performance at 450 nm </th>
+<th colspan="2">Performance at 780 nm </th>
 </tr>
-
 <tr>
-
-<th>Aberration  
-</th>
-
-<th>Point Spread Function  
-</th>
-
-<th>Image  
-</th>
-
-<th>Image  
-</th>
-
-<th>Point Spread Function  
-</th>
-
+<th>Aberration </th>
+<th>Point Spread Function </th>
+<th>Image </th>
+<th>Image </th>
+<th>Point Spread Function </th>
 </tr>
-
 <tr>
-
-<td>Focus error  
-</td>
-
-<td>![Spot_118mm_0_30-focus.jpg](files/Spot_118mm_0_30-focus.jpg "Spot_118mm_0_30-focus.jpg")  
-</td>
-
-<td>![TI_118mm_0_30-focus.jpg](files/TI_118mm_0_30-focus.jpg "TI_118mm_0_30-focus.jpg")  
-</td>
-
-<td>![TI_68mm_0_17-focus.jpg](files/TI_68mm_0_17-focus.jpg "TI_68mm_0_17-focus.jpg")  
-</td>
-
-<td>![Spot_68mm_0_17-focus.jpg](files/Spot_68mm_0_17-focus.jpg "Spot_68mm_0_17-focus.jpg")  
-</td>
-
+<td>Focus error </td>
+<td><a href="files/Spot_118mm_0_30-focus.jpg"><img src="files/Spot_118mm_0_30-focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_0_30-focus.jpg"><img src="files/TI_118mm_0_30-focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_17-focus.jpg"><img src="files/TI_68mm_0_17-focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_17-focus.jpg"><img src="files/Spot_68mm_0_17-focus.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
-
-<td>Coma  
-</td>
-
-<td>![Spot_118mm_0_30-coma.jpg](files/Spot_118mm_0_30-coma.jpg "Spot_118mm_0_30-coma.jpg")  
-</td>
-
-<td>![TI_118mm_0_30-coma.jpg](files/TI_118mm_0_30-coma.jpg "TI_118mm_0_30-coma.jpg")  
-</td>
-
-<td>![TI_68mm_0_17-coma.jpg](files/TI_68mm_0_17-coma.jpg "TI_68mm_0_17-coma.jpg")  
-</td>
-
-<td>![Spot_68mm_0_17-coma.jpg](files/Spot_68mm_0_17-coma.jpg "Spot_68mm_0_17-coma.jpg")  
-</td>
-
+<td>Coma </td>
+<td><a href="files/Spot_118mm_0_30-coma.jpg"><img src="files/Spot_118mm_0_30-coma.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_0_30-coma.jpg"><img src="files/TI_118mm_0_30-coma.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_17-coma.jpg"><img src="files/TI_68mm_0_17-coma.jpg" width="160" /></a> </td>
+<td><a href="files/Spot_68mm_0_17-coma.jpg"><img src="files/Spot_68mm_0_17-coma.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
-
-<td>Astigmatism  
-</td>
-
-<td>![Spot_118mm_0_30-astigmatism.jpg](files/Spot_118mm_0_30-astigmatism.jpg "Spot_118mm_0_30-astigmatism.jpg")  
-</td>
-
-<td>![TI_118mm_0_30-astigmatism.jpg](files/TI_118mm_0_30-astigmatism.jpg "TI_118mm_0_30-astigmatism.jpg")  
-</td>
-
-<td>![TI_68mm_0_17-astigmatism.jpg](files/TI_68mm_0_17-astigmatism.jpg "TI_68mm_0_17-astigmatism.jpg")  
-</td>
-
-<td>![Spot_68mm_0_17-astigmatism.jpg](files/Spot_68mm_0_17-astigmatism.jpg "Spot_68mm_0_17-astigmatism.jpg")  
-</td>
-
+<td>Astigmatism  </td>
+<td><a href="files/Spot_118mm_0_30-astigmatism.jpg"><img src="files/Spot_118mm_0_30-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_0_30-astigmatism.jpg"><img src="files/TI_118mm_0_30-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_17-astigmatism.jpg"><img src="files/TI_68mm_0_17-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_17-astigmatism.jpg"><img src="files/Spot_68mm_0_17-astigmatism.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
-
-<td>3rd Order Spherical  
-</td>
-
-<td>![Spot_118mm_0_30-lsa.jpg](files/Spot_118mm_0_30-lsa.jpg "Spot_118mm_0_30-lsa.jpg")  
-</td>
-
-<td>![TI_118mm_0_30-lsa.jpg](files/TI_118mm_0_30-lsa.jpg "TI_118mm_0_30-lsa.jpg")  
-</td>
-
-<td>![TI_68mm_0_17-lsa.jpg](files/TI_68mm_0_17-lsa.jpg "TI_68mm_0_17-lsa.jpg")  
-</td>
-
-<td>![Spot_68mm_0_17-lsa.jpg](files/Spot_68mm_0_17-lsa.jpg "Spot_68mm_0_17-lsa.jpg")  
-</td>
-
+<td>3rd Order Spherical </td>
+<td><a href="files/Spot_118mm_0_30-lsa.jpg"><img src="files/Spot_118mm_0_30-lsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_0_30-lsa.jpg"><img src="files/TI_118mm_0_30-lsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_17-lsa.jpg"><img src="files/TI_68mm_0_17-lsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_17-lsa.jpg"><img src="files/Spot_68mm_0_17-lsa.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
-
-<td>5rd Order Spherical  
-</td>
-
-<td>![Spot_118mm_0_30-hsa.jpg](files/Spot_118mm_0_30-hsa.jpg "Spot_118mm_0_30-hsa.jpg")  
-</td>
-
-<td>![TI_118mm_0_30-hsa.jpg](files/TI_118mm_0_30-hsa.jpg "TI_118mm_0_30-hsa.jpg")  
-</td>
-
-<td>![TI_68mm_0_17-hsa.jpg](files/TI_68mm_0_17-hsa.jpg "TI_68mm_0_17-hsa.jpg")  
-</td>
-
-<td>![Spot_68mm_0_17-hsa.jpg](files/Spot_68mm_0_17-hsa.jpg "Spot_68mm_0_17-hsa.jpg")  
-</td>
-
+<td>5rd Order Spherical  </td>
+<td><a href="files/Spot_118mm_0_30-hsa.jpg"><img src="files/Spot_118mm_0_30-hsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_0_30-hsa.jpg"><img src="files/TI_118mm_0_30-hsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_17-hsa.jpg"><img src="files/TI_68mm_0_17-hsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_17-hsa.jpg"><img src="files/Spot_68mm_0_17-hsa.jpg" width="160" /></a></td>
 </tr>
-
 </tbody>
-
 </table>
 
 It will be observed that in every case the point spread function deviates only slightly from a perfect one, and is distinctly larger at 780 nm than at 450 nm. As a result, the image blur is less, in the blue (450 nm) than in the red (780 nm). This telescope is operating well within the "diffraction-limited" regime for each aberration considered here.  
@@ -249,176 +163,74 @@ In the final set of examples, the amount of geometric imperfection in the system
 **Table 4: One wave Peak-to-Valley Wavefront Error at 530 nm**  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<td>  
-</td>
-
-<th colspan="2">Performance at 450 nm  
-</th>
-
-<th colspan="2">Performance at 780 nm  
-</th>
-
+<td>  </td>
+<th colspan="2">Performance at 450 nm  </th>
+<th colspan="2">Performance at 780 nm  </th>
 </tr>
-
 <tr>
-
-<th>Aberration  
-</th>
-
-<th>Point Spread Function  
-</th>
-
-<th>Image  
-</th>
-
-<th>Image  
-</th>
-
-<th>Point Spread Function  
-</th>
-
+<th>Aberration </th>
+<th>Point Spread Function  </th>
+<th>Image  </th>
+<th>Image  </th>
+<th>Point Spread Function  </th>
 </tr>
-
 <tr>
-
-<td>Focus error  
-</td>
-
-<td>![Spot_118mm_1_18focus.jpg](files/Spot_118mm_1_18focus.jpg "Spot_118mm_1_18focus.jpg")  
-</td>
-
-<td>![TI_118mm_1_18focus.jpg](files/TI_118mm_1_18focus.jpg "TI_118mm_1_18focus.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-focus.jpg](files/TI_68mm_0_68-focus.jpg "TI_68mm_0_68-focus.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-focus.jpg](files/Spot_68mm_0_68-focus.jpg "Spot_68mm_0_68-focus.jpg")  
-</td>
-
+<td>Focus error  </td>
+<td><a href="files/Spot_118mm_1_18focus.jpg"><img src="files/Spot_118mm_1_18focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18focus.jpg"><img src="files/TI_118mm_1_18focus.jpg" width="160" /></a> </td>
+<td><a href="files/TI_68mm_0_68-focus.jpg"><img src="files/TI_68mm_0_68-focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-focus.jpg"><img src="files/Spot_68mm_0_68-focus.jpg" width="160" /></a> </td>
 </tr>
-
 <tr>
+<td>Coma  </td>
 
-<td>Coma  
-</td>
-
-<td>![Spot_118mm_1_18-coma.jpg](files/Spot_118mm_1_18-coma.jpg "Spot_118mm_1_18-coma.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-coma.jpg](files/TI_118mm_1_18-coma.jpg "TI_118mm_1_18-coma.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-coma.jpg](files/TI_68mm_0_68-coma.jpg "TI_68mm_0_68-coma.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-coma.jpg](files/Spot_68mm_0_68-coma.jpg "Spot_68mm_0_68-coma.jpg")  
-</td>
-
+<td><a href="files/Spot_118mm_1_18-coma.jpg"><img src="files/Spot_118mm_1_18-coma.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-coma.jpg"><img src="files/TI_118mm_1_18-coma.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-coma.jpg"><img src="files/TI_68mm_0_68-coma.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-coma.jpg"><img src="files/Spot_68mm_0_68-coma.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
-
-<td>Astigmatism  
-</td>
-
-<td>![Spot_118mm_1_18-astigmatism.jpg](files/Spot_118mm_1_18-astigmatism.jpg "Spot_118mm_1_18-astigmatism.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-astigmatism.jpg](files/TI_118mm_1_18-astigmatism.jpg "TI_118mm_1_18-astigmatism.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-astigmatism.jpg](files/TI_68mm_0_68-astigmatism.jpg "TI_68mm_0_68-astigmatism.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-astigmatism.jpg](files/Spot_68mm_0_68-astigmatism.jpg "Spot_68mm_0_68-astigmatism.jpg")  
-</td>
-
+<td>Astigmatism  </td>
+<td><a href="files/Spot_118mm_1_18-astigmatism.jpg"><img src="files/Spot_118mm_1_18-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-astigmatism.jpg"><img src="files/TI_118mm_1_18-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-astigmatism.jpg"><img src="files/TI_68mm_0_68-astigmatism.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-astigmatism.jpg"><img src="files/Spot_68mm_0_68-astigmatism.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
+<td>3rd Order Spherical  </td>
 
-<td>3rd Order Spherical  
-</td>
-
-<td>![Spot_118mm_1_18-lsa.jpg](files/Spot_118mm_1_18-lsa.jpg "Spot_118mm_1_18-lsa.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-lsa.jpg](files/TI_118mm_1_18-lsa.jpg "TI_118mm_1_18-lsa.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-lsa.jpg](files/TI_68mm_0_68-lsa.jpg "TI_68mm_0_68-lsa.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-lsa.jpg](files/Spot_68mm_0_68-lsa.jpg "Spot_68mm_0_68-lsa.jpg")  
-</td>
-
+<td><a href="files/Spot_118mm_1_18-lsa.jpg"><img src="files/Spot_118mm_1_18-lsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-lsa.jpg"><img src="files/TI_118mm_1_18-lsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-lsa.jpg"><img src="files/TI_68mm_0_68-lsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-lsa.jpg"><img src="files/Spot_68mm_0_68-lsa.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
+<td>3rd Order Spherical with focus correction  </td>
 
-<td>3rd Order Spherical with focus correction  
-</td>
-
-<td>![Spot_118mm_1_18-lsa_-2_10focus.jpg](files/Spot_118mm_1_18-lsa_-2_10focus.jpg "Spot_118mm_1_18-lsa_-2_10focus.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-lsa_-2_10focus.jpg](files/TI_118mm_1_18-lsa_-2_10focus.jpg "TI_118mm_1_18-lsa_-2_10focus.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-lsa_-1_10focus.jpg](files/TI_68mm_0_68-lsa_-1_10focus.jpg "TI_68mm_0_68-lsa_-1_10focus.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-lsa_-1_10focus.jpg](files/Spot_68mm_0_68-lsa_-1_10focus.jpg "Spot_68mm_0_68-lsa_-1_10focus.jpg")  
-</td>
-
+<td><a href="files/Spot_118mm_1_18-lsa_-2_10focus.jpg"><img src="files/Spot_118mm_1_18-lsa_-2_10focus.jpg" width="160" /></a> </td>
+<td><a href="files/TI_118mm_1_18-lsa_-2_10focus.jpg"><img src="files/TI_118mm_1_18-lsa_-2_10focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-lsa_-1_10focus.jpg"><img src="files/TI_68mm_0_68-lsa_-1_10focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-lsa_-1_10focus.jpg"><img src="files/Spot_68mm_0_68-lsa_-1_10focus.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
+<td>5rd Order Spherical  </td>
 
-<td>5rd Order Spherical  
-</td>
-
-<td>![Spot_118mm_1_18-hsa.jpg](files/Spot_118mm_1_18-hsa.jpg "Spot_118mm_1_18-hsa.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-hsa.jpg](files/TI_118mm_1_18-hsa.jpg "TI_118mm_1_18-hsa.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-hsa.jpg](files/TI_68mm_0_68-hsa.jpg "TI_68mm_0_68-hsa.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-hsa.jpg](files/Spot_68mm_0_68-hsa.jpg "Spot_68mm_0_68-hsa.jpg")  
-</td>
-
+<td><a href="files/Spot_118mm_1_18-hsa.jpg"><img src="files/Spot_118mm_1_18-hsa.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-hsa.jpg"><img src="files/TI_118mm_1_18-hsa.jpg" width="160" /></a> </td>
+<td><a href="files/TI_68mm_0_68-hsa.jpg"><img src="files/TI_68mm_0_68-hsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-hsa.jpg"><img src="files/Spot_68mm_0_68-hsa.jpg" width="160" /></a></td>
 </tr>
-
 <tr>
+<td>5rd Order Spherical with focus correction  </td>
 
-<td>5rd Order Spherical with focus correction  
-</td>
-
-<td>![Spot_118mm_1_18-hsa-1_00focus.jpg](files/Spot_118mm_1_18-hsa-1_00focus.jpg "Spot_118mm_1_18-hsa-1_00focus.jpg")  
-</td>
-
-<td>![TI_118mm_1_18-hsa-1_00focus.jpg](files/TI_118mm_1_18-hsa-1_00focus.jpg "TI_118mm_1_18-hsa-1_00focus.jpg")  
-</td>
-
-<td>![TI_68mm_0_68-hsa-0_30focus.jpg](files/TI_68mm_0_68-hsa-0_30focus.jpg "TI_68mm_0_68-hsa-0_30focus.jpg")  
-</td>
-
-<td>![Spot_68mm_0_68-hsa-0_30focus.jpg](files/Spot_68mm_0_68-hsa-0_30focus.jpg "Spot_68mm_0_68-hsa-0_30focus.jpg")  
-</td>
-
+<td><a href="files/Spot_118mm_1_18-hsa-1_00focus.jpg"><img src="files/Spot_118mm_1_18-hsa-1_00focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-hsa-1_00focus.jpg"><img src="files/TI_118mm_1_18-hsa-1_00focus.jpg" width="160" /></a></td>
+<td><a href="files/STI_68mm_0_68-hsa-0_30focus.jpg"><img src="files/TI_68mm_0_68-hsa-0_30focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-hsa-0_30focus.jpg"><img src="files/Spot_68mm_0_68-hsa-0_30focus.jpg" width="160" /></a></td>
 </tr>
-
 </tbody>
-
 </table>
 
 Because the predicted point spread functions differ greatly from the classic Airy pattern -- with distorted shapes and light being transferred from the central disk to the outer rings -- the exact effect that each will have on the sampled image is harder to anticipate. For focus, coma, and astigmatism, the size of the patterns at the two wavelengths is nearly the same, so there is little difference in the resulting image blur. The telescope is operating in the "geometrically-limited" regime for these aberrations: because the blur is dominated by the fixed ray-tracing errors, diminishing the diffractional contribution (by reducing the operating wavelength) has little effect. For the two forms of spherical aberration, the initial result seems to show that the point spread function is larger, and hence the image more blurred, in the blue. However, a little trial and error shows that **Aberrator** has not placed the focal plane at the so-called "circle of least confusion". At both 450 and 780 nm the tightness of the point spread function can be greatly improved by adjusting the focus. Since a real-world imager would intuitively adjust the CCD to this optimum point, this is the performance that would actually be observed. In the computed this required focus offsets of -2.1 waves to compensate for the 3rd order spherical aberration at 450 nm, and -1.1 waves at 780 nm. For the 5th order aberration, -1.0 waves was used at 450 nm, and -0.3 waves at 780 nm. After these corrections are made, the point spread function, and hence the blurring, is significantly smaller at 480 nm. This telescope, which was in the "geometrically-limited" regime for the first three aberrations is in the "diffraction-limited" regime for these last two.  
