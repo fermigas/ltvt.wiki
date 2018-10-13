@@ -22,7 +22,7 @@ Since the options applicable to displaying and analyzing photos of Mars are quit
 
 2\. Verify that the downloaded textures are displaying "planetocentric" (as opposed to "planetographic") latitudes (latitudes on a sphere rather than referenced to a flattened ellipsoid). The distinction can be seen by loading them as textures into LTVT (which assumes the latitudes are planetocentric) and comparing the LTVT-drawn latitude lines with those shown on an official IAU map marked in the two systems. The [MOLA regional](http://planetarynames.wr.usgs.gov/images/mola_regional.pdf) (PDF) map is an example of one of these. For example, at 50°S there are craters at 246.5 and 251.5°E longitude. The top of the first is tangent to the 50°S line in the planetographic system, while the top of the second is tangent to the same line in the planetocentric system.  
 
-3\. Download and save to your LTVT folder the [Mars IAU names](Dot%20Files.html#IAUPlanetaryNamedFeatures) dot file from the present website  
+3\. Download and save to your LTVT folder the [Mars IAU names](Dot%20Files#IAUPlanetaryNamedFeatures) dot file from the present website  
 
 4\. Open LTVT and in the [Tools menu](Tools%20menu) choose [Change target planet...](Selecting%20Target%20Planet) and set it to Mars.  
 
@@ -39,7 +39,7 @@ Since the options applicable to displaying and analyzing photos of Mars are quit
 
 8\. In the [Files menu](Files%20menu) select [Save all options...](Saving%20Options) and when asked for the name of the file you want to save the options to, choose something like "Mars.ini".  
 
-9\. At any later time, the options set above can be restored by choosing [Change *.ini file...](Changing%20INI%20file) from the [Files menu](Files%20menu.html).  
+9\. At any later time, the options set above can be restored by choosing [Change *.ini file...](Changing%20INI%20file) from the [Files menu](Files%20menu).  
 
 * * *
 
