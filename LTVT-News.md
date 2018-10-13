@@ -14,7 +14,7 @@
 
 ## <a name="description"></a>Description
 
-This page lists significant recent changes to the [LTVT program](LTVT) and to the Wiki site. Older messages can be found in the [News Archive](News%20Archive). Development of the LTVT software has been highly limited for the last two years due to distraction by a [cell phone antenna site](http://newportcellsites.wikispaces.com/Private%20Road%20site) issue impacting the author and his ensuing need to engage in the local [city politics](http://newportcharterupdate.wikispaces.com/home).  
+This page lists significant recent changes to the [LTVT program](LTVT) and to the Wiki site. Older messages can be found in the [News Archive](LTVT-News%20Archive). Development of the LTVT software has been highly limited for the last two years due to distraction by a [cell phone antenna site](http://newportcellsites.wikispaces.com/Private%20Road%20site) issue impacting the author and his ensuing need to engage in the local [city politics](http://newportcharterupdate.wikispaces.com/home).  
 
 * * *
 
@@ -32,7 +32,7 @@ This page lists significant recent changes to the [LTVT program](LTVT) and to th
 
 *   A [special executable](LTVT%20Download%20--%20Scrollbar%20Special) has been made available for testing by those [having trouble](http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/4252970) with unwanted scrollbars appearing around the LTVT windows.
 
-_more: see the [News Archive](News-Archive#program-updates)_  
+_more: see the [LTVT News Archive](LTVT-News-Archive#program-updates)_  
 
 * * *
 
@@ -50,7 +50,7 @@ _more: see the [News Archive](News-Archive#program-updates)_
 
 *   A new version of the basic lunar dot file for the IAU-named features on the Moon is available on the [LTVT download](LTVT-Download#Newest) page. It incorporates the new LOLA-based lunar positions and diameters [announced](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/449-Coordinates-of-Named-Lunar-Features-Now-Available-in-LOLA-Reference-Frame.html) by the IAU on June 4, 2010, as well as new minor crater names (one introduced on [March 29, 2012](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/444-Small-Lunar-Crater-Named-Lev.html) and twelve on [June 15, 2012](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/450-New-Names-Approved-for-Twelve-Small-Lunar-Craters.html)). The [specialized lunar](Dot-Files#Dot%20Files-Available%20Dot%20Files-IAU%20Named%20Lunar%20Features) dot files have also been updated as well as those for [Mercury and Mars](Dot+Files#Dot%20Files-Available%20Dot%20Files-IAU%20Named%20Features%20on%20Other%20Planets).
 
-_more: see the [News Archive](News-Archive#WikiUpdates)_  
+_more: see the [LTVT News Archive](LTVT-News-Archive#WikiUpdates)_  
 
 * * *
 
