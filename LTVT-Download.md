@@ -8,16 +8,11 @@
     * [Newest](#newest)
     * [Older](#older)
     * ["Full" Download](#full-download)
-
-[Source Code](#source-code)
-
-[Download Archive](#download-archive)
-
-[Special Versions](#special-versions)
-
-[Instruction Manuals](#instruction-manuals)</div>
-
-[Additional Resources](#additional-resources)</div>
+* [Source Code](#source-code)
+* [Download Archive](#download-archive)
+* [Special Versions](#special-versions)
+* [Instruction Manuals](#instruction-manuals)</div>
+* [Additional Resources](#additional-resources)</div>
 
 ## <a name="description"></a>Description
 
