@@ -2,14 +2,11 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Measured Craterlet Diameters](#measured-craterlet-diameters)
-
-[Earth-based Images](#earth-based-images)
-
+* [Description](#description)
+* [Measured Craterlet Diameters](#measured-craterlet-diameters)
+* [Earth-based Images](#earth-based-images)
 
 ## <a name="description"></a>Description
 
