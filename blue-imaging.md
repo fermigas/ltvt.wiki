@@ -2,18 +2,12 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[The Advantages of Imaging in Blue Light](#The Advantages of Imaging in Blue Light)
-
-[Description](#description)
-
-[Background](#background)
-
-[Simulations](#simulations)
-
-[Conclusions](#conclusions)
-
+* [Description](#description)
+* [Background](#background)
+* [Simulations](#simulations)
+* [Conclusions](#conclusions)
 
 ## <a name="description"></a>Description
 
@@ -53,108 +47,13 @@ As a result of these considerations, the simulations were performed using the fo
 
 **Table 1 : Parameters Used in Simulations**  
 
-<table class="wiki_table">
+|Simulated Wavelength|Simulated Errors at 530 nm|Aberrator Wavelength|Aberrator Mirror Diam.|Aberrator Surface Errors |
+|***|***|***|***|***|
+|450 nm|0.25 waves|550 nm?|118 mm|0.30 waves|  
+|450 nm|1.00 waves|550 nm?|118 mm|1.18 waves|  
+|780 nm|0.25 waves|550 nm?|68 mm|0.17 waves|  
+|780 nm|1.00 waves|550 nm?|68 mm|0.68 waves|  
 
-<tbody>
-
-<tr>
-
-<th>Simulated Wavelength  
-</th>
-
-<th>Simulated Errors at 530 nm  
-</th>
-
-<th>Aberrator Wavelength  
-</th>
-
-<th>Aberrator Mirror Diam.  
-</th>
-
-<th>Aberrator Surface Errors  
-</th>
-
-</tr>
-
-<tr>
-
-<td>450 nm  
-</td>
-
-<td>0.25 waves  
-</td>
-
-<td>550 nm?  
-</td>
-
-<td>118 mm  
-</td>
-
-<td>0.30 waves  
-</td>
-
-</tr>
-
-<tr>
-
-<td>450 nm  
-</td>
-
-<td>1.00 waves  
-</td>
-
-<td>550 nm?  
-</td>
-
-<td>118 mm  
-</td>
-
-<td>1.18 waves  
-</td>
-
-</tr>
-
-<tr>
-
-<td>780 nm  
-</td>
-
-<td>0.25 waves  
-</td>
-
-<td>550 nm?  
-</td>
-
-<td>68 mm  
-</td>
-
-<td>0.17 waves  
-</td>
-
-</tr>
-
-<tr>
-
-<td>780 nm  
-</td>
-
-<td>1.00 waves  
-</td>
-
-<td>550 nm?  
-</td>
-
-<td>68 mm  
-</td>
-
-<td>0.68 waves  
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
 The wave errors are peak-to-valley (extreme to extreme) values in the wavefront as verified in the **Aberrator** **_Wave_** display. The focal ratio of the system was left at the default value of f/10, although this and the wavelength at the other settings really have no effect on the results other than in determining the scale of the output pattern, whose shape and structure is determined solely by the phase pattern over the 512x512 Fourier grid. As a result, the simulations can be thought of as applying equally to any system diameter whatsoever, and to any set of wavelengths separated by the same ratios, provided that the aberrations are at the stated values at those wavelengths.  
 
