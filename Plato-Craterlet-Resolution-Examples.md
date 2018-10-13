@@ -9,7 +9,7 @@
 
 ## <a name="description"></a>Description
 
-The craterlets on the floor of [Plato](http://the-moon.us/wiki/Plato) are favorite targets for testing the [resolution limit](crater%20resolution) of Earth-based telescopes. The-Moon Wiki's [Plato craterlets](http://the-moon.us/wiki/Plato%20Craterlets) page provides an LTVT-displayable [dot file](dot%20files) listing the craterlet diameters (measured on Lunar Orbiter photography) down to about 0.7 km. The present page provides a side-by-side comparison of some of the best results obtained imaging these objects with Earth-based telescopes of various apertures. Most of these are near the present lower limit of the chart shown on the present site's [crater resolution](crater%20resolution) page.  
+The craterlets on the floor of [Plato](http://the-moon.us/wiki/Plato)  ([Rükl: 3](https://the-moon.us/wiki/Plato)) are favorite targets for testing the [resolution limit](crater%20resolution) of Earth-based telescopes. The-Moon Wiki's [Plato craterlets](http://the-moon.us/wiki/Plato%20Craterlets) page provides an LTVT-displayable [dot file](dot%20files) listing the craterlet diameters (measured on Lunar Orbiter photography) down to about 0.7 km. The present page provides a side-by-side comparison of some of the best results obtained imaging these objects with Earth-based telescopes of various apertures. Most of these are near the present lower limit of the chart shown on the present site's [crater resolution](crater%20resolution) page.  
 
 ## <a name="Plato Craterlet Resolution Examples-Comparative Photos"></a>Comparative Photos
 
