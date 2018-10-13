@@ -14,7 +14,7 @@ With some effort LTVT can be used for identifying features seen at the Moon's ex
 ## <a name="examples"></a>Examples
 
 *   [Mare Orientale](Mare%20Orientale)
-*   [Giordano Bruno](Giordano%20Bruno)
+*   [Giordano Bruno](Observing-Giordano-Bruno-from-Earth)
 *   [Crescent Lighting](Crescent%20Lighting)
 
 * * *
