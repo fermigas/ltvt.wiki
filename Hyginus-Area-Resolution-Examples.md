@@ -15,7 +15,7 @@ This page shows images of the area around [Hyginus](http://the-moon.us/wiki/Hygi
 
 This section compares the resolution of seven Earth-based photos using a [Lunar Orbiter](Lunar%20Orbiter) image for reference. The comparison was inspired by some discussion between Rik Hill and Bob Pilz on the [Yahoo Lunar Observer's Group](http://tech.groups.yahoo.com/group/lunar-observing/message/22612).  
 
-|**Sample**|**Imager**|**Aperture [mm]**|**Wavelength**|**Moon Diam [arc-sec]**|**Dawes [km]**|**Min Crater [km]**|**Min Crater/Dawes**|
+|**Sample Photograph**|**Imager**|**Aperture [mm]**|**Wavelength**|**Moon Diam [arc-sec]**|**Dawes [km]**|**Min Crater [km]**|**Min Crater/Dawes**|
 |--- |--- |--- |--- |--- |--- |--- |--- |
 |<a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="200" />|<a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a>|356|?|1883|0.60|1.5|2.5|
 |<a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="200" />|<a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a>|1550|?|1966|0.13|1.4|11|
