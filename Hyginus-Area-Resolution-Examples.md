@@ -1,61 +1,36 @@
 [Examples](Examples)... [Crater Resolution](Crater%20Resolution)...  
 
 * * *
+## Table of Contents
 
-# Table of Contents
-
-[Description](#description)
-
-[Comparative Photos](#comparative-photos)
+* [Description](#description)
+* [Comparative Photos](#comparative-photos)
 
 
 ## <a name="description"></a>Description
 
 This page shows images of the area around [Hyginus](http://the-moon.us/wiki/Hyginus) and compares their ability to [detect small craters](crater%20resolution) on the Moon's surface.  
 
-## <a name="comparative-chotos"></a>Comparative Photos
+## <a name="comparative-photos"></a>Comparative Photos
 
 This section compares the resolution of seven Earth-based photos using a [Lunar Orbiter](Lunar%20Orbiter) image for reference. The comparison was inspired by some discussion between Rik Hill and Bob Pilz on the [Yahoo Lunar Observer's Group](http://tech.groups.yahoo.com/group/lunar-observing/message/22612).  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<td>**Sample**  
-</td>
-
-<td>**Imager**  
-</td>
-
-<td>**Aperture [mm]**  
-</td>
-
-<td>**Wavelength**  
-</td>
-
-<td>**Moon Diam [arc-sec]**  
-</td>
-
-<td>**Dawes [km]**  
-</td>
-
-<td>**Min Crater [km]**  
-</td>
-
-<td>**Min Crater/Dawes**  
-</td>
-
+<td>**Sample**  </td>
+<td>**Imager**  </td>
+<td>**Aperture [mm]**  </td>
+<td>**Wavelength**  </td>
+<td>**Moon Diam [arc-sec]**  </td>
+<td>**Dawes [km]**  </td>
+<td>**Min Crater [km]**  </td>
+<td>**Min Crater/Dawes**  </td>
 </tr>
 
 <tr>
-
-<td>[![external image Hyginus_Hill.JPG](files/external-7f0ab188984fc3888cb2804f9b7ebd37.JPG "external image Hyginus_Hill.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Hill.JPG)  
-</td>
-
-<td style="text-align: center;">[Rik Hill](http://www.lpl.arizona.edu/~rhill/moonobs.html)  
-</td>
+<td><a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="160" /></a></td>
+<td><a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a?</td>
 
 <td style="text-align: center;">356  
 </td>
