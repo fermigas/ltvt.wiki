@@ -5,9 +5,9 @@
 * [Revision History](#revision-history)
 * [Upgrades](#upgrades)
 * [Latest Release Files](#latest-release-files)
-    *     [Newest](#newest)
-    *     [Older](#older)
-    *     ["Full" Download](#full-download)
+    * [Newest](#newest)
+    * [Older](#older)
+    * ["Full" Download](#full-download)
 
 [Source Code](#source-code)
 
