@@ -4,7 +4,7 @@
 
 ## <a name="Cartographic Options-Description"></a>Description
 
-This submenu provides options that permit users to customize the mapping style. Additional choices related to the representation and labeling of feature dots can be found under [Dot Preferences](Dot%20Preferences.html).  
+This submenu provides options that permit users to customize the mapping style. Additional choices related to the representation and labeling of feature dots can be found under [Dot Preferences](Dot%20Preferences).  
 
 ## <a name="Cartographic Options-Details"></a>Details
 
@@ -31,7 +31,7 @@ This submenu provides options that permit users to customize the mapping style. 
         *   This example is a close-up from [an image](http://www.lazzarotti-hires.com/images/moon/theophilus-cyrillus20061227_lazz.jpg) by Paolo Lazzarotti that includes peculiar [linear striations](http://tech.groups.yahoo.com/group/lunar-observing/message/16690). The striations were originally reported as being at a 20° angle; but when remapped with LTVT so that the local zenith at the time of the observation is vertical, it can be seen that they were in fact very nearly horizontal.
             *   [![external image Lazzarotti_Theophilus_raking_pattern_LTVT.JPG?size=64](files/external-4b6b8c2c9de050806c28a0f2c36c170chttp://ltvt.wikispaces.com/file/thumbnail/Lazzarotti_Theophilus_raking_pattern_LTVT.JPG?size=64 "external image Lazzarotti_Theophilus_raking_pattern_LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/detail/Lazzarotti_Theophilus_raking_pattern_LTVT.JPG)
 
-*   _Note: the orientation modes apply to the whole Moon, and it is rotated about its apparent center. If one wants to change the mode while viewing a small part of the Moon it is best to [right-click](Right%20Click%20Image%20Menu.html) on the desired center point and select **Center On**._
+*   _Note: the orientation modes apply to the whole Moon, and it is rotated about its apparent center. If one wants to change the mode while viewing a small part of the Moon it is best to [right-click](Right%20Click%20Image%20Menu) on the desired center point and select **Center On**._
 
 *   3\. **Inversion Options** : as the captions indicate, these request left-right and up-down inversions (mirror images). They are primarily useful for duplicating the views in telescopes with mirrors. Selecting both at the same time is equivalent to rotating the image 180°.
 *   4\. **Circle Options**: drawing the libration circle (the line of +/-90° longitude, which separates average near and farside hemispheres) and the terminator lines is optional.

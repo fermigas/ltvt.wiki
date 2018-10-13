@@ -4,7 +4,7 @@
 
 ## <a name="Go To Tool-Description"></a>Description
 
-The **Go To Tool** can be accessed from the LTVT [Main Screen](Main%20Screen.html) either by using the [Tools menu](Tools%20menu) at the top, or by [right-clicking](Right%20click%20image%20menu) on the simulated image.  
+The **Go To Tool** can be accessed from the LTVT [Main Screen](Main%20Screen) either by using the [Tools menu](Tools%20menu) at the top, or by [right-clicking](Right%20click%20image%20menu) on the simulated image.  
 
 ## <a name="Go To Tool-Details"></a>Details
 

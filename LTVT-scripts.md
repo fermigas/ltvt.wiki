@@ -25,7 +25,7 @@ New in LTVT_v0_21_5, this menu item produces a window in which scripts can be en
 
     *   [Libration script.txt](files/Libration%20script.txt)
 
-    *   The [Main Screen](Main%20Screen.html) controls were set with Time at 00:00 UT, the Location = Geocentric and the Texture 1 file used was the LOLA grayscale DEM with a red dot placed at the Moon's mean center (0ºE/0ºN), and the "Mark center" option was selected.
+    *   The [Main Screen](Main%20Screen) controls were set with Time at 00:00 UT, the Location = Geocentric and the Texture 1 file used was the LOLA grayscale DEM with a red dot placed at the Moon's mean center (0ºE/0ºN), and the "Mark center" option was selected.
     *   The images were then loaded into ImageJ with the "File...Import...Image sequence..." command, which resulted in the following animation:
         *   [![external image 2010Nov_Libration_Animation.gif?size=64](files/external-712fd5c8396f698ba12fbeb5a95dd1d9http://ltvt.wikispaces.com/file/thumbnail/2010Nov_Libration_Animation.gif?size=64 "external image 2010Nov_Libration_Animation.gif?size=64")](http://ltvt.wikispaces.com/file/detail/2010Nov_Libration_Animation.gif) <-- click to view
     *   It shows the Moon's nominal center point (the red dot) revolving around the sub-observer point. Unfortunately when saved as a GIF animation Image J did not preserve the original red color for the dot in all frames.

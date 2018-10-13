@@ -32,7 +32,7 @@ Points recorded to south of center:
 
 ### <a name="Recording shadow measurements-Example-Analysis"></a>Analysis
 
-Plotting with the [Crater Shadows Simulator](Crater%20Shadows%20Simulator.html)  
+Plotting with the [Crater Shadows Simulator](Crater%20Shadows%20Simulator)  
 
 Profile of northern interior points and prediction of shadow as it would appear in plan view:  
 

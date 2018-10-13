@@ -15,7 +15,7 @@ LTVT is a modular program whose behavior is influenced by a series of external f
 3.  At any time the current set of file selections can be stored as the the default set by clicking the **Save as Default** button. The last-saved set can also be restored at any time by clicking **Restore Defaults**. A **Restore Defaults** command is also issued each time LTVT is started.
 4.  The changes specified on this for are tentative, and don't actually take effect until you click the **OK** button. If you close the window by clicking **Cancel** or the using the Windows "x" button in the upper right corner, no changes to the external file associations will be made.
 
-_Note: in LTVT_v0_21_2 and beyond, Textures 1-3 have check boxes for indicating that the latitudes in the texture files are "planetographic". These are displayed only if LTVT is displaying a [Planet](Selecting%20Target%20Planet) with different polar and equatorial radii. See the [Help file](Help%20Menu.html) for more details._  
+_Note: in LTVT_v0_21_2 and beyond, Textures 1-3 have check boxes for indicating that the latitudes in the texture files are "planetographic". These are displayed only if LTVT is displaying a [Planet](Selecting%20Target%20Planet) with different polar and equatorial radii. See the [Help file](Help%20Menu) for more details._  
 
 * * *
 

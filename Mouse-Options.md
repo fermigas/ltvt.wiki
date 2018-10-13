@@ -4,7 +4,7 @@
 
 ## <a name="Mouse Options-Description"></a>Description
 
-This menu can be accessed either under [Tools](Tools%20menu.html) at the top of the [Main Screen](Main%20Screen), or by right-clicking with the mouse over the image area.  
+This menu can be accessed either under [Tools](Tools%20menu) at the top of the [Main Screen](Main%20Screen), or by right-clicking with the mouse over the image area.  
 
 ## <a name="Mouse Options-Details"></a>Details
 

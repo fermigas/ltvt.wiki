@@ -1,6 +1,6 @@
 ## <a name="Sources of Planetary DEM Data-Description"></a>Description
 
-This page lists some sources of [Digital Elevation Models](Digital%20topography.html) (DEM's) that have been successfully rendered with LTVT v0_21_1 (LRO LOLA data may require version [v0_21_2](LTVT%20Download.html), or higher).  
+This page lists some sources of [Digital Elevation Models](Digital%20topography) (DEM's) that have been successfully rendered with LTVT v0_21_1 (LRO LOLA data may require version [v0_21_2](LTVT%20Download), or higher).  
 
 ## <a name="Sources of Planetary DEM Data-About DEM files"></a>About DEM files
 
@@ -32,7 +32,7 @@ Notes:
 
 ## <a name="Sources of Planetary DEM Data-SELENE/Kaguya laser altimeter DEMs"></a>SELENE/Kaguya laser altimeter DEMs
 
-The rather intricate steps required to obtain the Kaguya/SELENE global and polar laser altimeter data are explained on a separate [Obtaining Kaguya DEM data](Obtaining%20Kaguya%20DEM%20data.html) page. If you click the **_DEM info_** button in the the [DEM Options](DEM%20Options.html) window you should, after a successful load of the Kaguya DEM's see information similar to the following:  
+The rather intricate steps required to obtain the Kaguya/SELENE global and polar laser altimeter data are explained on a separate [Obtaining Kaguya DEM data](Obtaining%20Kaguya%20DEM%20data) page. If you click the **_DEM info_** button in the the [DEM Options](DEM%20Options) window you should, after a successful load of the Kaguya DEM's see information similar to the following:  
 
 *   [LALT_GGT_MAP.IMG](http://ltvt.wikispaces.com/file/view/LALT_GGT_MAP_DEM_info.txt) _global DEM_
 *   [LALT_GT_NP_IMG.IMG](http://ltvt.wikispaces.com/file/view/LALT_GT_NP_IMG_DEM_info.txt) _north polar DEM_
@@ -48,7 +48,7 @@ Data from the LOLA instrument on NASA's [LRO](http://the-moon.wikispaces.com/LRO
 
 The .IMG and .LBL files at the [MIT LOLA node](http://imbrium.mit.edu/DATA/LOLA_GDR) that LTVT can read are found in two sub-directories -- one with "[Cylindrical](http://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/)" format files (grid arranged by lon-lat) and one with "[Polar](http://imbrium.mit.edu/DATA/LOLA_GDR/POLAR/IMG/)" sets (grid centered on pole and arranged by distance). These directories also contain "LDEC" files, which are tabulations of the count of raw data measurements on which each grid point is based. These are not relevant to LTVT can which can read only the "*.IMG" (and their associated "*.LBL") files.  
 
-LTVT ([versions 0_21_2](LTVT%20Download.html) from March 16th and later) _**can read**_ the global DEM's with names like:  
+LTVT ([versions 0_21_2](LTVT%20Download) from March 16th and later) _**can read**_ the global DEM's with names like:  
 
 *   [LDEM_4.IMG](http://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_4.IMG) (2 MB)
 *   [LDEM_16.IMG](http://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_16.IMG) (32 MB)
@@ -64,7 +64,7 @@ _and_ place them in the same directory with the *.IMG file.
 
 The files listed above represent the topography of the entire Moon, in simple cylindrical projection, at 4, 16 and 64 samples per degree. The 64 samples per degree spacing provides approximately one point every 500 meters in latitude.  
 
-When correctly loaded, the LTVT [DEM Options](DEM%20Options.html) menu should describe the files in a manner similar to the following:  
+When correctly loaded, the LTVT [DEM Options](DEM%20Options) menu should describe the files in a manner similar to the following:  
 
 *   [LDEM_4 DEM info](http://ltvt.wikispaces.com/file/view/LOLA_LDEM_4-DEM_info.txt)
 *   [LDEM_16 DEM info](http://ltvt.wikispaces.com/file/view/LOLA_LDEM_16-DEM_info.txt)
@@ -81,7 +81,7 @@ and the associated label file:
 *   [LDEM_75N_240M.LBL](http://imbrium.mit.edu/DATA/LOLA_GDR/POLAR/IMG/LDEM_75N_240M.LBL)
 
 <a name="LOLA_bugs"></a>  
-The internal format of the *.LBL files has gone through a number of iterations, and LTVT has attempted to keep up with the changes. See [LOLA LBL corrections](LOLA%20LBL%20corrections.html) for errors that needed to be corrected by hand in some of the early postings. Recent uploads have not suffered from these problems and should be usable without alteration.  
+The internal format of the *.LBL files has gone through a number of iterations, and LTVT has attempted to keep up with the changes. See [LOLA LBL corrections](LOLA%20LBL%20corrections) for errors that needed to be corrected by hand in some of the early postings. Recent uploads have not suffered from these problems and should be usable without alteration.  
 
 Note that the size of the gridded files is determined by the grid spacing, and hence does not change as new data is added. The effect of the new data is to increase the accuracy of the values stated for the grid points (many of which have to be guessed at when the data are incomplete).  
 
@@ -125,7 +125,7 @@ The reference information is embedded in the binary files, so the "Label" downlo
 
 The following two DEMs cover the area photographed by the mapping cameras on Apollo 15-17\. They may possibly have been produced by USGS scientist Sherman Wu in connection with the work described in his 1985 paper "Topographic Mapping of the Moon" (_Earth, Moon and Planets_ 32, 165-172). They are at 64 pixels per degree, compared to 16 pixels per degree for the Kaguya global DEM. However they have large systematic errors, and (the like the Kaguya DEM's) omit some small details.  
 
-If they are indeed the work of Wu then the heights listed in the file are most likely referenced to his complex and slowly undulating lunar "datum" surface, rather than to a fixed radius sphere. Here is a Mercator projection of Wu's reference surface, with 50 m contour lines, which can be loaded into LTVT with the [LTO Chart Loader](LTO%20Chart%20Loader.html):  
+If they are indeed the work of Wu then the heights listed in the file are most likely referenced to his complex and slowly undulating lunar "datum" surface, rather than to a fixed radius sphere. Here is a Mercator projection of Wu's reference surface, with 50 m contour lines, which can be loaded into LTVT with the [LTO Chart Loader](LTO%20Chart%20Loader):  
 
 *   [![external image Wu1984_lunar_datum_mercator.jpg?size=64](files/external-b4ccb229dfa3e133d1198253b3c38b53http://ltvt.wikispaces.com/file/thumbnail/Wu1984_lunar_datum_mercator.jpg?size=64 "external image Wu1984_lunar_datum_mercator.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/Wu1984_lunar_datum_mercator.jpg)
 

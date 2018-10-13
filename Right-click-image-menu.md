@@ -4,7 +4,7 @@
 
 ## <a name="Right Click Image Menu-Description"></a>Description
 
-Right-clicking on the simulated lunar or planetary image displayed on the LTVT [Main Screen](Main%20Screen.html) brings up a menu of advanced options.  
+Right-clicking on the simulated lunar or planetary image displayed on the LTVT [Main Screen](Main%20Screen) brings up a menu of advanced options.  
 
 ## <a name="Right Click Image Menu-Details"></a>Details
 

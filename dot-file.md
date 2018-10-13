@@ -1,4 +1,3 @@
-[Downloads](Downloads.html)..  
 
 * * *
 

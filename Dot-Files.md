@@ -73,7 +73,7 @@ _(see the [domes](http://the-moon.wikispaces.com/domes) page on the-Moon Wiki fo
 
 ### <a name="Dot Files-Available Dot Files-IAU Named Features on Other Planets"></a>IAU Named Features on Other Planets
 
-LTVT can be used for mapping and studying photos of planetary objects other than the Moon, provided that the longitude and latitude of the Sub-Observer and Sub-Solar points are known (beginning with version 0_21 these can be automatically computed, for the major planets, with the [Compute Geometry](Compute%20Geometry.html) button).  
+LTVT can be used for mapping and studying photos of planetary objects other than the Moon, provided that the longitude and latitude of the Sub-Observer and Sub-Solar points are known (beginning with version 0_21 these can be automatically computed, for the major planets, with the [Compute Geometry](Compute%20Geometry) button).  
 
 *   [Mercury_IAU_Names.csv](files/Mercury_IAU_Names.csv) _(<span style="color: #ff0000;">rev. 31 Dec 2012</span>)_
 *   [Venus_IAU_Names.csv](files/Venus_IAU_Names.csv) _(<span style="color: #ff0000;">rev. 18 Dec 2012</span>)_

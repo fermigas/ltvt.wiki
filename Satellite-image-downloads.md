@@ -5,7 +5,7 @@
 
 *   [Ranger](Ranger)
 *   [Lunar Orbiter](Lunar%20Orbiter) - _includes calibration data and URL list for automated download of composite images on this website_
-*   [Apollo](Apollo.html) - _includes calibration data and URL list for samples of Apollo Metric images_
+*   [Apollo](Apollo) - _includes calibration data and URL list for samples of Apollo Metric images_
 *   [Clementine](Clementine)
 
 *   see also: [Image Support Data](Image%20Support%20Data)

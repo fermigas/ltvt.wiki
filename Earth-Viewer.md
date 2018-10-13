@@ -8,7 +8,7 @@ A view of the Earth as viewed from the center of the Moon can accessed from the 
 
 ## <a name="Earth Viewer-Details"></a>Details
 
-*   This function is accessed by clicking _Show Earth viewed from Moon_ in the [Tools menu](Tools%20menu.html). The image is created for the date and time currently specified in the input boxes at the top of the main screen. Like all other LTVT main screen menu functions it can be activated using a keyboard shortcut, in this case **ALT**-**T**-**E** (holding down the **ALT** key and then pressing **T** and then **E**).
+*   This function is accessed by clicking _Show Earth viewed from Moon_ in the [Tools menu](Tools%20menu). The image is created for the date and time currently specified in the input boxes at the top of the main screen. Like all other LTVT main screen menu functions it can be activated using a keyboard shortcut, in this case **ALT**-**T**-**E** (holding down the **ALT** key and then pressing **T** and then **E**).
 *   The map indicates at a glance which half of the Earth the Moon will be visible from at that moment (observers near the center see it overhead; observers at the periphery see it near the horizon, either rising or setting), for which of those observers it will be seen in daylight, and for which in darkness.
 *   In the following example, the map has been drawn using a date and time from an upcoming [solar eclipse](http://eclipse.gsfc.nasa.gov/SEpubs/20090722/rp.html) (2009 Jul 22 at 01:30 UT):
 

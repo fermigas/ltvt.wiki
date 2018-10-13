@@ -7,12 +7,12 @@ This page provides LTVT calibration data and URL's for images of the Moon's full
 
 ## <a name="Calibrated Full Disk Images-Procedure"></a>Procedure
 
-See the [Earth-based image downloads](Earth-based%20image%20downloads.html) page for details regarding how to use the provided files with or without the LTVT [Image Grabber](Image%20Grabber.html). After downloading the small calibration and URL text files, the Image Grabber makes it possible, if one wishes to do so, to place copies of the images (and LTVT-readable calibration data) on one's local hard drive in a single mouse click. They can then be instantly searched, sorted and analyzed with LTVT.  
+See the [Earth-based image downloads](Earth-based%20image%20downloads) page for details regarding how to use the provided files with or without the LTVT [Image Grabber](Image%20Grabber). After downloading the small calibration and URL text files, the Image Grabber makes it possible, if one wishes to do so, to place copies of the images (and LTVT-readable calibration data) on one's local hard drive in a single mouse click. They can then be instantly searched, sorted and analyzed with LTVT.  
 <a name="HenrikCEA"></a>  
 
 ## <a name="Calibrated Full Disk Images-Henrik Bondo's Evening Atlas"></a>Henrik Bondo's Evening Atlas
 
-*   The following data can be used to download a set of 22 pre-calibrated full disk images showing the appearance of the Moon as seen in the evening sky -- from New to Full -- that were formerly available on the website of LTVT co-author [Henrik Bondo](History%20of%20LTVT.html). Henrik's "[Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas.html)" shows the Sun rising over lunar longitudes from approximately 68°E to 88°W. The website on which Henrik's photos were originally posted ceased existence in January 2009\. Most of these have been uploaded to the present Wiki.
+*   The following data can be used to download a set of 22 pre-calibrated full disk images showing the appearance of the Moon as seen in the evening sky -- from New to Full -- that were formerly available on the website of LTVT co-author [Henrik Bondo](History%20of%20LTVT). Henrik's "[Calibrated Evening Atlas](Henrik%27s%20Calibrated%20Evening%20Atlas)" shows the Sun rising over lunar longitudes from approximately 68°E to 88°W. The website on which Henrik's photos were originally posted ceased existence in January 2009\. Most of these have been uploaded to the present Wiki.
 
 *   [HenriksCEA_calibration_data.txt](files/HenriksCEA_calibration_data.txt) -- _(7 kb; <span style="color: rgb(255, 0, 0);">rev. 4 Mar 2009</span>)_
 *   [HenriksCEA_URL_list.txt](files/HenriksCEA_URL_list.txt) -- _(2 kb; <span style="color: rgb(255, 0, 0);">rev. 4 Mar 2009</span>)_
@@ -23,7 +23,7 @@ See the [Earth-based image downloads](Earth-based%20image%20downloads.html) page
 
 *   The following data can be used to download and view a number of additional full disk images, some at phases similar to Henrik's, some at other phases. Nearly all images are at least 1000 pixels wide, some are much larger. The quality of the geometric registration of the individual image tiles varies considerably, and there is no guarantee that the photo times reported on the internet are accurate. If in doubt about the accuracy of a particular image, it is always wise to use LTVT to overlay the control points from the 1994 Unified Lunar Control Network (or one of the supplements to it) on the [Dot Files](Dot%20Files.html) page. Registration is frequently good in some areas and drifts off in others. Depending on one's objective in studying the images, this may or may not be important. Bart Declercq's automatically stitched mosaic from March 6, 2009 in [Set 2](http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images/#Set2) is a good example of extremely accurate registration. Images that do not meet one's standards can be commented out of the calibration data file (by placing a "*" in the first column) or deleted with any text processor; although even poorly registered mosaics can be used to document what the terminator looks like for a particular position of the sub-solar point.
 
-*   To verify the time, it is helpful to compare the features coming into or going out of sunlight along the terminator to those in close-up photos taken at a known time. This will give the critical sun angle, and the LTVT [Moon Event Predictor](Moon%20Event%20Predictor.html) can be used to find the matching time on the date of the mosaic (or vice versa). If two photos indicate a particular feature coming into (or going out of) sunlight at significantly different sun angles, the reported time of one or the other is in error.
+*   To verify the time, it is helpful to compare the features coming into or going out of sunlight along the terminator to those in close-up photos taken at a known time. This will give the critical sun angle, and the LTVT [Moon Event Predictor](Moon%20Event%20Predictor) can be used to find the matching time on the date of the mosaic (or vice versa). If two photos indicate a particular feature coming into (or going out of) sunlight at significantly different sun angles, the reported time of one or the other is in error.
 
 *   Images are added from time to time in "sets". Formerly, the calibration data and URL's for each set were posted as separate files. They are now simply added to the ends of the consolidated lists which appear near the end of this page. Those wishing to download only a portion of the images can easily delete the references to the unwanted sets from those files using any text processor.
 
@@ -107,7 +107,7 @@ Adds a set of older images distributed by Maurice Collins over the [New Zealand 
 
 ## <a name="Calibrated Full Disk Images-Consolidated List"></a>Consolidated List
 
-The following file can be used with Version 1.7 or later of the LTVT [Image Grabber](Image%20Grabber.html) to automatically download local copies of all the images mentioned in the preceding sets, and to optionally combine them with the calibration data for immediate display in LTVT:  
+The following file can be used with Version 1.7 or later of the LTVT [Image Grabber](Image%20Grabber) to automatically download local copies of all the images mentioned in the preceding sets, and to optionally combine them with the calibration data for immediate display in LTVT:  
 
 *   [LTVT_CalibrationDataAndURLs-FullDiskImages.txt](files/LTVT_CalibrationDataAndURLs-FullDiskImages.txt) -- _(162 kb; <span style="color: rgb(255, 0, 0);">rev. 15 Aug 2009</span>)_
 
@@ -117,7 +117,7 @@ The following file can be used with Version 1.7 or later of the LTVT [Image Grab
 
 ## <a name="Calibrated Full Disk Images-Observing Locations"></a>Observing Locations
 
-This is list of the observing site locations cited in the calibration data (and many others). After downloading, the [File Associations Menu](File%20Associations%20Menu.html) can be used to set this as the "Obs. Locations" list for display in the [Changing Observer Location](Changing%20Observer%20Location.html) dialog. Alternatively, the any text processor can be used to copy the lines into any other list of observing locations. If a calibrated photo is [loaded](Calibrated%20Photo%20Selection.html) with the _Overwrite *Date/Time/Location_ option, then clicking the _Location_ button in the [Main Screen](Main%20Screen.html) should at least partially identify the location and the observer.  
+This is list of the observing site locations cited in the calibration data (and many others). After downloading, the [File Associations Menu](File%20Associations%20Menu) can be used to set this as the "Obs. Locations" list for display in the [Changing Observer Location](Changing%20Observer%20Location) dialog. Alternatively, the any text processor can be used to copy the lines into any other list of observing locations. If a calibrated photo is [loaded](Calibrated%20Photo%20Selection) with the _Overwrite *Date/Time/Location_ option, then clicking the _Location_ button in the [Main Screen](Main%20Screen) should at least partially identify the location and the observer.  
 
 *   [Observatory_List_complete.txt](files/Observatory_List_complete.txt) -- _(19 kb; <span style="color: rgb(255, 0, 0);">rev. 27 Nov 2010</span>)_
 

@@ -19,7 +19,7 @@ Even neglecting variations in surface albedo, several kinds of simulations can b
 
 ### <a name="Digital Lunar Topography-Kinds of Simulations-Slopes versus Shadows"></a>Slopes versus Shadows
 
-To be at all useful, the brightness of the surface has to be rendered in a way that depends on how the surface is sloped and viewed. All areas in which the surface normal is tipped by more than 90° relative to the direction to the light source will be dark. For the Moon, both the lighting and viewing directions affect the observed brightness; but for many purposes is it is easier to represent the surface as if it was what is called a Lambertian reflector (something similar to paper), for which the observed brightness depends only on how close the surface normal is to the light source direction (the brightness being proportional to the cosine of the angle between them). In the [DEM Options](DEM%20Options.html) LTVT offers a Lambertian reflectance model, and two others that more closely follow the empirically observed (and somewhat peculiar) behavior of the lunar surface.  
+To be at all useful, the brightness of the surface has to be rendered in a way that depends on how the surface is sloped and viewed. All areas in which the surface normal is tipped by more than 90° relative to the direction to the light source will be dark. For the Moon, both the lighting and viewing directions affect the observed brightness; but for many purposes is it is easier to represent the surface as if it was what is called a Lambertian reflector (something similar to paper), for which the observed brightness depends only on how close the surface normal is to the light source direction (the brightness being proportional to the cosine of the angle between them). In the [DEM Options](DEM%20Options) LTVT offers a Lambertian reflectance model, and two others that more closely follow the empirically observed (and somewhat peculiar) behavior of the lunar surface.  
 
 A second consideration is whether the rendering should show shadows in areas that are not tipped away from the source, but from which the light source is blocked by intervening topography: that is the cast shadows. To be the realistic, showing the cast shadows is necessary, but involves a considerable amount of additional computation to determine if the light source is blocked from the surface point being rendered. LTVT simulations can show the surface with or without the cast shadows added (selected in [DEM Options](DEM%20Options)).  
 
@@ -86,7 +86,7 @@ The new polar grids extend out to 10° from the poles (80° latitude).
 
 ### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid"></a>Global Grid
 
-A global grid, covering the entire Moon with a resolution of 16 points per degree (a height every 1/16° in longitude and latitude), was made available on November 1, 2009\. A version of this, presented as a 256-level gray scale image that can be displayed by an version of LTVT can be found under [Additional Textures](Additional%20Textures.html).  
+A global grid, covering the entire Moon with a resolution of 16 points per degree (a height every 1/16° in longitude and latitude), was made available on November 1, 2009\. A version of this, presented as a 256-level gray scale image that can be displayed by an version of LTVT can be found under [Additional Textures](Additional%20Textures).  
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Close-up Tests"></a>**Close-up Tests**
 
@@ -341,7 +341,7 @@ Here is one more example taken in 2003 by British amateur [Brian Jeffrey](http:/
 
 Again the simulation seems to show more extensive lighted areas than were actually observed. Possibly there is a slight systematic error in the average slope of this area (as represented in the DEM). But since the Kaguya and LOLA DEM's agree rather well, there could a problem with the exposure or an error in the reported time of the photo: there is frequently confusion about the correction needed for "summer/daylight savings" time versus standard time, particularly when reading the time stamps of archived computer files...  
 <a name="LOLA_LCROSS"></a>  
-Finally, here is a comparison between aerial views of the [LCROSS impact](LCROSS%20impact.html) site as predicted (pre-impact) by scientists at the Goddard Spaceflight Center using high resolution laser altimeter data from the LOLA laser altimeter on LOLA compared to a prediction by LTVT using the Kaguya global DEM:  
+Finally, here is a comparison between aerial views of the [LCROSS impact](LCROSS%20impact) site as predicted (pre-impact) by scientists at the Goddard Spaceflight Center using high resolution laser altimeter data from the LOLA laser altimeter on LOLA compared to a prediction by LTVT using the Kaguya global DEM:  
 
 <table class="wiki_table">
 
@@ -593,7 +593,7 @@ The second is a view of a thin lunar crescent by American professional photojour
 
 </table>
 
-The resemblance of the predicted and observed detail is quite remarkable, although some of the features are, of course, a bit brighter or darker than the simple model (without local reflectance variations) predicts. Note that if there is any doubt as to what surface features produce the pattern of light and shadow in the simulation, their identity can be made clear by manually rotating them into better view by changing the sub-observer point. For example, see the [April 14 2010 New Moon](April%2014%202010%20New%20Moon.html) page for the interpretation of an even thinner crescent.  
+The resemblance of the predicted and observed detail is quite remarkable, although some of the features are, of course, a bit brighter or darker than the simple model (without local reflectance variations) predicts. Note that if there is any doubt as to what surface features produce the pattern of light and shadow in the simulation, their identity can be made clear by manually rotating them into better view by changing the sub-observer point. For example, see the [April 14 2010 New Moon](April%2014%202010%20New%20Moon) page for the interpretation of an even thinner crescent.  
 <a name="PerspectiveCorrection"></a>  
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Perspective Correction"></a>**Perspective Correction**
@@ -671,7 +671,7 @@ To see the difference, which amounts to an approximately 0.25° difference in ef
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Sun Angle Correction"></a>**Sun Angle Correction**
 
-LTVT approximates the Sun as an infinitely distant point light source. Versions 0_21_4 and beyond provide radio buttons in the _Geometry_ section of the [Main Screen](Main%20Screen.html) allowing one to visualize, in the 2D and 3D DEM simulations, how lighting and shadow lengths may be affected by the Sun's finite angular size.  
+LTVT approximates the Sun as an infinitely distant point light source. Versions 0_21_4 and beyond provide radio buttons in the _Geometry_ section of the [Main Screen](Main%20Screen) allowing one to visualize, in the 2D and 3D DEM simulations, how lighting and shadow lengths may be affected by the Sun's finite angular size.  
 
 As an example, at left, below, is a portion of [a photo](http://www.unigraph.de/images/mond/mond2009/m20091030_19-37-37newton-short-cabeus.jpg) of the Moon's south polar region by German amateur [Harald Paleske](http://www.unigraph.de/) shown at its original scale and orientation. At right is an animated GIF showing the expected 3D appearance of the region at that hour, with the three variations of sun angle provided by the radio buttons:  
 
@@ -719,7 +719,7 @@ Note that the effect of the radio buttons is not the same as simply advancing or
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Full Disk Tests"></a>**Full Disk Tests**
 
-The following are a few random examples from the [Calibrated Full Disk images](Calibrated%20Full%20Disk%20images.html) collection, shown in their original geometries, with two-dimensional simulations based on the Kaguya DEM.  
+The following are a few random examples from the [Calibrated Full Disk images](Calibrated%20Full%20Disk%20images) collection, shown in their original geometries, with two-dimensional simulations based on the Kaguya DEM.  
 
 Although the absence of albedo features makes the simulations look unrealistic overall, clicking on the thumbnails will show that the detail predicted along the terminator is quite close to what was actually seen on these occasions. Presumably the actual terminator on other dates would be similarly close to the predictions.  
 
@@ -817,7 +817,7 @@ A full disk image by Vern Raben:
 
 This would seem to permit dating lunar _photos_ to within a few hours based on a comparison of the observed and simulated appearance of the terminator, provided the photo is deeply enough exposed to show those features accurately. Until confidence in the simulations is fully established, comparison of individual features with photos taken at slightly higher and lower sun angles will, of course, continue to be necessary to confirm the results.  
 
-Attempts to date _drawings_ are much less certain because the terminator features are seldom recorded with complete fidelity.See [Simulating Galileo's Views](Simulating%20Galileo%27s%20Views.html) for examples of the Moon's predicted appearance on ancient dates for which drawings, but no comparison photos, exist.  
+Attempts to date _drawings_ are much less certain because the terminator features are seldom recorded with complete fidelity.See [Simulating Galileo's Views](Simulating%20Galileo%27s%20Views) for examples of the Moon's predicted appearance on ancient dates for which drawings, but no comparison photos, exist.  
 
 <a name="HeightTests"></a>  
 

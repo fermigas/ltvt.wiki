@@ -93,7 +93,7 @@ The procedure is fairly simple, the only tedious step being that the saved LTVT 
 To create an animation:  
 
 *   1\. Generate and [save](Saving%20Images) the LTVT images in .bmp format.
-    *   _Note: the generation of the simulations with LTVT can be automated using [scripts](LTVT%20scripts.html)._
+    *   _Note: the generation of the simulations with LTVT can be automated using [scripts](LTVT%20scripts)._
 *   2\. In ImageJ, open the images _in sequence_ with "File...Open..." (CTRL-O), or if they are suitably numbered with the the "File...Import...Image sequence..." command.
 *   3\. With all images open, if necessary, execute "Image...Stacks...Images to Stack".
 *   4\. The open images will be compressed into the animation, whose properties (for example, the number of frames per second) can be adjusted, if desired, with "Image...Stacks...Tools...Animation options...".

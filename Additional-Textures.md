@@ -1,8 +1,8 @@
 ## <a name="Additional Textures-Description"></a>Description
 
-More [texture files](texture%20files.html).  
+More [texture files](texture%20files).  
 
-_<span style="color: #FF0000">Note: the texture files mentioned on this page are used to display [Digital Elevation Models](Digital%20Topography.html) in grayscale form. They are not intended, and cannot be used, for generating [digital simulations](DEM%20Options.html) of the Moon. For that purpose, you need to follow the directions for [Obtaining DEM data](Sources%20of%20Planetary%20DEM%20Data.html).</span>_  
+_<span style="color: #FF0000">Note: the texture files mentioned on this page are used to display [Digital Elevation Models](Digital%20Topography) in grayscale form. They are not intended, and cannot be used, for generating [digital simulations](DEM%20Options) of the Moon. For that purpose, you need to follow the directions for [Obtaining DEM data](Sources%20of%20Planetary%20DEM%20Data).</span>_  
 <a name="KaguyaGlobal"></a>  
 
 ## <a name="Additional Textures-Kaguya Global Topography"></a>Kaguya Global Topography
@@ -15,7 +15,7 @@ The image is in simple cylindrical projection running from -180° to +180° from
 
 The grayscale range of 256 units corresponds to a height of -9.14 km relative to the 1737.4 km reference sphere (black), to +10.72 km (white), in a linear fashion.  
 
-Digital height data of this sort can be used for creating two- or three-dimensional computer simulations of the Moon as viewed and lit from an arbitrary direction. Unfortunately the 256 levels possible in a JPEG image give a vertical resolution of 19.86/256 = 78 meters, which is not quite adequate to represent some of the subtler slopes: over a distance of 1/16th degree (1.89 km), this could produce a slope as great as 2.4°, which would significantly affect shadow rendering. As a result, height "images" with greater bit depth are normally used for that purpose. See the [Digital Topography](Digital%20Topography.html) page for more details.  
+Digital height data of this sort can be used for creating two- or three-dimensional computer simulations of the Moon as viewed and lit from an arbitrary direction. Unfortunately the 256 levels possible in a JPEG image give a vertical resolution of 19.86/256 = 78 meters, which is not quite adequate to represent some of the subtler slopes: over a distance of 1/16th degree (1.89 km), this could produce a slope as great as 2.4°, which would significantly affect shadow rendering. As a result, height "images" with greater bit depth are normally used for that purpose. See the [Digital Topography](Digital%20Topography) page for more details.  
 <a name="High-Low"></a>  
 
 ### <a name="Additional Textures-Kaguya Global Topography-High and Low Points"></a>High and Low Points
@@ -26,7 +26,7 @@ Here is a labeled LTVT screenshot centered on the location of the highest point 
 And the lowest point (marked by a light blue plus mark), on the floor of an unnamed crater inside [Antoniadi](http://the-moon.wikispaces.com/Antoniadi):  
 [![external image Kaguya_LALT_LowestPointOnMoon.jpg?size=64](files/external-d6486c0da073575db39b82d097e2a2a4http://ltvt.wikispaces.com/file/thumbnail/Kaguya_LALT_LowestPointOnMoon.jpg?size=64 "external image Kaguya_LALT_LowestPointOnMoon.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/Kaguya_LALT_LowestPointOnMoon.jpg) _(click thumbnail to see full-sized screenshot)_  
 
-Note that the [IAU feature positions](Dot%20files.html) are systematically displaced from where the features appear in the DEM. This is a problem with the IAU database and not with the Kaguya DEM, which appears to be accurately registered. If you choose to use the Kaguya Global Texture, until the IAU positions are corrected, these screenshots can be used to verify that it is displaying correctly.  
+Note that the [IAU feature positions](Dot%20files) are systematically displaced from where the features appear in the DEM. This is a problem with the IAU database and not with the Kaguya DEM, which appears to be accurately registered. If you choose to use the Kaguya Global Texture, until the IAU positions are corrected, these screenshots can be used to verify that it is displaying correctly.  
 
 ## <a name="Additional Textures-Polar Topography"></a>Polar Topography
 
@@ -34,13 +34,13 @@ Since Kaguya passed over the Moon's poles on each orbit, the laser altimeter mad
 
 ### <a name="Additional Textures-Polar Topography-North Pole"></a>North Pole
 
-This image, in simple cylindrical projection, runs from +90° in latitude (at top) to +80° in latitude (at bottom), and from -180° in longitude (at left) to +180° in longitude (at right). The grayscale corresponds to the reported range of elevations from -4.988 km (black) to +2.300 km (white). It can be used as [Texture 3](Texture%20Files.html) in generating LTVT displays.  
+This image, in simple cylindrical projection, runs from +90° in latitude (at top) to +80° in latitude (at bottom), and from -180° in longitude (at left) to +180° in longitude (at right). The grayscale corresponds to the reported range of elevations from -4.988 km (black) to +2.300 km (white). It can be used as [Texture 3](Texture%20Files) in generating LTVT displays.  
 
 The image is too wide to generate an automatic thumbnail, but you can click [here](http://ltvt.wikispaces.com/file/view/LALT_GT_NP_IMG.JPG) to retrieve the north polar [texture file](http://ltvt.wikispaces.com/file/detail/LALT_GT_NP_IMG.JPG) at full size.  
 
 ### <a name="Additional Textures-Polar Topography-South Pole"></a>South Pole
 
-This image, in simple cylindrical projection, runs from -80° in latitude (at top) to -90° in latitude (at bottom), and from -180° in longitude (at left) to +180° in longitude (at right). The grayscale corresponds to the reported range of elevations from -4.988 km (black) to +2.300 km (white). It can be used as [Texture 3](Texture%20Files.html) in generating LTVT displays.  
+This image, in simple cylindrical projection, runs from -80° in latitude (at top) to -90° in latitude (at bottom), and from -180° in longitude (at left) to +180° in longitude (at right). The grayscale corresponds to the reported range of elevations from -4.988 km (black) to +2.300 km (white). It can be used as [Texture 3](Texture%20Files) in generating LTVT displays.  
 
 The image is too wide to generate an automatic thumbnail, but you can click [here](http://ltvt.wikispaces.com/file/view/LALT_GT_SP_IMG.JPG) to retrieve the north polar [texture file](http://ltvt.wikispaces.com/file/detail/LALT_GT_SP_IMG.JPG) at full size.  
 
