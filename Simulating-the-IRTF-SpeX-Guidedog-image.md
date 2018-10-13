@@ -5,7 +5,7 @@
 
 ## <a name="Description"></a>Description
 
-The pages describing the [November](LCROSS%20Nov%202008%20Campaign) and [December](LCROSS%20Dec%202008%20Campaign) 2008 training exercises for the LCROSS impact present examples of LTVT-created images showing the expected appearance of the Moon as seen in the IRTF SpeXGuidedog slit-viewing imager (a 400x400 pixel equatorially-mounted array showing a 60x60 arc-second section of the sky). This page gives step-by-step directions for creating similar simulations for other date/time/locations.  
+The pages describing the [November](LCROSS-November-2008-Campaign) and [December](LCROSS%20Dec%202008%20Campaign) 2008 training exercises for the LCROSS impact present examples of LTVT-created images showing the expected appearance of the Moon as seen in the IRTF SpeXGuidedog slit-viewing imager (a 400x400 pixel equatorially-mounted array showing a 60x60 arc-second section of the sky). This page gives step-by-step directions for creating similar simulations for other date/time/locations.  
 
 ## <a name="Procedure"></a>Procedure
 
