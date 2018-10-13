@@ -1,0 +1,17 @@
+Some tools that are useful for moving a wiki from html to markdown
+
+## Find instances of .html that link into this wiki
+***
+* ^(?=.*html\))(?:(?!http).)*$
+
+## Manual Markdown Converters
+***
+* https://www.freeformatter.com/html-formatter.html
+* https://jmalarcon.github.io/markdowntables/
+* https://www.browserling.com/tools/html-to-markdown
+
+## Frequently-used replacement strings
+
+* the-moon.us/wiki
+* ww2.lpod.org
+  
