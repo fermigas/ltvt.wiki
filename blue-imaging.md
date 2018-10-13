@@ -217,18 +217,18 @@ In the final set of examples, the amount of geometric imperfection in the system
 <tr>
 <td>5rd Order Spherical  </td>
 
-<td><a href="files/Spot_118mm_1_18-hsa.jpg"><img src="files/Spot_118mm_1_18-hsa.jpg" width="160" /></a></td>
-<td><a href="files/TI_118mm_1_18-hsa.jpg"><img src="files/TI_118mm_1_18-hsa.jpg" width="160" /></a> </td>
-<td><a href="files/TI_68mm_0_68-hsa.jpg"><img src="files/TI_68mm_0_68-hsa.jpg" width="160" /></a></td>
-<td><a href="files/Spot_68mm_0_68-hsa.jpg"><img src="files/Spot_68mm_0_68-hsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_118mm_1_18-HSA.jpg"><img src="files/Spot_118mm_1_18-HSA.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-HSA.jpg"><img src="files/TI_118mm_1_18-HSA.jpg" width="160" /></a> </td>
+<td><a href="files/TI_68mm_0_68-HSA.jpg"><img src="files/TI_68mm_0_68-HSA.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-HSA.jpg"><img src="files/Spot_68mm_0_68-HSA.jpg" width="160" /></a></td>
 </tr>
 <tr>
 <td>5rd Order Spherical with focus correction  </td>
 
-<td><a href="files/Spot_118mm_1_18-hsa-1_00focus.jpg"><img src="files/Spot_118mm_1_18-hsa-1_00focus.jpg" width="160" /></a></td>
-<td><a href="files/TI_118mm_1_18-hsa-1_00focus.jpg"><img src="files/TI_118mm_1_18-hsa-1_00focus.jpg" width="160" /></a></td>
-<td><a href="files/STI_68mm_0_68-hsa-0_30focus.jpg"><img src="files/TI_68mm_0_68-hsa-0_30focus.jpg" width="160" /></a></td>
-<td><a href="files/Spot_68mm_0_68-hsa-0_30focus.jpg"><img src="files/Spot_68mm_0_68-hsa-0_30focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_118mm_1_18-HSA-1_00focus.jpg"><img src="files/Spot_118mm_1_18-HSA-1_00focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-HSA-1_00focus.jpg"><img src="files/TI_118mm_1_18-HSA-1_00focus.jpg" width="160" /></a></td>
+<td><a href="files/STI_68mm_0_68-HSA-0_30focus.jpg"><img src="files/TI_68mm_0_68-HSA-0_30focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-HSA-0_30focus.jpg"><img src="files/Spot_68mm_0_68-HSA-0_30focus.jpg" width="160" /></a></td>
 </tr>
 </tbody>
 </table>
