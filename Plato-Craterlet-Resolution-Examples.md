@@ -35,7 +35,7 @@ _To blink between the full-sized screen shots, right-click on the thumbnails and
       <td>235 mm/1.2 km:  </td>
       <td><a href="files/Plato_Pettenpaul-2.JPG"><img src="files/Plato_Pettenpaul-2.JPG" width="160" /></a></td>
       <td>235 mm/1.0 km:  </td>
-      <td><a href="files/Plato_Pettenpaul-1.JPG"><img src="files/Plato_Pettenpaul-1" width="160" /></a></td>
+      <td><a href="files/Plato_Pettenpaul-1.JPG"><img src="files/Plato_Pettenpaul-1.JPG" width="160" /></a></td>
       <td>254 mm/0.83 km:  </td>
       <td><a href="files/Plato_Friedman.JPG"><img src="files/Plato_Friedman.JPG" width="160" /></a></td>
     </tr>
@@ -47,13 +47,13 @@ _To blink between the full-sized screen shots, right-click on the thumbnails and
       <td>400 mm/0.88 km:  </td>
       <td><a href="files/Plato_Emond-1.JPG"><img src="files/Plato_Emond-1.JPG" width="160" /></a></td>
       <td>400 mm/0.74 km:  </td>
-      <td><a href="files/Plato_Emond-2.JPG"><img src="filesPlato_Emond-2.JPG" width="160" /></a></td>
+      <td><a href="files/Plato_Emond-2.JPG"><img src="files/Plato_Emond-2.JPG" width="160" /></a></td>
     </tr>
     <tr>
       <td>457 mm/0.70 km:  </td>
-      <td><a href="files/Plato_Higgins-2.JPG"><img src="files/Plato_Higgins-2" width="160" /></a></td>
+      <td><a href="files/Plato_Higgins-2.JPG"><img src="files/Plato_Higgins-2.JPG" width="160" /></a></td>
       <td>457 mm/0.67 km:  </td>
-      <td><a href="files/Plato_Higgins-1.JPG"><img src="files/Plato_Higgins-1" width="160" /></a></td>
+      <td><a href="files/Plato_Higgins-1.JPG"><img src="files/Plato_Higgins-1.JPG" width="160" /></a></td>
       <td>600 mm/0.57 km:  </td>
       <td><a href="files/Plato_Daversin.JPG"><img src="files/Plato_Daversin.JPG" width="160" /></a></td>
       <td>LO Reference.:  </td>
