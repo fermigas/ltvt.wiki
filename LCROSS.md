@@ -46,8 +46,8 @@ A Google group [website](http://groups.google.com/group/lcross_observation) for 
     *   Crater F: 86.2 N, 38.4 E
     *   Faustini: -87.5 (S), 83.1 E
     *   Shoemaker: -88.3 (S), 43.4 E
-*   The names "Crater A" and "Crater F" do not seem to relate to [IAU nomenclature](http://the-moon.wikispaces.com/IAU%20nomenclature), and requests for clarification of what is meant by these locations (i.e., if they are very small craters or locations within larger craters) have met with no response.
-*   Interest at the February 2008 [LCROSS Astronomer's Workshop](http://lcross.arc.nasa.gov/docs/astrWorkshop/) was focused exclusively on the south pole; but Phil Stooke, an internationally-acknowledged expert on lunar missions, [reports](http://lpod.wikispaces.com/message/view/December+31%2C+2008/8044415) that the current target is the north pole.
+*   The names "Crater A" and "Crater F" do not seem to relate to [IAU nomenclature](http://the-moon.us/wiki/IAU%20nomenclature), and requests for clarification of what is meant by these locations (i.e., if they are very small craters or locations within larger craters) have met with no response.
+*   Interest at the February 2008 [LCROSS Astronomer's Workshop](http://lcross.arc.nasa.gov/docs/astrWorkshop/) was focused exclusively on the south pole; but Phil Stooke, an internationally-acknowledged expert on lunar missions, [reports](http://www2.lpod.org/wiki/message/view/December+31%2C+2008/8044415) that the current target is the north pole.
 
 ## <a name="specific-training-exercises"></a>Specific Training Exercises
 
