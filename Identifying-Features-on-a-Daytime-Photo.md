@@ -2,15 +2,12 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Procedure](#procedure)
-
-[Results](#results)
-
-[Support Data](#support-data)
+* [Description](#description)
+* [Procedure](#procedure)
+* [Results](#results)
+* [Support Data](#support-data)
 
 ## <a name="description"></a>Description
 
