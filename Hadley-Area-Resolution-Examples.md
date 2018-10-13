@@ -2,12 +2,10 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Measured Craterlet Diameters](#measured-craterlet-diameters)</div>
-
+*[Description](#description)
+*[Measured Craterlet Diameters](#measured-craterlet-diameters)</div>
 
 ## <a name="description"></a>Description
 
