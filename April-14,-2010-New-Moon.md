@@ -11,8 +11,8 @@
 * [Need to Correct Perspective?](#need-to-correct-perspective)
 * [Making a composite simulation](#making-a-composite-simulation)
 * [Interpreting the Crescent](#interpreting-the-crescent)
-* [Identity of Patch "a"](#identity-of-patch "a")
-* [Identity of Patches "b" and "c"](#interpreting-the-crescent-identity-of-patches)
+* [Identity of Patch "a"](#identity-of-patch-a)
+* [Identity of Patches "b" and "c"](#identity-of-patches-b-and-c)
 * [Other Features in Crescent](#other-features-in-crescent)
 * [Conclusions](#conclusions)
 
@@ -100,7 +100,7 @@ These "errors" in the LTVT simulations do not appear to have a major effect on t
 
 Note: LTVT versions 0_21_4 and beyond provide controls for exploring both the effects of the Sun's finite angular size and for automatically [correcting](Digital%20Topography#PerspectiveCorrection) for the varying viewing directions imposed by the Moon's finite distance from the observer.  
 
-## <a name="April 14, 2010 New Moon-Making a composite simulation"></a>Making a composite simulation
+## <a name="making-a-composite-simulation"></a>Making a composite simulation
 
 One way to at least partially overcome the undersampling problem is to stitch together a number of simulations with adequately high zoom to accurately render the surface features into a large, relatively high resolution mosaic, then use a photo processing software, like Photoshop, to reduce the mosaic down to the size of the image one wants to compare it with. In producing the reduction, the photo processing software will hopefully average over the relevant pixels, so that none of the lit areas will be missed.  
 
@@ -136,11 +136,11 @@ Here, for example, is a series of normal 641x641 pixel 3D simulations of pieces 
 
 To make the mosaic easier to assemble, the normal annotations at the top and bottom of the saved LTVT images have been turned of in the [Dot/Label Options](Dot%20Preferences).  
 
-## <a name="April 14, 2010 New Moon-Interpreting the Crescent"></a>Interpreting the Crescent
+## <a name="interpreting-the-crescent"></a>Interpreting the Crescent
 
 In the reduced [mosaic simulation](files/Legault_crescent_Zoom_4_8_simulation_reduced.jpg) three particularly prominent patches of brightness in Thierry's image have been labeled "a", "b" and "c". In moving the mouse over the live 3D image, LTVT displays the longitude, latitude and elevation of the surface point accounting for the pixel being pointed to. [Right-clicking](Right%20Click%20Image%20Menu) and using the [Go to](Go%20To%20Tool) option allows on to create an aerial view of that area, which makes it much easier to identify the features.  
 
-### <a name="April 14, 2010 New Moon-Interpreting the Crescent-Identity of Patch &quot;a&quot;"></a>Identity of Patch "a"
+### <a name="identity-of-patch-a"></a>Identity of Patch "a"
 
 A particularly useful technique for visualizing the surface areas giving rise to the areas of light seen in the crescent is to use LTVT to make aerial views showing first the surface areas lit by the Sun (the normal LTVT simulation), then use it to highlight the areas visible from Earth. The latter can be accomplished by creating a simulation with the sub-solar point manually set equal to the coordinates of the actual sub-observer point: a lit source with rays coming from that direction will illuminate exactly those areas of the surface that are visible to the eye.  
 
@@ -182,15 +182,15 @@ In the following, the image on the left is the normal simulation showing the are
 
 Finally, using a photo processing software such as Photoshop, these two images can be "multiplied" together to produce an overlay in which everything is black except those areas that are _both_ in sunlight and visible from Earth. In the final image, this overlay has been colored red and superimposed on the first image. The names of some of the more prominent sunlit craters have also been added.  
 
-Patch "a" (the bright feature at 7 o'clock in the April 14, 2010 images by Vincent Jacques and Thierry Legault) is seen to correspond to a relatively large and flat sunlit south polar plain near the crater **[Idel'son](http://the-moon.wikispaces.com/Idel%27son) L**, which by chance happened to be near the visible limb at this libration. This plain is mentioned in an earlier [LPOD](http://lpod.wikispaces.com/February+13%2C+2009), and is in the vicinity of the apparently imaginary "mountain" that Ewen Whitaker designated "[M6](http://the-moon.wikispaces.com/Whitaker%2C+1954)".  
+Patch "a" (the bright feature at 7 o'clock in the April 14, 2010 images by Vincent Jacques and Thierry Legault) is seen to correspond to a relatively large and flat sunlit south polar plain near the crater **[Idel'son](http://the-moon.us/wiki/Idel%27son) L**, which by chance happened to be near the visible limb at this libration. This plain is mentioned in an earlier [LPOD](http://ww2.lpod.org/February_13,_2009), and is in the vicinity of the apparently imaginary "mountain" that Ewen Whitaker designated "[M6](http://the-moon.us/wiki/Whitaker%2C+1954)".  
 
 By chance, Martin Elsässer's May 5, 2008 photos were taken with almost exactly the same southerly libration in latitude and the plain near Idel'son L features prominently in his photo taken 45 minutes after conjunction (at 13:03 UT), as well as in those taken after conjunction.  
 
 _Note: for comparison with the April 14, 2010 observational photos, it would have been helpful to rotate all three of these simulations counter-clockwise by about 85° so that the terminator runs at about the same angle as in the original photos. The less bright red area between Idel'son and Idel'son L is also visible in the photos, but to the right of "a", due to the rotation._  
 
-### <a name="April 14, 2010 New Moon-Interpreting the Crescent-Identity of Patches &quot;b&quot; and &quot;c&quot;"></a>Identity of Patches "b" and "c"
+### <a name="identity-of-patches-a-and-c"></a>Identity of Patches "b" and "c"
 
-The same technique is here applied to the two patches seen near the 6 o'clock position in Thierry's photo. These both turn out to arise from surface areas close to [Petrov](http://the-moon.wikispaces.com/Petrov). The lower resolution is because the 16 points per degree LOLA DEM was used here.  
+The same technique is here applied to the two patches seen near the 6 o'clock position in Thierry's photo. These both turn out to arise from surface areas close to [Petrov](http://the-moon.us/wiki/Petrov). The lower resolution is because the 16 points per degree LOLA DEM was used here.  
 
 <table class="wiki_table">
 
@@ -228,17 +228,17 @@ The same technique is here applied to the two patches seen near the 6 o'clock po
 
 Patch "c" (the strong red area to the right of center) is centered on the floor of **[Jeans](http://the-moon.wikispaces.com/Jeans) N**, and arises because most of it is visible from Earth. Patch "b" in the simulation arises from the more diffuse and elongated zone of sunlit surface visible from Earth between [Petrov](http://the-moon.wikispaces.com/Petrov) and [Sikorsky](http://the-moon.wikispaces.com/Sikorsky).  
 
-## <a name="April 14, 2010 New Moon-Other Features in Crescent"></a>Other Features in Crescent
+## <a name="other-features-in-crescent"></a>Other Features in Crescent
 
 The simulations, particularly those with the 64 points per degree LOLA DEM reveal much detail which must be present but is too small, or too faint, to be seen in the Earth-based photos taken in the glare of the sunlit sky.  
 
-Here, for example, is the [Mare Orientale](http://the-moon.wikispaces.com/Mare%20Orientale) region, which should (theoretically) be visible in the "vertical" portions of the limb in Vincent and Thierry's photos:  
+Here, for example, is the [Mare Orientale](http://the-moon.us/wiki/Mare%20Orientale) region, which should (theoretically) be visible in the "vertical" portions of the limb in Vincent and Thierry's photos:  
 
 [![external image Legault_crescent_MareOrientale_area.JPG?size=64](files/external-56158475880068615f0512d2c143ea47http://ltvt.wikispaces.com/file/thumbnail/Legault_crescent_MareOrientale_area.JPG?size=64 "external image Legault_crescent_MareOrientale_area.JPG?size=64")](http://ltvt.wikispaces.com/file/detail/Legault_crescent_MareOrientale_area.JPG) _<-- click for full-sized screen shot_  
 
 Although far into the "horns" of the crescent, portions of the flat plains should be both in sunlight and visible from Earth as thin, highly foreshortened ribbons of light. An analysis similar to that of patches "a", "b" and "c", above, would reveal exactly which plains contribute, and why.  
 
-## <a name="April 14, 2010 New Moon-Conclusions"></a>Conclusions
+## <a name="conclusions"></a>Conclusions
 
 The above identifications suggest that the most prominent features in thin crescents are those areas where accidents of topography allow sunlit to spill onto relatively flat plains which, again by accidents of topography and libration, are not blocked from view and positioned just inside the observer's theoretical limb.  
 
