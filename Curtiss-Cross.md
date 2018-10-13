@@ -2,20 +2,14 @@
 
 * * *
 
-# Table of Contents
+## Table of Contents
 
-[Description](#description)
-
-[Images Displayed](#images-displayed)
-
-[Overview at 6X](#overview-at-6X)
-
-[Details at 20X](#details-at-20X)
-
-[Topography at 50X](#topography-at-50X)
-
-[Illumination Predictions](#illumination-predictions)
-
+* [Description](#description)
+* [Images Displayed](#images-displayed)
+* [Overview at 6X](#overview-at-6X)
+* [Details at 20X](#details-at-20X)
+* [Topography at 50X](#topography-at-50X)
+* [Illumination Predictions](#illumination-predictions)
 
 ## <a name="description"></a>Description
 
