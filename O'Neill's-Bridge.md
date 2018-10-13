@@ -68,7 +68,7 @@ The following images have be remapped to zero libration views with an LTVT Zoom 
 
 <tr>
 
-<td>[![external image ONeillsBridge-E-21_30-LTVT-Apollo17.JPG?size=64](files/external-739bb9df668a40505ff85ca744e53676http://ltvt.wikispaces.com/file/thumbnail/ONeillsBridge-E-21_30-LTVT-Apollo17.JPG?size=64 "external image ONeillsBridge-E-21_30-LTVT-Apollo17.JPG?size=64")](http://ltvt.wikispaces.com/file/view/ONeillsBridge-E-21_30-LTVT-Apollo17.JPG)  
+<td>![](files/ONeillsBridge-E-21_30-LTVT-Apollo17.JPG)  
 </td>
 
 <td>[![external image ONeillsBridge-32_00-LTVT.JPG?size=64](files/external-c81a234f94e6f4f6b6e6d8334e6b1c33http://ltvt.wikispaces.com/file/thumbnail/ONeillsBridge-32_00-LTVT.JPG?size=64 "external image ONeillsBridge-32_00-LTVT.JPG?size=64")](http://ltvt.wikispaces.com/file/view/ONeillsBridge-32_00-LTVT.JPG)  
