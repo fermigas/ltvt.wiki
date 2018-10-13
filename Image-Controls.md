@@ -2,11 +2,8 @@
 
 * * *
 
-# <a name="Image Controls"></a>Image Controls
-
 ## Table of Contents
 
-* [Image Controls](#Image Controls)
 * [Description](#description)
 * [Details](#details)
 
