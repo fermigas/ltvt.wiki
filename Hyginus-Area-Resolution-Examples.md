@@ -30,226 +30,202 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
 
 <tr>
 <td><a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="160" /></a></td>
-<td><a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a?</td>
+<td><a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a></td>
+<td>356  </td>
+<td>?  </td>
+<td>1883  </td>
+<td>0.60  </td>
+<td>1.5  </td>
+<td>2.5  </td>
+</tr>
 
-<td style="text-align: center;">356  
+<tr>
+<td><a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="160" /></td>
+
+<td><a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a></td>
+<td>1550  </td>
+<td>?  
 </td>
 
-<td style="text-align: center;">?  
+<td>1966  
 </td>
 
-<td style="text-align: center;">1883  
+<td>0.13  
 </td>
 
-<td style="text-align: center;">0.60  
+<td>1.4  
 </td>
 
-<td style="text-align: center;">1.5  
-</td>
-
-<td style="text-align: center;">2.5  
+<td>11  
 </td>
 
 </tr>
 
 <tr>
 
-<td>[![external image Hyginus_CLA.JPG](files/external-6e133ac01a5d142c8aa26eb2c217ff6f.JPG "external image Hyginus_CLA.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_CLA.JPG)  
+<td><a href="files/Hyginus_Declercq.JPG"><img src="files/Hyginus_Declercq.JPG" width="160" /></td>
+
+<td>
+<a href=http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/Rimae_20080215_18h00UT.html">Bart Declercq</a>  
 </td>
 
-<td style="text-align: center;">[CLA](http://www.lpi.usra.edu/resources/cla/info/d14/)  
+<td>235  
 </td>
 
-<td style="text-align: center;">1550  
+<td>?  
 </td>
 
-<td style="text-align: center;">?  
+<td>1962  
 </td>
 
-<td style="text-align: center;">1966  
+<td>0.87  
 </td>
 
-<td style="text-align: center;">0.13  
+<td>1.3  
 </td>
 
-<td style="text-align: center;">1.4  
-</td>
-
-<td style="text-align: center;">11  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image Hyginus_Declercq.JPG](files/external-f71bd7344cca39fbdb4f8c81f68fb09f.JPG "external image Hyginus_Declercq.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Declercq.JPG)  
-</td>
-
-<td style="text-align: center;">[Bart Declercq](http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/Rimae_20080215_18h00UT.html)  
-</td>
-
-<td style="text-align: center;">235  
-</td>
-
-<td style="text-align: center;">?  
-</td>
-
-<td style="text-align: center;">1962  
-</td>
-
-<td style="text-align: center;">0.87  
-</td>
-
-<td style="text-align: center;">1.3  
-</td>
-
-<td style="text-align: center;">1.5  
+<td>1.5  
 </td>
 
 </tr>
 
 <tr>
 
-<td>[![external image Hyginus_Lammel.JPG](files/external-109e649aa04b5b2df8620312f7020bb6.JPG "external image Hyginus_Lammel.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Lammel.JPG)  
+<td>
+<a href="files/Hyginus_Lammel.JPG"><img src="files/Hyginus_Lammel.JPG" width="160" />
 </td>
 
-<td style="text-align: center;">[Stefan Lammel](http://www.pbase.com/slammel/image/83960073/original)  
+<td>
+<a href="http://www.pbase.com/slammel/image/83960073/original">Stefan Lammel</a>
 </td>
 
-<td style="text-align: center;">254  
+<td>254  
 </td>
 
-<td style="text-align: center;">?  
+<td>?  
 </td>
 
-<td style="text-align: center;">1870  
+<td>1870  
 </td>
 
-<td style="text-align: center;">0.85  
+<td>0.85  
 </td>
 
-<td style="text-align: center;">1.1+  
+<td>1.1+  
 </td>
 
-<td style="text-align: center;">1.4  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image Hyginus_Pilz.JPG](files/external-aa96c93df40399c5adc581e249267b13.JPG "external image Hyginus_Pilz.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Pilz.JPG)  
-</td>
-
-<td style="text-align: center;">[Bob Pilz](http://www.pbase.com/bob_p/image/100556021/original)  
-</td>
-
-<td style="text-align: center;">200  
-</td>
-
-<td style="text-align: center;">blue  
-</td>
-
-<td style="text-align: center;">1945  
-</td>
-
-<td style="text-align: center;">1.03  
-</td>
-
-<td style="text-align: center;">1.1-  
-</td>
-
-<td style="text-align: center;">1.0  
+<td>1.4  
 </td>
 
 </tr>
 
 <tr>
 
-<td>[![external image Hyginus_Roach.JPG](files/external-53636fb957af7ca39ba5f991d7a1f464.JPG "external image Hyginus_Roach.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Roach.JPG)  
+<td>
+<a href="files/Hyginus_Pilz.JPG"><img src="files/Hyginus_Pilz.JPG" width="160" />
 </td>
 
-<td style="text-align: center;">[Ed Roach](http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg)  
+<td>
+<a href="http://www.pbase.com/bob_p/image/100556021/original">Bob Pilz</a>
 </td>
 
-<td style="text-align: center;">200  
+<td>200  
 </td>
 
-<td style="text-align: center;">?  
+<td>blue  
 </td>
 
-<td style="text-align: center;">1938  
+<td>1945  
 </td>
 
-<td style="text-align: center;">1.03  
+<td>1.03  
 </td>
 
-<td style="text-align: center;">0.9  
+<td>1.1-  
 </td>
 
-<td style="text-align: center;">0.9  
-</td>
-
-</tr>
-
-<tr>
-
-<td>[![external image Hyginus_Emond.JPG](files/external-9d0579b075c5451b6328c1801357a8c5.JPG "external image Hyginus_Emond.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_Emond.JPG)  
-</td>
-
-<td style="text-align: center;">[François Emond](http://www.lpod.org/?m=20071019)  
-</td>
-
-<td style="text-align: center;">400  
-</td>
-
-<td style="text-align: center;">?  
-</td>
-
-<td style="text-align: center;">1970  
-</td>
-
-<td style="text-align: center;">0.51  
-</td>
-
-<td style="text-align: center;">0.8  
-</td>
-
-<td style="text-align: center;">1.6  
+<td>1.0  
 </td>
 
 </tr>
 
 <tr>
 
-<td>[![external image Hyginus_Higgins.JPG](files/external-a0b14f2b03e791d5f6aef5bacb164223.JPG "external image Hyginus_Higgins.JPG")](files/Hyginus_Higgins.JPG)  
+<td><a href="files/Hyginus_Roach.JPG"><img src="files/Hyginus_Roach.JPG" width="160" /></td>
+
+<td>
+<a href="http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg">Ed Roach</a> 
 </td>
 
-<td style="text-align: center;">[Wes Higgins](http://higginsandsons.com/astro/)  
+<td>200  
 </td>
 
-<td style="text-align: center;">457  
+<td>?  
 </td>
 
-<td style="text-align: center;">?  
+<td>1938  
 </td>
 
-<td style="text-align: center;">1971  
+<td>1.03  
 </td>
 
-<td style="text-align: center;">0.45  
+<td>0.9  
 </td>
 
-<td style="text-align: center;">0.7  
-</td>
-
-<td style="text-align: center;">1.6  
+<td>0.9  
 </td>
 
 </tr>
 
+<tr>
+
+<td><a href="files/Hyginus_Emond.JPG"><img src="files/Hyginus_Emond.JPG" width="160" /></td>
+<td><a href="http://www.lpod.org/?m=20071019">François Emond</a></td>
+
+<td>400  
+</td>
+
+<td>?  
+</td>
+
+<td>1970  
+</td>
+
+<td>0.51  
+</td>
+
+<td>0.8  
+</td>
+
+<td>1.6  
+</td>
+
+</tr>
+
+<tr>
+
+<td><a href="files/Hyginus_Higgins.JPG"><img src="files/Hyginus_Higgins.JPG" width="160" /> </td>
+
+<td><a href="http://higginsandsons.com/astro/">[Wes Higgins</a></td>
+
+<td>457  
+</td>
+
+<td>?  
+</td>
+
+<td>1971  
+</td>
+
+<td>0.45  
+</td>
+
+<td>0.7  
+</td>
+
+<td>1.6  </td>
+</tr>
 </tbody>
-
 </table>
 
 *   Lunar Orbiter reference image: [![external image Hyginus_LO-IV-097H.JPG](files/external-8b14b0648d1cfe70767e453c82a3c752.JPG "external image Hyginus_LO-IV-097H.JPG")](http://ltvt.wikispaces.com/space/showimage/Hyginus_LO-IV-097H.JPG)
