@@ -2,13 +2,11 @@
 
 * * *
 
-# <a name="Obtaining Kaguya DEM data"></a>Obtaining Kaguya DEM data
 
 ## Table of Contents
 
 * [Description](#description)
 * [Kaguya DEMs](#kaguya-DEMs)
-
 
 ## <a name="description"></a>Description
 
