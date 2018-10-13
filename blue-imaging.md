@@ -48,7 +48,7 @@ As a result of these considerations, the simulations were performed using the fo
 **Table 1 : Parameters Used in Simulations**  
 
 |Simulated Wavelength|Simulated Errors at 530 nm|Aberrator Wavelength|Aberrator Mirror Diam.|Aberrator Surface Errors|
-|-----|-----|-----|-----|-----|
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |450 nm|0.25 waves|550 nm?|118 mm|0.30 waves|  
 |450 nm|1.00 waves|550 nm?|118 mm|1.18 waves|  
 |780 nm|0.25 waves|550 nm?|68 mm|0.17 waves|  
