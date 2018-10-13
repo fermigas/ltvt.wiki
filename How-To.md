@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Description](#LTVT: "description)
+* [Description](#description)
 * [Topics](#topics)
 
 ## <a name="description"></a>Description
