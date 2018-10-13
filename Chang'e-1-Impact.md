@@ -2,22 +2,18 @@
 
 * * *
 
-# <a name="Chang'e-1 Impact"></a>Chang'e-1 Impact
+## Table of Contents
 
-# Table of Contents
-
-[Chang'e-1 Impact](#Chang'e-1%20Impact)
-
-[Description](#description)
-
-[Examples](#examples)
+* [Chang'e-1 Impact](#Chang'e-1%20Impact)
+* [Description](#description)
+* [Examples](#examples)
 
 
 ## <a name="description"></a>Description
 
-As mentioned on the March 2, 2009 [Lunar Photo of the Day](https://www2.lpod.org/wiki/March_2,_2009), the impact of China's Chang'e-1 spacecraft has been [announced](http://news.xinhuanet.com/english/2009-03/01/content_10923205.htm). The date and time of impact is given as 2009 Mar 01 at 08:13 UT, and the selenographic coordinates of the impact site are given as 52.36ºE/ 1.50ºS. The following examples show how LTVT can be used to get a quick interpretation of this information  
+As mentioned on the March 2, 2009 [Lunar Photo of the Day](https://www2.lpod.org/wiki/March_2,_2009), the impact of China's Chang'e-1 spacecraft has been [announced](http://en.people.cn/90001/90781/90876/6603492.html). The date and time of impact is given as 2009 Mar 01 at 08:13 UT, and the selenographic coordinates of the impact site are given as 52.36ºE/ 1.50ºS. The following examples show how LTVT can be used to get a quick interpretation of this information  
 
-## <a name="Chang'e-1 Impact-Examples"></a>Examples
+## <a name="examples"></a>Examples
 
 _(click on the thumbnails to see full-sized LTVT screenshots)_  
 
@@ -51,9 +47,9 @@ In the Apollo image, taken on 1971 Sep 03 at 16:33 UT, the Sun is illuminating t
 
 Finally, here is a blinkable comparison between the Apollo image and one taken from Earth by British amateur Stefan Lammel in 2006 (see details at bottom of screenshot):  
 
-![external image Change1_StefanLammel.JPG](files/Change1_StefanLammel.JPG) 
+![Change1_StefanLammel.JPG](files/Change1_StefanLammel.JPG) 
 
-![external image Change1_ApolloReference_for_StefanLammel.JPG](files/Change1_ApolloReference_for_StefanLammel.JPG)  
+![Change1_ApolloReference_for_StefanLammel.JPG](files/Change1_ApolloReference_for_StefanLammel.JPG)  
 
 Clicking the thumbnail on the left opens an LTVT screenshot of Stefan's photo at a zoom of 30\. Clicking the thumbnail on the right opens a version of the Apollo photo mapped to the identical geometry with the reported coordinates of the Chang'e-1 impact marked by a small blue "+". Blinking between these (by opening them in separate windows) will show how the bright spots (fresh craters) seen in the high Sun Apollo view appear in Stefan's somewhat lower Sun view. The librations shown are those at the time of the observation (slightly different from those in the earlier thumbnails).  
 
