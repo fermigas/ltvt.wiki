@@ -4,7 +4,7 @@
 
 ## <a name="DEM Options-Description"></a>Description
 
-This submenu provides options that permit users to customize the way synthetic images of the Moon are generated from [digital height data](Digital%20Topography). This menu is available in the [LTVT_v0_20](LTVT%20Download.html) and later, where it is found under [Tools](Tools%20menu) at the top of the [Main Screen](Main%20Screen). One other control essential for drawing DEM simulations -- the choice between two-dimensional and three-dimension rendering -- is made by a checkbox, just above the **DEM** button, on that screen.  
+This submenu provides options that permit users to customize the way synthetic images of the Moon are generated from [digital height data](Digital%20Topography). This menu is available in the [LTVT_v0_20](LTVT%20Download) and later, where it is found under [Tools](Tools%20menu) at the top of the [Main Screen](Main%20Screen). One other control essential for drawing DEM simulations -- the choice between two-dimensional and three-dimension rendering -- is made by a checkbox, just above the **DEM** button, on that screen.  
 
 ## <a name="DEM Options-Details"></a>Details
 
