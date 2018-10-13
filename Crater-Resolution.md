@@ -2,8 +2,7 @@
 
 * * *
 
-# Table of Contents
-
+## Table of Contents
 
 * [Description](description)
 * [Empirical Result](#empirical-result)
