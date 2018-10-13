@@ -11,10 +11,10 @@
 
 ## <a name="Description"></a>Description
 
-See [the-Moon Wiki](http://the-moon.wikispaces.com/Promontorium+Olivium#Additional).  
+See [the-Moon Wiki](http://the-moon.us/wiki/Promontorium_Olivium#Additional).  
 
 Wilkin's drawing and K.C. Pau Image:  
-[![external image Crisium%2520Bridge%2520-%2520KCPau-rotated.jpg?size=64](files/external-cfe8a0fbd455b3c329e522377f747f87http://ltvt.wikispaces.com/file/thumbnail/Crisium%2520Bridge%2520-%2520KCPau-rotated.jpg?size=64 "external image Crisium%2520Bridge%2520-%2520KCPau-rotated.jpg?size=64")](http://ltvt.wikispaces.com/file/view/Crisium%2520Bridge%2520-%2520KCPau-rotated.jpg)  
+![](files/Crisium%2520Bridge%2520-%2520KCPau-rotated.jpg)  
 
 ## <a name="Images-Displayed"></a>Images Displayed
 
