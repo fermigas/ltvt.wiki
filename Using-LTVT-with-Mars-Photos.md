@@ -6,7 +6,7 @@
 
 * [Description](#Description)</div>
 * [Details](#Details)</div>
-  * [Set Up Steps](#Set Up Steps)</div>
+  * [Set Up Steps](#Set-Up-Steps)</div>
 
 ## <a name="Description"></a>Description
 
