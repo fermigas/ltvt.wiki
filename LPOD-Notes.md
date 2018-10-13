@@ -1,53 +1,52 @@
 # Table of Contents
 
-* [Description](#LPOD Notes-Description)</div>
-* [Using the LTVT Calibrations](#LPOD Notes-Using the LTVT Calibrations)</div>
-* [Specific LPOD's](#LPOD Notes-Specific LPOD's)</div>
-   * [4 August 2008](#LPOD Notes-Specific LPOD's-4 August 2008)</div>
-   * [24 July 2008](#LPOD Notes-Specific LPOD's-24 July 2008)</div>
-   * [23 July 2008](#LPOD Notes-Specific LPOD's-23 July 2008)</div>
-   * [17-18 July 2008](#LPOD Notes-Specific LPOD's-17-18 July 2008)</div>
-   * [14 July 2008](#LPOD Notes-Specific LPOD's-14 July 2008)</div>
-   * [2 July 2008](#LPOD Notes-Specific LPOD's-2 July 2008)</div>
-   * [29 June 2008](#LPOD Notes-Specific LPOD's-29 June 2008)</div>
-   * [25 June 2008](#LPOD Notes-Specific LPOD's-25 June 2008)</div>
-   * [24 June 2008](#LPOD Notes-Specific LPOD's-24 June 2008)</div>
-   * [23 June 2008](#LPOD Notes-Specific LPOD's-23 June 2008)</div>
-   * [22 June 2008](#LPOD Notes-Specific LPOD's-22 June 2008)</div>
-   * [20 June 2008](#LPOD Notes-Specific LPOD's-20 June 2008)</div>
-   * [18 June 2008](#LPOD Notes-Specific LPOD's-18 June 2008)</div>
-   * [15 June 2008](#LPOD Notes-Specific LPOD's-15 June 2008)</div>
+* [Description](#description)</div>
+* [Using the LTVT Calibrations](#using-the-LTVT-calibrations)</div>
+* [Specific LPOD's](#specific-LPODs)</div>
+   * [4 August 2008](#4-August-2008)</div>
+   * [24 July 2008](#24-July-2008)</div>
+   * [23 July 2008](#3-July 2008)</div>
+   * [17-18 July 2008](#17-18-July 2008)</div>
+   * [14 July 2008](#14-July-2008)</div>
+   * [2 July 2008](#2-July-2008)</div>
+   * [29 June 2008](#29-June-2008)</div>
+   * [25 June 2008](#25-June-2008)</div>
+   * [24 June 2008](#24-June-2008)</div>
+   * [23 June 2008](#23-June-2008)</div>
+   * [22 June 2008](#22-June-2008)</div>
+   * [20 June 2008](#20-June-2008)</div>
+   * [18 June 2008](#18-June-2008)</div>
+   * [15 June 2008](#15-June-2008)</div>
 
-
-## <a name="LPOD Notes-Description"></a>Description
+## <a name="description"></a>Description
 
 This page may, from time to time, provide files and images which may help in the interpretation or analysis of images appearing in Chuck Wood's [Lunar Picture of the Day](http://the-moon.wikispaces.com/LPOD).  
 
-## <a name="LPOD Notes-Using the LTVT Calibrations"></a>Using the LTVT Calibrations
+## <a name="using-the-LTVT-calibrations"></a>Using the LTVT Calibrations
 
 LTVT calibration data related to the LPOD's is supplied in the form of a **Calibration Data File** and a **URL List** specifying the web addresses of the images that were calibrated.  
 
-You can use these two lists either together or separately to automatically download the images and optionally create a customized calibration data file using the LTVT [Image Grabber](Image%20Grabber.html). To do this, you need to first download the two files to your hard drive. Using the URL list alone, you can automatically download to a folder of your choice all the images in the list; but you will have to hand-edit the calibration data to point to the folder in which you placed them if it is different from the one in the provided calibration data file. In its [Cal Data Mode](Image%20Grabber%20-%20Cal%20Data%20Mode.html), the _Image Grabber_ allows you to automatically create a customized calibration data file that points to the image destination folder without the need for any hand-editing. You are also free to copy and paste the calibration lines into any other LTVT calibration data file.  
+You can use these two lists either together or separately to automatically download the images and optionally create a customized calibration data file using the LTVT [Image Grabber](Image%20Grabber). To do this, you need to first download the two files to your hard drive. Using the URL list alone, you can automatically download to a folder of your choice all the images in the list; but you will have to hand-edit the calibration data to point to the folder in which you placed them if it is different from the one in the provided calibration data file. In its [Cal Data Mode](Image%20Grabber%20-%20Cal%20Data%20Mode), the _Image Grabber_ allows you to automatically create a customized calibration data file that points to the image destination folder without the need for any hand-editing. You are also free to copy and paste the calibration lines into any other LTVT calibration data file.  
 
 In either case, to actually view the images in LTVT you will need to:  
 
-1.  Use the [File Associations Menu](File%20Associations%20Menu.html) (under [Files](Files%20menu.html) in the upper left of the [Main Screen](Main%20Screen.html)) to specify the cal data file containing the LPOD photo calibration as the current **Calibrated Photos** file.
-2.  Also under [Files](Files%20menu.html), select the [Load a calibrated photo..](Calibrated%20Photo%20Selection.html) option.
+1.  Use the [File Associations Menu](File%20Associations%20Menu) (under [Files](Files%20menu) in the upper left of the [Main Screen](Main%20Screen)) to specify the cal data file containing the LPOD photo calibration as the current **Calibrated Photos** file.
+2.  Also under [Files](Files%20menu), select the [Load a calibrated photo..](Calibrated%20Photo%20Selection) option.
 3.  Uncheck the **Sort** and **Filter** boxes at the top of that window, and then click **_List Photos_**. You should see the calibrated photo names listed in the order they appear in the cal data file.
 4.  Highlight the image you are interested in, and you should see a thumbnail of it in the upper right.
-5.  Click **_Select_** to display it in the LTVT [Main Screen](Main%20Screen.html).
+5.  Click **_Select_** to display it in the LTVT [Main Screen](Main%20Screen).
 
 Note: If you don't wish to download all the images mentioned in the URL List, you can use any simple text processor (such as Notepad or WordPad) to delete the ones you don't want; or, you can put a "*" in front of the unwanted lines, which turns them into comments.  
 
 * * *
 
-## <a name="LPOD Notes-Specific LPOD's"></a>Specific LPOD's
+## <a name="specific-LPODs"></a>Specific LPOD's
 
 * * *
 
 <a name="4Aug2008"></a><a name="x4Aug2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-4 August 2008"></a>4 August 2008
+### <a name="4-August-2008"></a>4 August 2008
 
 *   The [August 4](http://lpod.wikispaces.com/August%204%2C%202008) LPOD compares [Bailly](http://the-moon.wikispaces.com/Bailly) with the neighboring [Schiller-Zucchius Basin](http://the-moon.wikispaces.com/Schiller-Zucchius%20Basin). To visualize the ring structure of the two it is helpful to use LTVT to generate accurate aerial views of the two at the same scale. The following show rectified versions of the relevant sections of Bob Pilz' [LPOD photo](http://www.pbase.com/bob_p/image/101086072/original), and also, for comparison, the same regions as they appear in a [full disk image](http://www.muk.uni-hannover.de/~theusner/mond/20031019/mond_20031019_0404-0435utc_55tb_s.jpg) from 19 October 2003, with slightly higher Sun, by [Michael Theusner](http://www.muk.uni-hannover.de/~theusner/mond/). The images are shown north up (as opposed to the LPOD which is south-up).
 
@@ -93,7 +92,7 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 *   _(click on the thumbnails to see the full-sized images)_
 
-*   The principal rings of Schiller-Zucchius have been drawn on Bob's image using the Basin Rings list available in the LTVT [dot files](dot%20files.html). If Bailly has inner rings, they are very subdued by comparison.
+*   The principal rings of Schiller-Zucchius have been drawn on Bob's image using the Basin Rings list available in the LTVT [dot files](dot%20files). If Bailly has inner rings, they are very subdued by comparison.
 
 *   For further comparison, here are the rings of Schiller-Zucchius as they were identified on map [E8](http://www.glrgroup.eu/old/domes/mapdome/e8.htm) in the [Quad Map series](http://the-moon.wikispaces.com/Quad%20Maps) of the _[System of Lunar Craters](http://the-moon.wikispaces.com/System%20of%20Lunar%20Craters)_, shown with the same scale and orientation.
 
@@ -109,7 +108,7 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 <a name="24Jul2008"></a><a name="x24Jul2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-24 July 2008"></a>24 July 2008
+### <a name="24-July-2008"></a>24 July 2008
 
 *   The [July 24](http://lpod.wikispaces.com/July%2024%2C%202008) LPOD mentions at the end a somewhat mysterious "faint, bright and slightly squiggly line" running north from [Mons Hansteen](http://the-moon.wikispaces.com/Mons%20Hansteen). The following images suggest (because it catches the light at sunrise and is bathed in shadow at sunset) that it lies on the downslope between two regions at slightly different elevations, and is therefore presumably a flow front rather than a rille.
 
@@ -121,22 +120,22 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 *   _Note_: Sun angles are evaluated at 49.2°W/10.8°S, one of the few points on the smaller ridge that is clearly visible in the Lunar Orbiter view. Most of the remainder is obscured by blemishes on the film.
 
-*   The present LTVT website provides calibration data and download locations from all images from the _[Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html)_. The Lunar Orbiter IV image displayed here, and the calibration data for it, can be found under [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites.html)
+*   The present LTVT website provides calibration data and download locations from all images from the _[Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas)_. The Lunar Orbiter IV image displayed here, and the calibration data for it, can be found under [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites)
 
 <a name="23Jul2008"></a><a name="x23Jul2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-23 July 2008"></a>23 July 2008
+### <a name="23-July-2008"></a>23 July 2008
 
-*   The [July 23](http://lpod.wikispaces.com/July%2023%2C%202008) LPOD features a yellow line drawn through a segment of the Rheita Valley. This line is actually a great circle which was drawn on the Earth-based image using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool.html). A great circle is created by setting the the circle diameter to 5458 km (half the lunar circumference), and adjusting the longitude and latitude of its center to place it in the desired position. In the present case, the center of the yellow circle is at 117°E/25°N. This alignment was arrived at by zooming in on the southern segment of the valley in the Minsk full disk image, and choosing the nearest round numbers than created a line parallel to the axis of the valley. Mare Nectaris was not visible at the time, so the fact that the line passes turns out to pass so closely through its center was not forced.
+*   The [July 23](http://lpod.wikispaces.com/July%2023%2C%202008) LPOD features a yellow line drawn through a segment of the Rheita Valley. This line is actually a great circle which was drawn on the Earth-based image using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool). A great circle is created by setting the the circle diameter to 5458 km (half the lunar circumference), and adjusting the longitude and latitude of its center to place it in the desired position. In the present case, the center of the yellow circle is at 117°E/25°N. This alignment was arrived at by zooming in on the southern segment of the valley in the Minsk full disk image, and choosing the nearest round numbers than created a line parallel to the axis of the valley. Mare Nectaris was not visible at the time, so the fact that the line passes turns out to pass so closely through its center was not forced.
 
-*   Later the identical yellow line was drawn on a series of independently calibrated [Lunar Orbiter](Lunar%20Orbiter.html) photos to check that it was roughly in the right direction:
+*   Later the identical yellow line was drawn on a series of independently calibrated [Lunar Orbiter](Lunar%20Orbiter) photos to check that it was roughly in the right direction:
     *   [![external image 23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-184H.JPG](files/external-9f02f9060c4cc068a527322a36d3152c.JPG "external image 23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-184H.JPG")](http://ltvt.wikispaces.com/space/showimage/23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-184H.JPG) [![external image 23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-059H.JPG](files/external-392c4c5aad6dd5199e1dd0c92cfae51c.JPG "external image 23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-059H.JPG")](http://ltvt.wikispaces.com/space/showimage/23Jul2008LPOD_MalletValleyGreatCircle_LO-IV-059H.JPG) [![external image 23Jul2008LPOD_RheitaValleyAngle_LO-IV-064H.JPG](files/external-30439292b85c4cb4d78111bcc858b448.JPG "external image 23Jul2008LPOD_RheitaValleyAngle_LO-IV-064H.JPG")](http://ltvt.wikispaces.com/space/showimage/23Jul2008LPOD_RheitaValleyAngle_LO-IV-064H.JPG) [![external image 23Jul2008LPOD_RheitaValleyGreatCircles_on_BasinList.JPG](files/external-a7c2dabaa74cf1f91c0257302caeb8b9.JPG "external image 23Jul2008LPOD_RheitaValleyGreatCircles_on_BasinList.JPG")](http://ltvt.wikispaces.com/space/showimage/23Jul2008LPOD_RheitaValleyGreatCircles_on_BasinList.JPG) _(click for full-sized images)_
 
 *   The image at the left shows where the line falls on [LO-IV-184H](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4184), while the second one shows it on [LO-IV-059H](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4059). In both cases it appears to closely parallel the southern edge of the valley.
 
 *   The third image is based on [LO-IV-064H](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4064), and adds an aqua line parallel to the axis of the northern part of Vallis Rheita. The center of the aqua great circle is at 107°E/32°N, and the angle between them, at their point of intersection is 11.2±1.0°.
 
-*   The final image shows both these circles on a full disk image centered over the point where they cross. The background image is the USGS Shaded Relief map (Vallis Rheita is barely visible), and superimposed on this are circles representing the major impact basins in Chuck Wood's [list](http://www.lpod.org/cwm/DataStuff/Lunar%20Basins.htm) (available as an LTVT [dot file](dot%20file.html)). Note that these are somewhat different from the blue circles for Mare Nectaris shown in the LPOD, which were empirically determined, using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool.html) on the Minsk photo. The parameters used were:
+*   The final image shows both these circles on a full disk image centered over the point where they cross. The background image is the USGS Shaded Relief map (Vallis Rheita is barely visible), and superimposed on this are circles representing the major impact basins in Chuck Wood's [list](http://www.lpod.org/cwm/DataStuff/Lunar%20Basins.htm) (available as an LTVT [dot file](dot%20files)). Note that these are somewhat different from the blue circles for Mare Nectaris shown in the LPOD, which were empirically determined, using the LTVT [Circle Drawing Tool](Circle%20Drawing%20Tool) on the Minsk photo. The parameters used were:
     *   Inner ring: 34.46°E/15.82°S center, 441 km diam
     *   Outer ring: 34.91°E/15.38°S center, 873 km dia
 *   For those who may be interested, here is the calibration data for the Minsk image featured in the LPOD:
@@ -145,11 +144,11 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 *   And here is a URL list pointing to, and describing, the image file itself (image size is approx. 2 MB):
     *   [23Jul2008_LPOD_URL_list.txt](files/23Jul2008_LPOD_URL_list.txt) (1 kb; rev. 22 Jul 2008)
 
-*   URL's and calibration data for all the Lunar Orbiter images mentioned above can be found on the [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites.html) page. To automatically retrieve them, you can copy and paste the calibrations and URL's for whichever ones you may be interested in into the above lists.
+*   URL's and calibration data for all the Lunar Orbiter images mentioned above can be found on the [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites) page. To automatically retrieve them, you can copy and paste the calibrations and URL's for whichever ones you may be interested in into the above lists.
 
 <a name="18Jul2008"></a><a name="x18Jul2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-17-18 July 2008"></a>17-18 July 2008
+### <a name="17-18-July-2008"></a>17-18 July 2008
 
 *   The [July 17](http://lpod.wikispaces.com/July%2017%2C%202008) and [July 18](http://lpod.wikispaces.com/July%2018%2C%202008) LPOD's feature computer-generated images of the crater [Tycho](http://the-moon.wikispaces.com/Tycho) produced using newly-acquired data from the [Kaguya](http://the-moon.wikispaces.com/Kaguya) spacecraft. Although the [Kaguya website](http://wms.selene.jaxa.jp/index_j.html) (What's New - 2008/07/16) identifies the July 18 LPOD image as a view of Tycho's southwest wall, and shows a red rectangle at that position, this image ([View C](http://wms.selene.jaxa.jp/data/jpn/tc/012/tc_012_c.html) -- 1:08 into the 1:59 long flyover sequence -- [downloadable](http://wms.selene.jaxa.jp/data/jpn/tc/012/tycho_20mbps.zip) as a 286 MB zipped MPEG file from the Kaguya site) is actually an oblique view of the central west wall (i.e., north of the indicated position) looking north. Although the Lunar Orbiter images of Tycho obtained in the 1960's were taken with a considerably different lighting, the elongated mesa in the lower left of the July 18 LPOD (that looks like the flat deck of a boat with its prow pointed northward) can be easily spotted in the medium resolution view of [LO-V-125M](http://lpod.org/coppermine/displayimage.php?pos=-3555):
     *   [![external image Tycho_LO-V-125M_Kaguya_View_C.JPG](files/external-48f72df8b8c48376d8867421f81a9983.JPG "external image Tycho_LO-V-125M_Kaguya_View_C.JPG")](http://ltvt.wikispaces.com/space/showimage/Tycho_LO-V-125M_Kaguya_View_C.JPG) _(click for full-sized image -- the approximate locus of the LPOD view is indicated by the red arrows)_
@@ -185,13 +184,13 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 *   And here is a URL list pointing to, and describing, the image files mentioned in the calibrations (the approximate image sizes are indicated in the list):
     *   [18Jul2008_LPOD_URL_list.txt](files/18Jul2008_LPOD_URL_list.txt) (1 kb; rev. 19 Jul 2008)  
-    These are extracted from the calibrations given on the [Lunar Orbiter](Lunar%20Orbiter.html) and [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites.html) pages. The subsequent frames (LO-V-126, LO-V-127, and LO-V-128) move incrementally north, with the high resolution swaths covering the north rim of Tycho and the area slightly to its north where the last [Surveyor spacecraft](http://en.wikipedia.org/wiki/Surveyor_7) landed in 1968.  
+    These are extracted from the calibrations given on the [Lunar Orbiter](Lunar%20Orbiter) and [Lunar Orbiter Composites](Lunar%20Orbiter%20Composites) pages. The subsequent frames (LO-V-126, LO-V-127, and LO-V-128) move incrementally north, with the high resolution swaths covering the north rim of Tycho and the area slightly to its north where the last [Surveyor spacecraft](http://en.wikipedia.org/wiki/Surveyor_7) landed in 1968.  
 
     Unfortunately the Kaguya images cannot be opened and explored with LTVT because the date, time and observing point are not specified.
 
 <a name="14Jul2008"></a><a name="x14Jul2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-14 July 2008"></a>14 July 2008
+### <a name="14-July-2008"></a>14 July 2008
 
 *   The [July 14](http://lpod.wikispaces.com/July%2014%2C%202008) LPOD used the same Earth-based image as the July 2nd LPOD, but concentrated on a different region along the northwest limb. One of the comments asked about the state of [libration](http://the-moon.wikispaces.com/Librations) of that portion of the Moon's limb. The following images show how LTVT can be used to investigate such questions.
     *   [![external image 14Jul2008_LPOD_Libration_annotated_LTVT.JPG](files/external-f9b200a8efe429f3610c1ff06e4023a6.JPG "external image 14Jul2008_LPOD_Libration_annotated_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/14Jul2008_LPOD_Libration_annotated_LTVT.JPG) [![external image 14Jul2008_LPOD_Aerial_Limb_view_LTVT.JPG](files/external-93b5b1f03bd009a40aad70721a906f6f.JPG "external image 14Jul2008_LPOD_Aerial_Limb_view_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/14Jul2008_LPOD_Aerial_Limb_view_LTVT.JPG) _(click for full-sized images)_
@@ -202,15 +201,15 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 *   The right-hand image shows another way to interpret how the visibility of the features near this part of the limb are affected by libration. It is an aerial view centered on Lavoisier A. The white lines represents the mean lunar limb, which is the "normal" limit of visibility (when the libration is zero). The aqua line was generated with the Circle Drawing Tool, and represents the theoretical limit visible on this occasion. It is produced by setting the center of the circle to the coordinates of the sub-observer point and setting the diameter to 5445 km (slightly less than half the lunar circumference). As the result shows, a wedge of the lunar landscape that would not normally be visible finds its way to the sensor in the lower part of the scene, but near the top we see to about the same limit as we would with zero libration. It is comforting to see that the actual observed data "runs out" quite close to the theoretical acqua line.
 
-*   Yet another way to express the state of libration -- and in some ways the most useful of all -- is to state how far a particular feature of interest is onto the visible, and how this compares to its normal distance. Features more than 90° for the apparent center will not normally be visible. With LTVT this information can be easily obtained by setting the [Reference Point](Setting%20reference%20point.html) on the feature of interest displayed in the correct geometry for the date and time, then using the [Go To tool](Go%20To%20tool.html) function to move first to (longitude = 0, latitude =0) then to (X = 0, Y = 0). In the first case, the mouse readout (when pointed at the center of the screen) will display the angular distance from the reference point to the center of the longitude/latitude grid. This is the "normal" distance for that feature. In the second case, it will display the distance from the same reference point to the apparent center of the observed disk -- the actual distance.
+*   Yet another way to express the state of libration -- and in some ways the most useful of all -- is to state how far a particular feature of interest is onto the visible, and how this compares to its normal distance. Features more than 90° for the apparent center will not normally be visible. With LTVT this information can be easily obtained by setting the [Reference Point](Setting%20reference%20point) on the feature of interest displayed in the correct geometry for the date and time, then using the [Go To tool](Go%20To%20tool) function to move first to (longitude = 0, latitude =0) then to (X = 0, Y = 0). In the first case, the mouse readout (when pointed at the center of the screen) will display the angular distance from the reference point to the center of the longitude/latitude grid. This is the "normal" distance for that feature. In the second case, it will display the distance from the same reference point to the apparent center of the observed disk -- the actual distance.
 
 *   In the present case, for example, the normal distance for [Ulugh Beigh](http://the-moon.wikispaces.com/Ulugh%20Beigh) (81.9°W/32.7°N) is 83.20° from disk center. In the Minsk photo it is 80.25° from the projected center, or about 3.0° closer than normal. [Dechen](http://the-moon.wikispaces.com/Dechen) (68.2°W/46.1°N), on the other hand, is 75.08° from the official disk center, but 74.25° from the actual center of the Minsk photo. Because it is closer to the "pivot" point for this libration, it is slightly less 1.0° more onto the visible disk than normal. Features still farther to the north will be less far onto the disk than "normal".
 
-*   The LTVT [Libration Tabulator](Libration%20Tabulator.html) provides a convenient way for determining how far any particular feature is from the Moon's apparent center as seen from a given location on Earth at a given moment, and for predicting past and future times when it can be observed at extreme distances.
+*   The LTVT [Libration Tabulator](Libration%20Tabulator) provides a convenient way for determining how far any particular feature is from the Moon's apparent center as seen from a given location on Earth at a given moment, and for predicting past and future times when it can be observed at extreme distances.
 
 <a name="2Jul2008"></a><a name="x2Jul2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-2 July 2008"></a>2 July 2008
+### <a name="2-July-2008"></a>2 July 2008
 
 *   Here is an LTVT calibration for both the [July 2 LPOD](http://lpod.wikispaces.com/July%202%2C%202008) photo of Mare Orientale and for the larger original version covering the entire Moon, plus some related images described below:
     *   [02Jul2008_LPOD_LTVT_Calibrations.txt](files/02Jul2008_LPOD_LTVT_Calibrations.txt) (3 kb; rev. 2 Jul 2008)
@@ -228,7 +227,7 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 *   [Orientale_Peaks--LTVT_Dot_File.csv](files/Orientale_Peaks--LTVT_Dot_File.csv) (1 kb; rev. 2 Jul 2008)
 
-*   The fine blue line is where the limb seen from Earth would be expected to fall. This was added using the [Circle Drawing Tool](Circle%20Drawing%20Tool.html) to inscribe a circle with a diameter of 5445 km centered on Yuri _et al._'s sub-earth point. Although the line looks straight it really curves down at the edges. In essence, this is the overhead view of the limb and the Earth-based view is the "cross-section" seen at nearly 90° from this.
+*   The fine blue line is where the limb seen from Earth would be expected to fall. This was added using the [Circle Drawing Tool](Circle%20Drawing%20Tool) to inscribe a circle with a diameter of 5445 km centered on Yuri _et al._'s sub-earth point. Although the line looks straight it really curves down at the edges. In essence, this is the overhead view of the limb and the Earth-based view is the "cross-section" seen at nearly 90° from this.
     *   [![external image 02Jul2008LPOD-LunarOrbiter_View_LTVT.JPG](files/external-31911c9e548d803981db0dbb6fe890a0.JPG "external image 02Jul2008LPOD-LunarOrbiter_View_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/02Jul2008LPOD-LunarOrbiter_View_LTVT.JPG) [![external image 02Jul2008LPOD_View_LTVT.JPG](files/external-5261a8bf589baf7bcb63635a2feeb6e8.JPG "external image 02Jul2008LPOD_View_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/02Jul2008LPOD_View_LTVT.JPG) _(click for full-sized images)_
 *   As shown in the image on the right, the identification of the features becomes more evident when dots representing the expected locations of the same features are superimposed on both. Features will fall along the same radial lines in both views, although some way be a little closer to or farther from the limb because LTVT does not properly account for their differences in height.
 
@@ -246,7 +245,7 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 
 <a name="29Jun2008"></a><a name="x29Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-29 June 2008"></a>29 June 2008
+### <a name="29-June-2008"></a>29 June 2008
 
 *   Here is an LTVT calibration for both the LPOD and larger orginal versions of Paolo's image:
     *   [29Jun2008_LPOD_LTVT_Calibrations.txt](files/29Jun2008_LPOD_LTVT_Calibrations.txt) (2 kb; rev. 29 Jun 2008)
@@ -254,13 +253,13 @@ Note: If you don't wish to download all the images mentioned in the URL List, yo
 *   and here is a URL list pointing to the image files that were calibrated (the images themselves are 169 and 677 kb):
     *   [29Jun2008_LPOD_URL_list.txt](files/29Jun2008_LPOD_URL_list.txt) (1 kb; rev. 29 Jun 2008)
 
-Paolo's high-sun view can be profitably compared to Plate cii from the [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html) and to the Clementine basemap [texture files](texture%20files.html). See those pages for directions on how to obtain calibrated vesions of them.  
+Paolo's high-sun view can be profitably compared to Plate cii from the [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas) and to the Clementine basemap [texture files](texture%20files). See those pages for directions on how to obtain calibrated versions of them.  
 
 * * *
 
 <a name="25Jun2008"></a><a name="x25Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-25 June 2008"></a>25 June 2008
+### <a name="25-June-2008"></a>25 June 2008
 
 The [June 25 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2025%2C%202008) is cropped from [an image](http://www.pbase.com/slammel/image/99148633/original) by Stefan Lammel. The main subject of the LPOD is how a small [sinuous rille](http://the-moon.wikispaces.com/rima) visible in this outstanding image differs from its visibility in earlier imagery from space and Earth.  
 
@@ -278,7 +277,7 @@ From left to right these are segments from:
 
 It's interesting to note that although the interpretation of the surface features in the USGS Map is based on the Lunar Orbiter imagery, the [underlying map](http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac26/) (completed in March, 1967) is based on earlier photos taken from Earth and the placement of the features is not entirely accurate. The two gray "Em" geologic "units" straddling the rille indicate relatively fresh and dark [mare](http://the-moon.wikispaces.com/mare) areas, apparently identified in higher sun angle photos. The larger purplish areas around these are interpreted as older mare flows.  
 
-Using the LTVT dot file representing the [2005 GLR Dome Catalog](dot%20files.html), it's easy to see that two of the outcrops visible in this part of Stefan's photo are listed in it as "Alexander 3 and 4" with a third listed below it.  
+Using the LTVT dot file representing the [2005 GLR Dome Catalog](dot%20files), it's easy to see that two of the outcrops visible in this part of Stefan's photo are listed in it as "Alexander 3 and 4" with a third listed below it.  
 
 *   [![external image Alexander_sinuous_rille_with_GLR_domes.JPG](files/external-306958b428f5a85ee4e0aeca176edeef.JPG "external image Alexander_sinuous_rille_with_GLR_domes.JPG")](http://ltvt.wikispaces.com/space/showimage/Alexander_sinuous_rille_with_GLR_domes.JPG)
 
@@ -294,15 +293,15 @@ For those who would like to explore the images mentioned above more carefully
 
 *   _Note: the URL and Cal Files use the rather long and unwieldy names assigned to Stefan's images by the PBASE web server. Feel free to change the names of the downloaded files to something more meaningful -- but if you do, be sure to edit the names in the Cal File to match!_
 
-Calibration data and a URL for the 1967 image can be found on the _[Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html)_ page, while the Lunar Orbiter image (and a calibration for it) are available on the [Lunar Orbiter composites](Lunar%20Orbiter%20composites.html) page. This area is also visible in Lunar Orbiter frame [LO-IV-091H2](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4091), but parts of the rille are marred by development blemishes on that frame.  
+Calibration data and a URL for the 1967 image can be found on the _[Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas)_ page, while the Lunar Orbiter image (and a calibration for it) are available on the [Lunar Orbiter composites](Lunar%20Orbiter%20composites) page. This area is also visible in Lunar Orbiter frame [LO-IV-091H2](http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4091), but parts of the rille are marred by development blemishes on that frame.  
 
 * * *
 
 <a name="24Jun2008"></a><a name="x24Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-24 June 2008"></a>24 June 2008
+### <a name="24-June-2008"></a>24 June 2008
 
-The [June 24 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2024%2C%202008) involves an image created from a [Lunar Orbiter Composite](Lunar%20Orbiter%20Composites.html) using LTVT.  
+The [June 24 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2024%2C%202008) involves an image created from a [Lunar Orbiter Composite](Lunar%20Orbiter%20Composites) using LTVT.  
 
 *   Here is an LTVT calibration for both the full Lunar Orbiter frame (LO-IV-191H) of which a small part is shown on the LPOD:
     *   [24Jun2008_LPOD_CalibrationData.txt](files/24Jun2008_LPOD_CalibrationData.txt) (1 kb; rev. 23 Jun 2008)
@@ -310,13 +309,13 @@ The [June 24 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2024%2C%202008) in
 *   and here is a URL list pointing to the image file that were calibrated (the image itself is about a 7 MB download):
     *   [24Jun2008_LPOD_URL_List.txt](files/24Jun2008_LPOD_URL_List.txt) (1 kb; rev. 23 Jun 2008)
 
-Note: these lines were extracted from the much larger set of calibration data for all the [Lunar Orbiter Composite](Lunar%20Orbiter%20Composites.html) images on this site  
+Note: these lines were extracted from the much larger set of calibration data for all the [Lunar Orbiter Composite](Lunar%20Orbiter%20Composites) images on this site  
 
 * * *
 
 <a name="23Jun2008"></a><a name="x23Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-23 June 2008"></a>23 June 2008
+### <a name="23-June-2008"></a>23 June 2008
 
 The [June 23 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2023%2C%202008) is cropped from an image by François Emond in the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-3513). Part of the discussion involved the existence or non-existence of [rilles](http://the-moon.wikispaces.com/rima) inside the crater [Geminus](http://the-moon.wikispaces.com/Geminus). Comparison of François' image with two older maps of the region showed that a prominent rille system to the southeast of Geminus was formerly known as [Rima Burckhardt](http://the-moon.wikispaces.com/Rima%20Burckhardt) I.  
 
@@ -339,7 +338,7 @@ It is also possible to use the calibration to make depth estimates from Françoi
 
 <a name="22Jun2008"></a><a name="x22Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-22 June 2008"></a>22 June 2008
+### <a name="22-June-2008"></a>22 June 2008
 
 *   Here is an LTVT calibration for both the LPOD and uncropped versions of Paolo's image:
     *   [22Jun2008_LPOD_LTVT_Calibrations.txt](files/22Jun2008_LPOD_LTVT_Calibrations.txt) (2 kb; rev. 21 Jun 2008)
@@ -351,17 +350,17 @@ It is also possible to use the calibration to make depth estimates from Françoi
 
 <a name="20Jun2008"></a><a name="x20Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-20 June 2008"></a>20 June 2008
+### <a name="20-June-2008"></a>20 June 2008
 
 The [June 20 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2020%2C%202008) consists of a series of still images of the nearly Full Moon rising over the ruins of an ancient temple on Cape Sunion in Greece on the evening of June 18th. The following shows how LTVT can be used to estimate the observing circumstances and the probable time at which the photos were taken.  
 
 First it is necessary to estimate where the images were taken from. The [Wikipedia](http://en.wikipedia.org/wiki/Cape_Sounion) and the [Falling Rain](http://www.fallingrain.com/world/GR/0/Kato_Sounion.html) meteorological service are two possible sources of such information. They indicate that Cape Sunion is located roughly at 24.02°E/37.66°N.  
 
-To inform LTVT of this, one clicks the **Change location** button at "1" in the [Main Screen](Main%20Screen.html) as shown here:  
+To inform LTVT of this, one clicks the **Change location** button at "1" in the [Main Screen](Main%20Screen) as shown here:  
 ![Cape_Sunion_Example-controls_annotated.JPG](files/Cape_Sunion_Example-controls_annotated.JPG "Cape_Sunion_Example-controls_annotated.JPG")  
 This brings up a location selection dialog in which the actual data are entered:  
 ![Cape_Sunion_location-annotated-reduced.JPG](files/Cape_Sunion_location-annotated-reduced.JPG "Cape_Sunion_location-annotated-reduced.JPG")  
-Next one enters a trial time at "2" in the [Main Screen](Main%20Screen.html), as illustrated above, and clicks **Compute Geometry** (3) which produces the following output in the upper right corner of the screen:  
+Next one enters a trial time at "2" in the [Main Screen](Main%20Screen), as illustrated above, and clicks **Compute Geometry** (3) which produces the following output in the upper right corner of the screen:  
 ![Cape_Sunion_Geometry_Output-annotated.GIF](files/Cape_Sunion_Geometry_Output-annotated.GIF "Cape_Sunion_Geometry_Output-annotated.GIF")  
 With a little trial and error one can find the time (18:06 UT) such that the elevation of the Moon's center with respect to the horizontal is zero. Since the Moon appears to be in a roughly horizontal direction at the start of the sequence, this must be roughly when the photos were taken (when the predicted direction is horizontal, the Moon's actual observed position is a little above that, since atmospheric refraction raises the Moon by about one diameter). Next to this we see that the Sun was 3.8° below the horizon. The "az" (for "azimuth") are the clock angles of these objects relative to a line drawn to the north. The Moon would have been seen rising in the south-east, while the Sun was setting in the north-west.  
 
@@ -377,7 +376,7 @@ A final thing that's important to note is that when the Moon (or Sun) is this lo
 
 <a name="18Jun2008"></a><a name="x18Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-18 June 2008"></a>18 June 2008
+### <a name="18-June-2008"></a>18 June 2008
 
 There was some discussion on the [June 18 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2018%2C%202008) about whether or not the ridges in Stephen Sharpley's image have names or not. The following shows how LTVT can be used to determine the IAU names of the features displayed in any image.  
 
@@ -391,13 +390,13 @@ There was some discussion on the [June 18 LPOD](http://the-moon.wikispaces.com/L
     [![external image 18Jun2008_LPOD_labeled.JPG](files/external-0d7574330c1637ff77b99025f68382fd.JPG "external image 18Jun2008_LPOD_labeled.JPG")](http://ltvt.wikispaces.com/space/showimage/18Jun2008_LPOD_labeled.JPG)  
     (click on the thumbnail to see the full-sized image: 96 kb; rev. 18 Jun 2008)
 
-*   The LTVT [dot file](dot%20files.html) with the IAU names includes not only the names and positions of the features, but also their "diameters". On the left-hand side, circles have been added to indicate the official boundaries of three IAU-named ridge systems based on the center position and diameter specifed in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer). It might be noted that the official circle for [Dorsa Burnet](http://the-moon.wikispaces.com/Dorsa%20Burnet) appears to be placed too far to the north, and the circle for [Dorsa Whiston](http://the-moon.wikispaces.com/Dorsa%20Whiston) appears to be too small. A better feel for the intended IAU nomenclature of this area can probably be obtained by consulting maps [23](http://planetarynames.wr.usgs.gov/images/Lunar/lac_23.pdf) (604 kb PDF) and [38](http://planetarynames.wr.usgs.gov/images/Lunar/lac_38.pdf) (540 kb PDF)of the [USGS Digital Atlas](http://the-moon.wikispaces.com/USGS%20Digital%20Atlas).
+*   The LTVT [dot file](dot%20files) with the IAU names includes not only the names and positions of the features, but also their "diameters". On the left-hand side, circles have been added to indicate the official boundaries of three IAU-named ridge systems based on the center position and diameter specifed in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer). It might be noted that the official circle for [Dorsa Burnet](http://the-moon.wikispaces.com/Dorsa%20Burnet) appears to be placed too far to the north, and the circle for [Dorsa Whiston](http://the-moon.wikispaces.com/Dorsa%20Whiston) appears to be too small. A better feel for the intended IAU nomenclature of this area can probably be obtained by consulting maps [23](http://planetarynames.wr.usgs.gov/images/Lunar/lac_23.pdf) (604 kb PDF) and [38](http://planetarynames.wr.usgs.gov/images/Lunar/lac_38.pdf) (540 kb PDF)of the [USGS Digital Atlas](http://the-moon.wikispaces.com/USGS%20Digital%20Atlas).
 
 * * *
 
 <a name="15Jun2008"></a><a name="x15Jun2008"></a>  
 
-### <a name="LPOD Notes-Specific LPOD's-15 June 2008"></a>15 June 2008
+### <a name="15-June-2008"></a>15 June 2008
 
 There was some discussion on the [June 15 LPOD](http://the-moon.wikispaces.com/LPOD%20June%2015%2C%202008) regarding the visibility or non-visibility of certain small craters in the [Apollo 17 landing site](http://the-moon.wikispaces.com/Apollo%2017%20site) area. LTVT can be used to answer such questions by comparing the Earth-based photo to a higher resolution view taken from space but displayed with exactly the same scale and orientation. The images below link to north-up LTVT screen shots centered on the 0.65 km diameter crater [Camelot](http://the-moon.wikispaces.com/Camelot) and shown at the same LTVT zoom of 100 (meaning that 100 screens of the same width would be required to cover a full diameter of the Moon).  
 
@@ -406,9 +405,9 @@ The image on the left is Apollo Metric view [AS17-M-0597](http://www.lpi.usra.ed
 [![external image 15Jun2008_LPOD_AS17-M-0597_LTVT.JPG](files/external-ef5c13f318799aef1c89ff7f75bcced7.JPG "external image 15Jun2008_LPOD_AS17-M-0597_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/15Jun2008_LPOD_AS17-M-0597_LTVT.JPG) [![external image 15Jun2008_LPOD_Paolo_Lazzarotti_LTVT.JPG](files/external-42e8dc00deb0e32e65c202087efd4d4a.JPG "external image 15Jun2008_LPOD_Paolo_Lazzarotti_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/15Jun2008_LPOD_Paolo_Lazzarotti_LTVT.JPG) [![external image 15Jun2008_LPOD_AS17-M-0794_LTVT.JPG](files/external-0a38bda0fe5482c193adcf9100b11c96.JPG "external image 15Jun2008_LPOD_AS17-M-0794_LTVT.JPG")](http://ltvt.wikispaces.com/space/showimage/15Jun2008_LPOD_AS17-M-0794_LTVT.JPG)  
 (click on these thumbnails to see the full-size screenshots)  
 
-_It is difficult to display the IAU nomenclature of this area because the specification of locations in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer) is not sufficiently accurate to indicate the pattern and some features are listed at identical locations, making it impossible for LTVT to display them. The optional [dot file](dot%20files.html) with the Apollo landing site points from Davies and Colvin is only slightly more successful, since it is incomplete and not terribly accurate for the secondary features read from the Apollo maps. It is probably best to consult the Apollo [Site Traverses Chart](http://www.lpi.usra.edu/resources/mapcatalog/LPST/43d1s2/) for the central area. See also the [Apollo 17 Site](http://the-moon.wikispaces.com/Apollo%2017%20Site) Wiki page.  
+_It is difficult to display the IAU nomenclature of this area because the specification of locations in the [IAU Planetary Gazetteer](http://the-moon.wikispaces.com/IAU%20Planetary%20Gazetteer) is not sufficiently accurate to indicate the pattern and some features are listed at identical locations, making it impossible for LTVT to display them. The optional [dot file](dot%20files) with the Apollo landing site points from Davies and Colvin is only slightly more successful, since it is incomplete and not terribly accurate for the secondary features read from the Apollo maps. It is probably best to consult the Apollo [Site Traverses Chart](http://www.lpi.usra.edu/resources/mapcatalog/LPST/43d1s2/) for the central area. See also the [Apollo 17 Site](http://the-moon.wikispaces.com/Apollo%2017%20Site) Wiki page.  
 
-Here is the calibration data for Paolo Lazzarotti’s Earth-based image, as it appeared on the LPOD, plus the two Apollo views, and a [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas.html) image showing a wide-angle view of the entire LPOD area at a somewhat lower sun angle._  
+Here is the calibration data for Paolo Lazzarotti’s Earth-based image, as it appeared on the LPOD, plus the two Apollo views, and a [Consolidated Lunar Atlas](Consolidated%20Lunar%20Atlas) image showing a wide-angle view of the entire LPOD area at a somewhat lower sun angle._  
 
 *   [15Jun2008_LPOD_LTVT_Calibrations.txt](files/15Jun2008_LPOD_LTVT_Calibrations.txt)
 
