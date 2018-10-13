@@ -15,16 +15,16 @@ This page shows images of the area around [Hyginus](http://the-moon.us/wiki/Hygi
 
 This section compares the resolution of seven Earth-based photos using a [Lunar Orbiter](Lunar%20Orbiter) image for reference. The comparison was inspired by some discussion between Rik Hill and Bob Pilz on the [Yahoo Lunar Observer's Group](http://tech.groups.yahoo.com/group/lunar-observing/message/22612).  
 
-|**Sample Photograph**|**Imager**|**Aperture [mm]**|**Wavelength**|**Moon Diam [arc-sec]**|**Dawes [km]**|**Min Crater [km]**|**Min Crater/Dawes**|
+|**Sample**|**Imager**|**Aperture [mm]**|**Wavelength**|**Moon Diam [arc-sec]**|**Dawes [km]**|**Min Crater [km]**|**Min Crater/Dawes**|
 |--- |--- |--- |--- |--- |--- |--- |--- |
-|<a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="200" />|<a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a>|356|?|1883|0.60|1.5|2.5|
-|<a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="200" />|<a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a>|1550|?|1966|0.13|1.4|11|
-||Bart Declercq|235|?|1962|0.87|1.3|1.5|
-||Stefan Lammel|254|?|1870|0.85|1.1+|1.4|
-||Bob Pilz|200|blue|1945|1.03|1.1-|1.0|
-||Ed Roach|200|?|1938|1.03|0.9|0.9|
-||François Emond|400|?|1970|0.51|0.8|1.6|
-||[Wes Higgins|457|?|1971|0.45|0.7|1.6|
+|<a href="files/Hyginus_Hill.JPG"><img src="files/Hyginus_Hill.JPG" width="160" />|<a href="http://www.lpl.arizona.edu/~rhill/moonobs.html">Rik Hill</a>|356|?|1883|0.60|1.5|2.5|
+|<a href="files/Hyginus_CLA.JPG"><img src="files/Hyginus_CLA.JPG" width="160" />|<a href="http://www.lpi.usra.edu/resources/cla/info/d14/">CLA</a>|1550|?|1966|0.13|1.4|11|
+|<a href="files/Hyginus_Declercq.JPG"> <img src="files/Hyginus_Declercq.JPG" width="160" />|<a href="http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/Rimae_20080215_18h00UT.html">Bart Declercq</a>|235|?|1962|0.87|1.3|1.5|
+|<a href="files/Hyginus_Lammel.JPG"> <img src="files/Hyginus_Lammel.JPG" width="160" />|<a href="http://www.pbase.com/slammel/image/83960073/original">Stefan Lammel</a>|254|?|1870|0.85|1.1+|1.4|
+|<a href="files/Hyginus_Pilz.JPG"> <img src="files/Hyginus_Pilz.JPG" width="160" />|<a href="http://www.pbase.com/bob_p/image/100556021/original">Bob Pilz</a>|200|blue|1945|1.03|1.1-|1.0|
+|<a href="files/Hyginus_Roach.JPG"> <img src="files/Hyginus_Roach.JPG" width="160" />|<a href="http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg">Ed Roach</a>|200|?|1938|1.03|0.9|0.9|
+|<a href="files/Hyginus_Emond.JPG"><img src="files/Hyginus_Emond.JPG" width="160" />|<a href="http://www.lpod.org/?m=20071019">François Emond</a>|400|?|1970|0.51|0.8|1.6|
+|<a href="files/Hyginus_Higgins.JPG"> <img src="files/Hyginus_Higgins.JPG" width="160" />|<a href="http://higginsandsons.com/astro/">[Wes Higgins</a>|457|?|1971|0.45|0.7|1.6|
 
 
 <table class="wiki_table">
@@ -63,8 +63,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Declercq.JPG">
-               <img src="files/Hyginus_Declercq.JPG" width="160" />
+            <a href="files/Hyginus_Declercq.JPG"> <img src="files/Hyginus_Declercq.JPG" width="160" />
          </td>
          <td>
          <a href=http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/Rimae_20080215_18h00UT.html">Bart Declercq</a>  
@@ -78,8 +77,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Lammel.JPG">
-               <img src="files/Hyginus_Lammel.JPG" width="160" />
+            <a href="files/Hyginus_Lammel.JPG"> <img src="files/Hyginus_Lammel.JPG" width="160" />
          </td>
          <td>
          <a href="http://www.pbase.com/slammel/image/83960073/original">Stefan Lammel</a>
@@ -93,8 +91,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Pilz.JPG">
-               <img src="files/Hyginus_Pilz.JPG" width="160" />
+            <a href="files/Hyginus_Pilz.JPG"> <img src="files/Hyginus_Pilz.JPG" width="160" />
          </td>
          <td>
          <a href="http://www.pbase.com/bob_p/image/100556021/original">Bob Pilz</a>
@@ -108,8 +105,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Roach.JPG">
-               <img src="files/Hyginus_Roach.JPG" width="160" />
+            <a href="files/Hyginus_Roach.JPG"> <img src="files/Hyginus_Roach.JPG" width="160" />
          </td>
          <td>
          <a href="http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg">Ed Roach</a> 
@@ -123,8 +119,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Emond.JPG">
-               <img src="files/Hyginus_Emond.JPG" width="160" />
+            <a href="files/Hyginus_Emond.JPG"><img src="files/Hyginus_Emond.JPG" width="160" />
          </td>
          <td><a href="http://www.lpod.org/?m=20071019">François Emond</a></td>
          <td>400  </td>
@@ -136,8 +131,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
       </tr>
       <tr>
          <td>
-            <a href="files/Hyginus_Higgins.JPG">
-               <img src="files/Hyginus_Higgins.JPG" width="160" /> 
+            <a href="files/Hyginus_Higgins.JPG"> <img src="files/Hyginus_Higgins.JPG" width="160" /> 
          </td>
          <td><a href="http://higginsandsons.com/astro/">[Wes Higgins</a></td>
          <td>457  </td>
