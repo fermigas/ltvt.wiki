@@ -18,123 +18,48 @@ The following views have all been corrected to [zero libration](http://the-moon.
 _To blink between the full-sized screen shots, right-click on the thumbnails and ask to open them in different windows or browser tabs._  
 
 <table class="wiki_table">
-
-<tbody>
-
-<tr>
-
-<td>53 mm/2.9 km:  
-</td>
-
-<td>[![external image Plato_Pilz-53mm.JPG](files/external-23f76c138f9e7cbfbfc5b200d49a9306.JPG "external image Plato_Pilz-53mm.JPG")](files/Plato_Pilz-53mm.JPG)  
-</td>
-
-<td>104 mm/1.6 km:  
-</td>
-
-<td>[![external image Plato_Pilz-104mm.JPG](files/external-f9b64ac02c8799d31c9339045bdace88.JPG "external image Plato_Pilz-104mm.JPG")](files/Plato_Pilz-104mm.JPG)  
-</td>
-
-<td>150 mm/1.5 km:  
-</td>
-
-<td>[![external image Plato_Pilz-150mm.JPG](files/external-51cd4a806b4413d00962096c6b274262.JPG "external image Plato_Pilz-150mm.JPG")](files/Plato_Pilz-150mm.JPG)  
-</td>
-
-<td>200 mm/1.1 km:  
-</td>
-
-<td>[![external image Plato_Pilz-200mm.JPG](files/external-e08ae052cd2d378410115157ee7aabf9.JPG "external image Plato_Pilz-200mm.JPG")](files/Plato_Pilz-200mm.JPG)  
-</td>
-
-</tr>
-
-<tr>
-
-<td>200 mm/1.0 km:  
-</td>
-
-<td>[![external image Plato_Roach-200mm.JPG](files/external-86a7ec16ff44e9e9314945374cba7911.JPG "external image Plato_Roach-200mm.JPG")](files/Plato_Roach-200mm.JPG)  
-</td>
-
-<td>235 mm/1.2 km:  
-</td>
-
-<td>[![external image Plato_Pettenpaul-2.JPG](files/external-96ad3e12e9ada30a7c699a9ccac3b8c7.JPG "external image Plato_Pettenpaul-2.JPG")](files/Plato_Pettenpaul-2.JPG)  
-</td>
-
-<td>235 mm/1.0 km:  
-</td>
-
-<td>[![external image Plato_Pettenpaul-1.JPG](files/external-71c3c28a29099e75c2f180ca4e067f99.JPG "external image Plato_Pettenpaul-1.JPG")](files/Plato_Pettenpaul-1.JPG)  
-</td>
-
-<td>254 mm/0.83 km:  
-</td>
-
-<td>[![external image Plato_Friedman.JPG](files/external-d7abba2cca0d48bdeca8095da17953e4.JPG "external image Plato_Friedman.JPG")](files/Plato_Friedman.JPG)  
-</td>
-
-</tr>
-
-<tr>
-
-<td>315 mm/0.76 km:  
-</td>
-
-<td>[![external image Plato_Lazzarotti-Olivetti.JPG](files/external-8919699879284e38189ca6c034a3cfda.JPG "external image Plato_Lazzarotti-Olivetti.JPG")](files/Plato_Lazzarotti-Olivetti.JPG)  
-</td>
-
-<td>356 mm/0.66 km:  
-</td>
-
-<td>[![external image Plato_Peach.JPG](files/external-621a18b63061c4800ff5623351e97f71.JPG "external image Plato_Peach.JPG")](files/Plato_Peach.JPG)  
-</td>
-
-<td>400 mm/0.88 km:  
-</td>
-
-<td>[![external image Plato_Emond-1.JPG](files/external-076c570be6e0a05b50aacd7820418a11.JPG "external image Plato_Emond-1.JPG")](files/Plato_Emond-1.JPG)  
-</td>
-
-<td>400 mm/0.74 km:  
-</td>
-
-<td>[![external image Plato_Emond-2.JPG](files/external-f635de1fe5fc1c0c603eba74c76dde4c.JPG "external image Plato_Emond-2.JPG")](files/Plato_Emond-2.JPG)  
-</td>
-
-</tr>
-
-<tr>
-
-<td>457 mm/0.70 km:  
-</td>
-
-<td>[![external image Plato_Higgins-2.JPG](files/external-bafd865435925ecd774e8e214f9ed7a1.JPG "external image Plato_Higgins-2.JPG")](files/Plato_Higgins-2.JPG)  
-</td>
-
-<td>457 mm/0.67 km:  
-</td>
-
-<td>[![external image Plato_Higgins-1.JPG](files/external-0379fad853cea4633fc561603ae32cbe.JPG "external image Plato_Higgins-1.JPG")](files/Plato_Higgins-1.JPG)  
-</td>
-
-<td>600 mm/0.57 km:  
-</td>
-
-<td>[![external image Plato_Daversin.JPG](files/external-4a7dba390b711a8565238eb31d3ad971.JPG "external image Plato_Daversin.JPG")](files/Plato_Daversin.JPG)  
-</td>
-
-<td>LO Reference.:  
-</td>
-
-<td>[![external image Plato_LO-IV-127.JPG](files/external-0577d11d268df39cc4cf91c12dd304b3.JPG "external image Plato_LO-IV-127.JPG")](files/Plato_LO-IV-127.JPG)  
-</td>
-
-</tr>
-
-</tbody>
-
+  <tbody>
+    <tr>
+      <td>53 mm/2.9 km:  </td>
+      <td><a href="files/Plato_Pilz-53mm.JPG"><img src="files/Plato_Pilz-53mm.JPG" width="160" /></a></td>
+      <td>104 mm/1.6 km:  </td>
+      <td><a href="files/Plato_Pilz-104mm.JPG"><img src="files/Plato_Pilz-104mm.JPG" width="160" /></a></td>
+      <td>150 mm/1.5 km:  </td>
+      <td><a href="files/Plato_Pilz-150mm.JPG"><img src="files/Plato_Pilz-150mm.JPG" width="160" /></a></td>
+      <td>200 mm/1.1 km:  </td>
+      <td><a href="files/Plato_Pilz-200mm.JPG"><img src="files/Plato_Pilz-200mm.JPG" width="160" /></a></td>
+    </tr>
+    <tr>
+      <td>200 mm/1.0 km:  </td>
+      <td><a href="files/Plato_Roach-200mm.JPG"><img src="files/Plato_Roach-200mm.JPG" width="160" /></a></td>
+      <td>235 mm/1.2 km:  </td>
+      <td><a href="files/Plato_Pettenpaul-2.JPG"><img src="files/Plato_Pettenpaul-2.JPG" width="160" /></a></td>
+      <td>235 mm/1.0 km:  </td>
+      <td><a href="files/Plato_Pettenpaul-1.JPG"><img src="files/Plato_Pettenpaul-1" width="160" /></a></td>
+      <td>254 mm/0.83 km:  </td>
+      <td><a href="files/Plato_Friedman.JPG"><img src="files/Plato_Friedman.JPG" width="160" /></a></td>
+    </tr>
+    <tr>
+      <td>315 mm/0.76 km:  </td>
+      <td><a href="files/Plato_Lazzarotti-Olivetti.JPG"><img src="files/Plato_Lazzarotti-Olivetti.JPG" width="160" /></a></td>
+      <td>356 mm/0.66 km:  </td>
+      <td><a href="files/Plato_Peach.JPG"><img src="files/Plato_Peach.JPG" width="160" /></a></td>
+      <td>400 mm/0.88 km:  </td>
+      <td><a href="files/Plato_Emond-1.JPG"><img src="files/Plato_Emond-1.JPG" width="160" /></a></td>
+      <td>400 mm/0.74 km:  </td>
+      <td><a href="files/Plato_Emond-2.JPG"><img src="filesPlato_Emond-2.JPG" width="160" /></a></td>
+    </tr>
+    <tr>
+      <td>457 mm/0.70 km:  </td>
+      <td><a href="files/Plato_Higgins-2.JPG"><img src="files/Plato_Higgins-2" width="160" /></a></td>
+      <td>457 mm/0.67 km:  </td>
+      <td><a href="files/Plato_Higgins-1.JPG"><img src="files/Plato_Higgins-1" width="160" /></a></td>
+      <td>600 mm/0.57 km:  </td>
+      <td><a href="files/Plato_Daversin.JPG"><img src="files/Plato_Daversin.JPG" width="160" /></a></td>
+      <td>LO Reference.:  </td>
+      <td><a href="files/Plato_LO-IV-127.JPG"><img src="files/Plato_LO-IV-127.JPG" width="160" /></a></td>
+    </tr>
+  </tbody>
 </table>
 
 Each of these fine Earth-based photos is responsible for one of the dots near the lower bound of the threshold-versus-aperture chart on the [crater resolution](crater%20resolution.html) page. The skilled imagers who produced them can be identified by correlating the aperture, threshold, and image name given at the bottom of the full-sized LTVT screenshot with the data listed in the spreadsheet accompanying the chart.  
