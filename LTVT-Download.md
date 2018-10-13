@@ -1,17 +1,13 @@
+## Table of Contents
+
 * [Description](#description)
 * [Development Version](development-version)
-
-[Revision History](#revision-history)
-
-[Upgrades](#upgrades)
-
-[Latest Release Files](#latest-release-files)
-
-[Newest](#newest)
-
-[Older](#older)
-
-["Full" Download](#full-download)
+* [Revision History](#revision-history)
+* [Upgrades](#upgrades)
+* [Latest Release Files](#latest-release-files)
+    *     [Newest](#newest)
+    *     [Older](#older)
+    *     ["Full" Download](#full-download)
 
 [Source Code](#source-code)
 
