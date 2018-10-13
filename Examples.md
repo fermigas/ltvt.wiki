@@ -1,15 +1,11 @@
+## <a name="Examples of Using LTVT"></a>Examples of Using LTVT
 
-# <a name="Examples of Using LTVT"></a>Examples of Using LTVT
+## Table of Contents
 
-# Table of Contents
-
-[Description](#description)
-
-[On this Site](#on-this-site)
-
-[Elsewhere on the Web](#elsewhere-on-the-web)
-
-[LPOD's](#lpods)
+* [Description](#description)
+* [On this Site](#on-this-site)
+* [Elsewhere on the Web](#elsewhere-on-the-web)
+* [LPOD's](#lpods)
 
 ## <a name="description"></a>Description
 
