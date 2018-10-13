@@ -14,7 +14,7 @@
 
 This is part of the NASA [LCROSS Observation Campaign](LCROSS) and appears to consist of an effort to point the IRTF telescope at a point in the crater [Faustini](Faustini) on the night of January 2, 2009 (UT), between 04:00 and 10:00 UT.  
 
-The dates in question correspond to the evening of January 1 (local time) in North and South America and the eastern Pacific (e.g., Hawaii); and to January 2 (local time) in the far East, Australia, New Zealand and the western Pacific. Those in doubt about the relation of their local time to the Universal Date/Time may wish to consult a real-time [UT clock](http://www.time.gov/timezone.cgi?UTC/s/0).  
+The dates in question correspond to the evening of January 1 (local time) in North and South America and the eastern Pacific (e.g., Hawaii); and to January 2 (local time) in the far East, Australia, New Zealand and the western Pacific. Those in doubt about the relation of their local time to the Universal Date/Time may wish to consult a real-time [UT clock](https://www.timeanddate.com/worldclock/timezone/utc).  
 
 ## <a name="visibility-from-earth"></a>Visibility from Earth
 
