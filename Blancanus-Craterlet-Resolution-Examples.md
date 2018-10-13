@@ -10,7 +10,7 @@
 
 ## <a name="description"></a>Description
 
-The craterlets on the floor of [Blancanus](http://the-moon.us/wiki/Blancanus) are suitable targets for testing the [resolution limit](crater%20resolution) of Earth-based telescopes.  
+The craterlets on the floor of [Blancanus](http://the-moon.us/wiki/Blancanus) ([Rükl 72](https://the-moon.us/wiki/R%C3%BCkl_72)) are suitable targets for testing the [resolution limit](crater%20resolution) of Earth-based telescopes.  
 
 ## <a name="comparative-photos"></a>Comparative Photos
 
