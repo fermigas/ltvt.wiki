@@ -2,7 +2,7 @@ Some tools that are useful for moving a wiki from html to markdown
 
 ## Find instances of .html that link into this wiki
 ***
-* ^(?=.*html\))(?:(?!http).)*$
+``` ^(?=.*html\))(?:(?!http).)*$
 
 ## Manual Markdown Converters
 ***
