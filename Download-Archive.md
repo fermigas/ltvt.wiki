@@ -1,4 +1,4 @@
-[Downloads](Downloads.html).. [LTVT](LTVT%20Download)..  
+[Downloads](Downloads).. [LTVT](LTVT%20Download)..  
 
 * * *
 
@@ -19,7 +19,7 @@ Principal changes from v_0_21 to v_0_21_2 :
 
 1.  Can read additional [DEM formats](Sources%20of%20Planetary%20DEM%20Data).
 2.  DEM file loading can be aborted and information about the currently loaded file is available at any time, not just at the initial load.
-3.  Can correctly read [texture files](texture%20files.html) with "planetographic" latitudes.
+3.  Can correctly read [texture files](texture%20files) with "planetographic" latitudes.
 4.  Minor corrections to information displayed when rendering [planets](Selecting%20Target%20Planet) other than Moon.
 
 Principal changes from v_0_20_2 to v_0_21 :  
@@ -77,13 +77,13 @@ Principal changes from v0_19_5 to v0_19_6 :
 Principal changes from v0_19_4 to v0_19_5 :  
 
 1.  Formerly, [dot files](dot%20files) were completely read from the disk each time information related to them was needed. They are now read into memory on the first need, and refreshed only if a change is detected in the underlying file. This increases somewhat the LTVT memory requirement, but greatly speeds up operations involving large dot files like UCLN2005.
-2.  Status information has been added to the caption of the [Moon Display box](Main%20Screen.html) to make it clearer which [Cartographic Option](Cartographic%20Options.html) has been selected.
+2.  Status information has been added to the caption of the [Moon Display box](Main%20Screen) to make it clearer which [Cartographic Option](Cartographic%20Options) has been selected.
 3.  A warning is issued if one attempts to make a [shadow measurement](Mouse%20Options) on a user-calibrated image when the current sub-solar point differs from the one in the photo's calibration data. The warning includes an invitation to replace the (possibly erroneous) sub-solar point with the one on file.
 
 Principal changes from v0_19_3 to v0_19_4 :  
 
-1.  Two new [Cartographic Options](Cartographic%20Options.html) permit Moon images computed for specific dates, times and observing locations to be oriented to correspond to the views expected in telescopes with equatorial and altitude-azimuth mounts ("naked eye" view).
-2.  New [right-click](Right%20Click%20Image%20Menu) option permits automatic indentification and labeling of all features that share the same parent name.
+1.  Two new [Cartographic Options](Cartographic%20Options) permit Moon images computed for specific dates, times and observing locations to be oriented to correspond to the views expected in telescopes with equatorial and altitude-azimuth mounts ("naked eye" view).
+2.  New [right-click](Right%20Click%20Image%20Menu) option permits automatic identification and labeling of all features that share the same parent name.
 
 Principal changes from v0_19_2 to v0_19_3 :  
 
@@ -91,7 +91,7 @@ Principal changes from v0_19_2 to v0_19_3 :
 2.  The [Dot Preferences](Dot%20Preferences) menu now includes a new option to place lettered crater designations on the side of the dot pointing towards the parent feature.
 3.  It also includes an option to plot shadow measurements at a point relative to the other end of the shadow line that is corrected for the effects of perspective. In other words, both points are plotted on a sphere of the same radius, rather than at positions distorted by the difference in heights. This can be used, for example, to visualize whether a depth measurement being made inside a crater away from the Moon's center actually refers to a point near the center point of the crater or not.
 4.  The [Circle Drawing Tool](Circle%20Drawing%20Tool) has a new button which can be used to initiate the recording of shadow measurements to a disk file. The recording includes the longitude and latitude of the point, the elevation difference and the distance of the measurement point from the position established in the Circle Drawing Tool. On the assumption that the reference points used for the shadow measurements are all at the same height, this creates files of height versus distance. When the reference point is a crater rim the file can be read, and results automatically plotted, by the companion [Crater Shadows Simulator](Crater%20Shadows%20Simulator). In other circumstances, any spreadsheet program, such as Excel, can be used to plot the height versus distance.
-5.  The [Go To Tool](Go%20To%20Tool) includes a new panel for centering the display on Rükl map zones. The grid of 76 Rükl zones can also be automatically be superimposed on zero libration views using the [Tools Menu](Tools%20Menu.html).
+5.  The [Go To Tool](Go%20To%20Tool) includes a new panel for centering the display on Rükl map zones. The grid of 76 Rükl zones can also be automatically be superimposed on zero libration views using the [Tools Menu](Tools%20Menu).
 
 *   For more details see the last part of the complete [LTVT_Revision_History.txt](files/LTVT_Revision_History.txt) and also the revised [Help File](Help%20Menu).
 
