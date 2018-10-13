@@ -3,8 +3,8 @@
 * * *
 ## Table of Contents
 
-* [Description](#Identifying Nearest Feature-Description)
-* [Details](#Identifying Nearest Feature-Details)
+* [Description](#description)
+* [Details](#details)
 
 ## <a name="description"></a>Description
 ## <a name="details"></a>Details
