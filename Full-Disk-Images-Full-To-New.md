@@ -11,7 +11,7 @@ _(Full Moon to New Moon : solar longitude 0° to -180°)_
 </td>
         <td><strong>Time</strong><br />
 </td>
-        <td><strong>Size</strong> (pixels)<br />
+        <td><strong>Size(pixels)</strong> <br />
 </td>
         <td><strong>Diameter</strong><br />
 </td>
