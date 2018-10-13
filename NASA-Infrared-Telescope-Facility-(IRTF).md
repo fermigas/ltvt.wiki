@@ -4,8 +4,8 @@
 
 ## Table of Contents
 
-[Description](#description)
-[Additional Information](#additional-information)
+* [Description](#description)
+* [Additional Information](#additional-information)
 
 ## <a name="description"></a>Description
 
