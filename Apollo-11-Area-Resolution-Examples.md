@@ -47,34 +47,23 @@ Comparison of Earth-based photos with the preceding reference images is helpful 
 <tr>
 <td><a href="files/Collins_area_craterlets_Lammel.JPG"><img src="files/Collins_area_craterlets_Lammel.JPG" width="160" /></a></td>
 <td><a href="http://www.pbase.com/slammel/image/94988716">Stefan Lammel</a>  </td>
-<td style="text-align: center;">254  </td>
-<td style="text-align: center;">green  </td>
-<td style="text-align: center;">1953  </td>
-<td style="text-align: center;">1.1  </td>
-<td style="text-align: center;">1.1  </td>
+<td >254  </td>
+<td >green  </td>
+<td >1953  </td>
+<td >1.1  </td>
+<td >1.1  </td>
 </tr>
-<tr><a href="files/Collins_area_craterlets_Daversin.JPG"><img src="files/Collins_area_craterlets_Daversin.JPG" width="160" /></a></td>
+<tr>
+<td><a href="files/Collins_area_craterlets_Daversin.JPG"><img src="files/Collins_area_craterlets_Daversin.JPG" width="160" /></a></td>
 <td><a href="http://www.lpod.org/archive/LPOD-2004-12-15.htm">Bruno Daversin</a> </td>
 
-<td style="text-align: center;">600  
-</td>
-
-<td style="text-align: center;">?  
-</td>
-
-<td style="text-align: center;">1839  
-</td>
-
-<td style="text-align: center;">0.7  
-</td>
-
-<td style="text-align: center;">0.7  
-</td>
-
+<td >600  </td>
+<td >?  </td>
+<td >1839  </td>
+<td >0.7  </td>
+<td >0.7  </td>
 </tr>
-
 </tbody>
-
 </table>
 
 Right-click on the thumbnails to open the full-sized screenshots in separate windows or browser tabs for comparison with the Lunar Orbiter detail.  
