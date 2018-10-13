@@ -12,7 +12,7 @@ In the early releases of [LDEM_4.LBL](http://imbrium.mit.edu/DATA/LOLA_GDR/CYLIN
 
 ## <a name="details"></a>Details
 
-**Correcting scale of LOLA [polar stereographic](Sources%20of%20Planetary%20DEM%20Data.#LOLA_polar_DEMS) *.LBL files dated 22 Mar 2010:**  
+**Correcting scale of LOLA [polar stereographic](Sources%20of%20Planetary%20DEM%20Data#LOLA_polar_DEMS) *.LBL files dated 22 Mar 2010:**  
 
 1.  Open the *.LBL file with a text editor, such as Notepad or WordPad
 2.  Find the line towards the end of the file the line "MAP_SCALE = 100 <m>"
