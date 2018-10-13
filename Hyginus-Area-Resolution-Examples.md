@@ -46,9 +46,9 @@ For those who may be interested in further exploring the images used above--
 *   And here is a URL list pointing to, and describing, the image files themselves (the approximate image sizes are indicated in the list):
     *   [Hyginus_Resolution_URL_list.txt](files/Hyginus_Resolution_URL_list.txt) (2 kb; rev. 28 Jul 2008)
 
-These two files can be used with the LTVT [Image Grabber](Image%20Grabber.html) to automatically download the image set from the web. Note that the two largest images are the CLA and Lunar Orbiter plates, and if you already have them in your set of calibrated images, you can use any text editor to delete the references to them in the above files.  
+These two files can be used with the LTVT [Image Grabber](Image%20Grabber) to automatically download the image set from the web. Note that the two largest images are the CLA and Lunar Orbiter plates, and if you already have them in your set of calibrated images, you can use any text editor to delete the references to them in the above files.  
 
-The original discussion referred to some feature size calibration charts prepared by Rik. Many of the crater sizes listed on those charts appear to be incorrect. Here is an LTVT [dot file](dot%20file.html) that can be used to overlay corrected sizes for any of the features measured by Rik on any image:  
+The original discussion referred to some feature size calibration charts prepared by Rik. Many of the crater sizes listed on those charts appear to be incorrect. Here is an LTVT [dot file](dot%20files) that can be used to overlay corrected sizes for any of the features measured by Rik on any image:  
 
 *   [CircleList-for_Rik_Hill_Reference_Charts.txt](files/CircleList-for_Rik_Hill_Reference_Charts.txt) (5 kb; rev. 23 Jul 2008)
 
