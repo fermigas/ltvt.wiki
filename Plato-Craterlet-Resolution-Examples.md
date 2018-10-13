@@ -17,16 +17,7 @@ The following views have all been corrected to [zero libration](http://the-moon.
 
 _To blink between the full-sized screen shots, right-click on the thumbnails and ask to open them in different windows or browser tabs._  
 
-
-|||||||||
-|--- |--- |--- |--- |--- |--- |--- |--- |
-|53 mm/2.9 km:||104 mm/1.6 km:||150 mm/1.5 km:||200 mm/1.1 km:||
-|200 mm/1.0 km:||235 mm/1.2 km:||235 mm/1.0 km:||254 mm/0.83 km:||
-|315 mm/0.76 km:||356 mm/0.66 km:||400 mm/0.88 km:||400 mm/0.74 km:||
-|457 mm/0.70 km:||457 mm/0.67 km:||600 mm/0.57 km:||LO Reference.:||
-
-
-|||||||||
+|**Aperture / Detection Threshold**|**Corrected Photograph**|**Aperture / Detection Threshold**|**Corrected Photograph**|**Aperture / Detection Threshold**|**Corrected Photograph**|**Aperture / Detection Threshold**|**Corrected Photograph**|
 |--- |--- |--- |--- |--- |--- |--- |--- |
 | 53 mm/2.9 km:  | <a href="files/Plato_Pilz-53mm.JPG"><img src="files/Plato_Pilz-53mm.JPG" width="160" /></a> | 104 mm/1.6 km:  | <a href="files/Plato_Pilz-104mm.JPG"><img src="files/Plato_Pilz-104mm.JPG" width="160" /></a> | 150 mm/1.5 km:  | <a href="files/Plato_Pilz-150mm.JPG"><img src="files/Plato_Pilz-150mm.JPG" width="160" /></a> | 200 mm/1.1 km:  | <a href="files/Plato_Pilz-200mm.JPG"><img src="files/Plato_Pilz-200mm.JPG" width="160" /></a> |
 | 200 mm/1.0 km:  | <a href="files/Plato_Roach-200mm.JPG"><img src="files/Plato_Roach-200mm.JPG" width="160" /></a> | 235 mm/1.2 km:  | <a href="files/Plato_Pettenpaul-2.JPG"><img src="files/Plato_Pettenpaul-2.JPG" width="160" /></a> | 235 mm/1.0 km:  | <a href="files/Plato_Pettenpaul-1.JPG"><img src="files/Plato_Pettenpaul-1.JPG" width="160" /></a> | 254 mm/0.83 km:  | <a href="files/Plato_Friedman.JPG"><img src="files/Plato_Friedman.JPG" width="160" /></a> |
