@@ -145,7 +145,7 @@ The second set of examples makes the same comparison, but with the diffractional
 <td><a href="files/Spot_68mm_0_17-lsa.jpg"><img src="files/Spot_68mm_0_17-lsa.jpg" width="160" /></a></td>
 </tr>
 <tr>
-<td>5rd Order Spherical  </td>
+<td>5rd Order Spherical  </td> 
 <td><a href="files/Spot_118mm_0_30-hsa.jpg"><img src="files/Spot_118mm_0_30-hsa.jpg" width="160" /></a></td>
 <td><a href="files/TI_118mm_0_30-hsa.jpg"><img src="files/TI_118mm_0_30-hsa.jpg" width="160" /></a></td>
 <td><a href="files/TI_68mm_0_17-hsa.jpg"><img src="files/TI_68mm_0_17-hsa.jpg" width="160" /></a></td>
@@ -201,18 +201,18 @@ In the final set of examples, the amount of geometric imperfection in the system
 <tr>
 <td>3rd Order Spherical  </td>
 
-<td><a href="files/Spot_118mm_1_18-lsa.jpg"><img src="files/Spot_118mm_1_18-lsa.jpg" width="160" /></a></td>
-<td><a href="files/TI_118mm_1_18-lsa.jpg"><img src="files/TI_118mm_1_18-lsa.jpg" width="160" /></a></td>
-<td><a href="files/TI_68mm_0_68-lsa.jpg"><img src="files/TI_68mm_0_68-lsa.jpg" width="160" /></a></td>
-<td><a href="files/Spot_68mm_0_68-lsa.jpg"><img src="files/Spot_68mm_0_68-lsa.jpg" width="160" /></a></td>
+<td><a href="files/Spot_118mm_1_18-LSA.jpg"><img src="files/Spot_118mm_1_18-LSA.jpg" width="160" /></a></td>
+<td><a href="files/TI_118mm_1_18-LSA.jpg"><img src="files/TI_118mm_1_18-LSA.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-LSA.jpg"><img src="files/TI_68mm_0_68-LSA.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-LSA.jpg"><img src="files/Spot_68mm_0_68-LSA.jpg" width="160" /></a></td>
 </tr>
 <tr>
 <td>3rd Order Spherical with focus correction  </td>
 
-<td><a href="files/Spot_118mm_1_18-lsa_-2_10focus.jpg"><img src="files/Spot_118mm_1_18-lsa_-2_10focus.jpg" width="160" /></a> </td>
-<td><a href="files/TI_118mm_1_18-lsa_-2_10focus.jpg"><img src="files/TI_118mm_1_18-lsa_-2_10focus.jpg" width="160" /></a></td>
-<td><a href="files/TI_68mm_0_68-lsa_-1_10focus.jpg"><img src="files/TI_68mm_0_68-lsa_-1_10focus.jpg" width="160" /></a></td>
-<td><a href="files/Spot_68mm_0_68-lsa_-1_10focus.jpg"><img src="files/Spot_68mm_0_68-lsa_-1_10focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_118mm_1_18-LSA_-2_10focus.jpg"><img src="files/Spot_118mm_1_18-LSA_-2_10focus.jpg" width="160" /></a> </td>
+<td><a href="files/TI_118mm_1_18-LSA_-2_10focus.jpg"><img src="files/TI_118mm_1_18-LSA_-2_10focus.jpg" width="160" /></a></td>
+<td><a href="files/TI_68mm_0_68-LSA_-1_10focus.jpg"><img src="files/TI_68mm_0_68-LSA_-1_10focus.jpg" width="160" /></a></td>
+<td><a href="files/Spot_68mm_0_68-LSA_-1_10focus.jpg"><img src="files/Spot_68mm_0_68-LSA_-1_10focus.jpg" width="160" /></a></td>
 </tr>
 <tr>
 <td>5rd Order Spherical  </td>
