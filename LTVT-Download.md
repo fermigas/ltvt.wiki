@@ -1,6 +1,5 @@
-[Description](#description)
-
-[Development Version](development-version)
+* [Description](#description)
+* [Development Version](development-version)
 
 [Revision History](#revision-history)
 
