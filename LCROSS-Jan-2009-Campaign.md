@@ -200,7 +200,7 @@ The south pole simulations make use of [a photo](http://www.thefirmament.nl/imag
 
 The first image gives an amateur-friendly south-up overview. The second image shows how the Moon will appear in the Guidedog slit-viewing imager of the IRTF Spex instrument. It shows the Moon as seen in an equatorially mounted camera with celestial north at the top. The scale of the "Faustini Area" close-ups has been adjusted to match the 0.15 arc-sec/pixel scale of the Guidedog imager, whose 400x400 pixel sampling area is represented by the white rectangle superimposed on the 641x641 pixel LTVT box.  
 
-### <a name="LCROSS January 2009 Training Exercise-Simulations-2009 January 02 at 04:00 UT"></a>2009 January 02 at 04:00 UT
+### <a name="2009 January-02-at-04:00-UT"></a>2009 January 02 at 04:00 UT
 
 **South Pole**  
 
