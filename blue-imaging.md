@@ -76,53 +76,27 @@ The first examples show the performance of a perfect telescope of fixed size ope
 **Table 2: No Aberrations**  
 
 <table class="wiki_table">
-
 <tbody>
-
 <tr>
-
-<th colspan="2">Performance at 450 nm  
-</th>
-
-<th colspan="2">Performance at 780 nm  
-</th>
-
+<th colspan="2">Performance at 450 nm </th>
+<th colspan="2">Performance at 780 nm </th>
 </tr>
-
 <tr>
-
-<th>Point Spread Function  
-</th>
-
-<th>Image  
-</th>
-
-<th>Image  
-</th>
-
-<th>Point Spread Function  
-</th>
-
+<th>Point Spread Function  </th>
+<th>Image </th>
+<th>Image </th>
+<th>Point Spread Function </th>
 </tr>
-
 <tr>
-
-<td>![Spot_118mm_no_aberration.jpg](files/Spot_118mm_no_aberration.jpg "Spot_118mm_no_aberration.jpg")  
+<td><a href="files/Spot_118mm_no_aberration.jpg"><img src="files/Spot_118mm_no_aberration.jpg" width="100" /></a></td>
+<td><a href="files/TI_118mm_no_aberration.jpg"><img src="files/TI_118mm_no_aberration.jpg" width="100" /></a>
 </td>
-
-<td>![TI_118mm_no_aberration.jpg](files/TI_118mm_no_aberration.jpg "TI_118mm_no_aberration.jpg")  
+<td><a href="files/TI_68mm_no_aberration.jpg"><img src="files/TI_68mm_no_aberration.jpg" width="100" /></a> 
 </td>
-
-<td>![TI_68mm_no_aberration.jpg](files/TI_68mm_no_aberration.jpg "TI_68mm_no_aberration.jpg")  
+<td><a href="files/Spot_68mm_no_aberration.jpg"><img src="files/Spot_68mm_no_aberration.jpg" width="100" /></a>
 </td>
-
-<td>![Spot_68mm_no_aberration.jpg](files/Spot_68mm_no_aberration.jpg "Spot_68mm_no_aberration.jpg")  
-</td>
-
 </tr>
-
 </tbody>
-
 </table>
 
 
