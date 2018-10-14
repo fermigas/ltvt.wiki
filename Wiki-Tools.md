@@ -20,3 +20,10 @@ Some tools that are useful for moving a wiki from html to markdown
 
 * convert html tables to markdown tables
 * convert links from html to markdown
+
+###  Delphi
+
+* https://www.embarcadero.com/products/delphi/starter
+* https://chapmanworld.com/migrating-your-project-from-older-versions-of-delphi-the-pitfalls/
+* http://docwiki.embarcadero.com/RADStudio/XE8/en/Converting_from_VCL_to_FireMonkey
+
