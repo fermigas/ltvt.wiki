@@ -15,6 +15,7 @@ Moving the LTVT Wiki to github has required a lot of work.  There's still lots t
   * internal links to collateral files missing from the archive
   * external links to sites that have moved 
   * external links to dead sites
+     * The LPOD gallery of images (lpod.org/coppermine/) is gone even though www2.lpod.org is working.   
 
 * clean up graphics and tables with graphics
   * github markdown requires different syntax to show images with links
