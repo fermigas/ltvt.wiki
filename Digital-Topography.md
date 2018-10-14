@@ -2,7 +2,28 @@
 
 * * *
 
-## <a name="Digital Lunar Topography-Description"></a>Description
+## Table of Contents
+
+* [Description](#Description)
+* [Kinds of Simulations](#Kinds-of-Simulations)
+  * [Slopes versus Shadows](#Slopes-versus-Shadows)
+  * [2D-versus-3D)
+  * [Albedo Corrections](#Albedo-Corrections)
+  * [Perspective and Sun-angle Corrections](#Perspective-and-Sun-angle-Corrections)
+* [Kaguya DEM's](#Kaguya-DEMs)
+  * [Polar Grids](#Polar-Grids)
+  * [Global Grid](#Global-Grid)
+  * [Close-up Tests](#Global-Grid-Close-up-Tests)
+  * [3D Tests](#Global-Grid-3D-Tests)
+  * [Perspective Correction](#Perspective-Correction)
+  * [Sun Angle Correction](#Global-Grid-Sun-Angle-Correction)
+  * [Full Disk Tests](#Global-Grid-Full-Disk-Tests)
+  * [Height Tests](#Global-Grid-Height-Tests)</div>
+  * [LOLA DEM's](#LOLA-DEMs)</div>
+
+
+
+## <a name="Description"></a>Description
 
 The surface of the Moon (or any other body) can be described by what is called a _Digital Elevation Model_ (or DEM) listing the elevation as function of longitude and latitude. As of 2009, adequate DEM's for the Moon are just beginning to become available, the first of which have been released by Japan's recently concluded [Kaguya](Kaguya%20Impact) mission. More recently, similar and even better data from the still active LOLA instrument on [LRO](http://the-moon.us/wiki/LRO) have been released, and that data set should improve with time as additional measurements are acquired.  
 
@@ -13,27 +34,27 @@ Using a DEM, a computer can estimate the surface slopes as well as what features
 *   Obtaining [Kaguya DEM data](Obtaining%20Kaguya%20DEM%20data)
 *   Other [Sources of Planetary DEM Data](Sources%20of%20Planetary%20DEM%20Data) for display with LTVT
 
-## <a name="Digital Lunar Topography-Kinds of Simulations"></a>Kinds of Simulations
+## <a name="Kinds-of-Simulations"></a>Kinds of Simulations
 
 Even neglecting variations in surface albedo, several kinds of simulations can be imagined.  
 
-### <a name="Digital Lunar Topography-Kinds of Simulations-Slopes versus Shadows"></a>Slopes versus Shadows
+### <a name="Kinds-of-Simulations-Slopes-versus-Shadows"></a>Slopes versus Shadows
 
 To be at all useful, the brightness of the surface has to be rendered in a way that depends on how the surface is sloped and viewed. All areas in which the surface normal is tipped by more than 90° relative to the direction to the light source will be dark. For the Moon, both the lighting and viewing directions affect the observed brightness; but for many purposes is it is easier to represent the surface as if it was what is called a Lambertian reflector (something similar to paper), for which the observed brightness depends only on how close the surface normal is to the light source direction (the brightness being proportional to the cosine of the angle between them). In the [DEM Options](DEM%20Options) LTVT offers a Lambertian reflectance model, and two others that more closely follow the empirically observed (and somewhat peculiar) behavior of the lunar surface.  
 
 A second consideration is whether the rendering should show shadows in areas that are not tipped away from the source, but from which the light source is blocked by intervening topography: that is the cast shadows. To be the realistic, showing the cast shadows is necessary, but involves a considerable amount of additional computation to determine if the light source is blocked from the surface point being rendered. LTVT simulations can show the surface with or without the cast shadows added (selected in [DEM Options](DEM%20Options)).  
 
-### <a name="Digital Lunar Topography-Kinds of Simulations-2D versus 3D"></a>2D versus 3D
+### <a name="2D-versus-3D"></a>2D versus 3D
 
 Once the computer has painted the surface in shades of gray (with or without cast shadows), a further consideration is whether it should render this as a "flat" globe (a smooth sphere with no surface relief), or as a rough surface with the possibility that foreground features can block more distant ones from view. Again, determining if each surface point is blocked by something closer to the observer requires an extra level of computation which is not always necessary. For example, for rendering views near the Moon's apparent center, nothing will be blocked from view, and the varying heights of the surface features produce negligible horizontal displacements. The choice between two- and three-dimensional renderings is made in the _Moon Display_ area of the [Main Screen](Main%20Screen).  
 
-### <a name="Digital Lunar Topography-Kinds of Simulations-Albedo Corrections"></a>Albedo Corrections
+### <a name="Albedo-Corrections"></a>Albedo Corrections
 
 In addition to lighting and viewing angles, the brightness of individual points on a planetary surface is modulated by their intrinsic reflectance, or "albedo". For the Earth's Moon, especially, many of the most striking features seen with high Sun are reflectance variations (rays, for example, and the contrast of bright highlands and dark maria) that are related to albedo rather than topography.  
 
-Correction for surface reflectance is possible in LTVT by multiplying the geometrically-determined brightness by a second texture representing the intrinsic albedo (see [DEM Options](DEM%20Options.html)). For the nearside of the Moon, the best available albedo map is probably a good image of the [Full Moon](http://the-moon.us/wiki/Full_Moon).  
+Correction for surface reflectance is possible in LTVT by multiplying the geometrically-determined brightness by a second texture representing the intrinsic albedo (see [DEM Options](DEM%20Options)). For the nearside of the Moon, the best available albedo map is probably a good image of the [Full Moon](http://the-moon.us/wiki/Full_Moon).  
 
-### <a name="Digital Lunar Topography-Kinds of Simulations-Perspective and Sun-angle Corrections"></a>Perspective and Sun-angle Corrections
+### <a name="Perspective-and-Sun-angle Corrections"></a>Perspective and Sun-angle Corrections
 
 Two additional minor effects influencing how the target planet is expected to look from Earth arise from the finite distance to the target and the finite size of the light source (Sun).  
 
@@ -42,11 +63,11 @@ The finite viewing distance causes the target planet's limb to be viewed at a sl
 The finite size of the Sun means that the edges of the areas of light and shadow are not as sharply defined as they would be for the point source assumed in the LTVT simulations. LTVT versions 0_21_4 and beyond provide radio buttons in the _Geometry_ section of the [Main Screen](Main%20Screen) which permit one to explore (in both 2D and 3D DEM simulations) the extremes of lighting produced by the high and low points on the actual solar disk. At each point on the surface, the "High" option increases the [sun angle](http://the-moon.us/wiki/sun_angle) by the expected solar radius without altering its azimuth. Neglecting the Sun's finite width in azimuth, every surface area receiving the slightest amount of direct sunlight will then be illuminated. The "Low" option produces the converse result, showing the maximum extent of the "shadowed" areas from which even the slightest part of the Sun is blocked (see [Sun Angle Correction](Digital%20Topography#SunAngleCorrection) example, below).  
 <a name="KaguyaTests"></a>  
 
-## <a name="Digital Lunar Topography-Kaguya DEM's"></a>Kaguya DEM's
+## <a name="Kaguya-DEMs"></a>Kaguya DEM's
 
 The [Kaguya DEM's](Obtaining%20Kaguya%20DEM%20data) have been distributed both as individual points measured by the laser altimeter, and as processed data giving heights on a simple cylindrical grid (a rectangular table listing heights at even steps in longitude [columns] and latitude [rows]). LTVT uses the gridded data in specially prepared machine-readable files with a "*.dat" extension.  
 
-### <a name="Digital Lunar Topography-Kaguya DEM's-Polar Grids"></a>Polar Grids
+### <a name="Polar-Grids"></a>Polar Grids
 
 Polar grids, covering the regions above 85° north and south latitude with a resolution of 64 points per degree (a height every 1/64° in longitude and latitude), were released by the Kaguya scientists in March, 2009.  
 
@@ -84,7 +105,7 @@ _(click on the thumbnails to see full-sized screenshots; the direction towards E
 
 The new polar grids extend out to 10° from the poles (80° latitude).  
 
-### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid"></a>Global Grid
+### <a name="Global-Grid"></a>Global Grid
 
 A global grid, covering the entire Moon with a resolution of 16 points per degree (a height every 1/16° in longitude and latitude), was made available on November 1, 2009\. A version of this, presented as a 256-level gray scale image that can be displayed by an version of LTVT can be found under [Additional Textures](Additional%20Textures).  
 
@@ -303,7 +324,7 @@ Here is an example of the same region photographed in 2005, starting at a bit lo
 
 The first simulation seems to show considerably more extensive lighting than was observed, but this might be partially due to underexposure of the first photo.  
 
-Here is one more example taken in 2003 by British amateur [Brian Jeffrey](http://tech.groups.yahoo.com/group/lunar-observing/message/2176) (the simulation is repeated using the preliminary [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010):  
+Here is one more example taken in 2003 by British amateur [Brian Jeffrey](http://tech.groups.yahoo.com/group/lunar-observing/message/2176) (the simulation is repeated using the preliminary [LOLA](Sources-of-Planetary-DEM-Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010):  
 
 <table class="wiki_table">
 
@@ -415,7 +436,7 @@ The observed image (from the shepherding spacecraft) is reproduced from the LCRO
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-3D Tests"></a>**3D Tests**
 
-The following images represent the Moon's south pole as it would have been seen from Hawaii at the time of the [LCROSS impact](LCROSS%20impact.html) (2009 Oct 09 11:35 UT). The results obtained with a development version of LTVT_v0_20 are compared to a [pre-impact simulation](http://lcross.arc.nasa.gov/docs/LCROSS_Target_Update_100209.ppt) prepared for the LCROSS scientists by the Goddard Spaceflight Center using new data from the LOLA laser altimeter on LRO (slightly different scale), and to an actual observation at the time of the impact (same scale as LTVT simulations, remapped to Hawaiian geometry from a photo taken in Sacramento, California by amateur [Ed Lomeli](http://spaceweather.com/submissions/pics/e/ed-lomeli-moon100909video1160a_1255103975.jpg)).  
+The following images represent the Moon's south pole as it would have been seen from Hawaii at the time of the [LCROSS impact](LCROSS%20impact) (2009 Oct 09 11:35 UT). The results obtained with a development version of LTVT_v0_20 are compared to a [pre-impact simulation](http://lcross.arc.nasa.gov/docs/LCROSS_Target_Update_100209.ppt) prepared for the LCROSS scientists by the Goddard Spaceflight Center using new data from the LOLA laser altimeter on LRO (slightly different scale), and to an actual observation at the time of the impact (same scale as LTVT simulations, remapped to Hawaiian geometry from a photo taken in Sacramento, California by amateur [Ed Lomeli](http://spaceweather.com/submissions/pics/e/ed-lomeli-moon100909video1160a_1255103975.jpg)).  
 
 <table class="wiki_table">
 
@@ -471,7 +492,7 @@ Rendering the surface in three dimensions before projecting it into the LTVT vie
 
 The Goddard/LOLA simulation is obviously of much higher resolution than what can be achieved with the 16 points per degree Kaguya global DEM, but the shadow lengths appear to conform a bit better to what was observed. Note, for example, the floor of Newton A, the first large crater above the striped "disptick" in the Goddard/LOLA rendering. The Goddard scientists expected broken shadows on the floor, stepping down to an only partially black crater-within-a-crater. Using the Kaguya DEM, LTVT predicts a solid shadow, which seems to be what Ed observed.  
 <a name="Palomar"></a>  
-Here is a rendering of the close-up image obtained from [Mount Palomar](http://www.astro.caltech.edu/palomar/lcross.html) using the 64 points per degree Kaguya south polar DEM, compared to the Goddard/LOLA simulation. At the end of the row the simulation has been redone using first the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) 64 points per degree global DEM and the 120 m grid spacing DEM of the south polar region:  
+Here is a rendering of the close-up image obtained from [Mount Palomar](http://www.astro.caltech.edu/palomar/lcross.html) using the 64 points per degree Kaguya south polar DEM, compared to the Goddard/LOLA simulation. At the end of the row the simulation has been redone using first the [LOLA](Sources-of-Planetary-DEM-Data#LOLA) 64 points per degree global DEM and the 120 m grid spacing DEM of the south polar region:  
 
 <table class="wiki_table">
 
@@ -513,7 +534,7 @@ Here is a rendering of the close-up image obtained from [Mount Palomar](http://w
 
 </table>
 
-The shadow detail in the Kaguya/LTVT matches the observations better than the Goddard/LOLA ones (see for example, the limb peak "M5"); although the libration is very slightly off due to LTVT's neglect of the [perspective effects](http://ltvt.wikispaces.com/Digital+Topography#PerspectiveCorrection) produced by viewing the Moon's limb from the Earth's finite distance (this can be corrected by manually adjusting the libration). Note, at the limb, the distant terrain that is black because no sunlight is falling on it. In the event of a stellar occultation, these are places where the star would appear or disappear as the Moon covers or uncovers it. Another version of this simulation, with the LCROSS impact point marked, can be seen [here](http://groups.google.com/group/lcross_observation/msg/4a5aa08243138358).  
+The shadow detail in the Kaguya/LTVT matches the observations better than the Goddard/LOLA ones (see for example, the limb peak "M5"); although the libration is very slightly off due to LTVT's neglect of the [perspective effects](Digital-Topography#PerspectiveCorrection) produced by viewing the Moon's limb from the Earth's finite distance (this can be corrected by manually adjusting the libration). Note, at the limb, the distant terrain that is black because no sunlight is falling on it. In the event of a stellar occultation, these are places where the star would appear or disappear as the Moon covers or uncovers it. Another version of this simulation, with the LCROSS impact point marked, can be seen [here](http://groups.google.com/group/lcross_observation/msg/4a5aa08243138358).  
 
 The agreement between the LTVT simulations using the Kaguya versus the LOLA data is quite remarkable, especially considering these two data sets were presumably produced completely independently of each other. The LOLA 120 m gridded DEM adds additional detail not seen at 64 points per degree (~500 m grid spacing in latitude).  
 
@@ -561,7 +582,7 @@ The first is related to an [LPOD](http://the-moon.us/wiki/June_11,_2009) about t
 
 </table>
 
-The resemblance is good, although the simulation clearly shows a slightly stronger [libration](http://the-moon.us/wiki/librations) than was observed. The difference is primarily due to the LTVT image being an orthographic projection along lines parallel to the direction to the Moon's center. Because of the Moon's 0.5° apparent size in the sky, the actual view from Earth is off-axis by about 0.25° at the limb and the orthographic view is representing that region at an angle that is too steep by about that amount. Presenting an orthographic view with the libration reduced by 0.25° would give a more realistic result. The wavy band of black shown between the sunlit limb and sky is a "bug" in a development version of LTVT_v0_20\. This "color" was intended to be used only for parts of the physical surface of the Moon that are both visible and in darkness. The bug has been corrected, and the release version shows the proper transition, at the limb, from sunlit surface to sky. The Kaguya orthographic simulation is repeated, without the bug, using the preliminary [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010\. The final frame shows the simulation produced with the 16 points per degree LOLA DEM, including [corrections](http://ltvt.wikispaces.com/Digital+Topography#PerspectiveCorrection) for the perspective effects resulting from the observer's finite distance from the Moon (for example, on expects to see slightly less far over the limb than in an orthographic view).  
+The resemblance is good, although the simulation clearly shows a slightly stronger [libration](http://the-moon.us/wiki/librations) than was observed. The difference is primarily due to the LTVT image being an orthographic projection along lines parallel to the direction to the Moon's center. Because of the Moon's 0.5° apparent size in the sky, the actual view from Earth is off-axis by about 0.25° at the limb and the orthographic view is representing that region at an angle that is too steep by about that amount. Presenting an orthographic view with the libration reduced by 0.25° would give a more realistic result. The wavy band of black shown between the sunlit limb and sky is a "bug" in a development version of LTVT_v0_20\. This "color" was intended to be used only for parts of the physical surface of the Moon that are both visible and in darkness. The bug has been corrected, and the release version shows the proper transition, at the limb, from sunlit surface to sky. The Kaguya orthographic simulation is repeated, without the bug, using the preliminary [LOLA](Sources-of-Planetary-DEM-Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010\. The final frame shows the simulation produced with the 16 points per degree LOLA DEM, including [corrections](Digital-Topography#PerspectiveCorrection) for the perspective effects resulting from the observer's finite distance from the Moon (for example, on expects to see slightly less far over the limb than in an orthographic view).  
 <a name="LodrigussCrescent"></a>  
 The second is a view of a thin lunar crescent by American professional photojournalist [Jerry Lodriguss](http://www2.lpod.org/?m=20070528). It is usually difficult to identify the features seen in such images with certainty because so little of the surface is visible in such instances, and it is lit at an unfamiliar angle.  
 
@@ -596,9 +617,9 @@ The second is a view of a thin lunar crescent by American professional photojour
 The resemblance of the predicted and observed detail is quite remarkable, although some of the features are, of course, a bit brighter or darker than the simple model (without local reflectance variations) predicts. Note that if there is any doubt as to what surface features produce the pattern of light and shadow in the simulation, their identity can be made clear by manually rotating them into better view by changing the sub-observer point. For example, see the [April 14 2010 New Moon](April%2014%202010%20New%20Moon) page for the interpretation of an even thinner crescent.  
 <a name="PerspectiveCorrection"></a>  
 
-#### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Perspective Correction"></a>**Perspective Correction**
+#### <a name="Perspective-Correction"></a>**Perspective Correction**
 
-LTVT versions 0_21_4 and beyond provide a checkbox in the [DEM Options](DEM%20Options.html) that allows the projected positions of features in the 3D simulations to be automatically corrected for the actual viewing angle, at each point, based on the computed distance from the observer to target planet. Here is another example of the limb crater [Compton](http://the-moon.us/wiki/Compton) as observed from Earth by the [AstronoMinsk imagers](http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090630_Humboldtianum_en.htm), and the 3D simulation rendered using the 16 points per degree LOLA DEM both in the normal orthographic projection and in full perspective:  
+LTVT versions 0_21_4 and beyond provide a checkbox in the [DEM Options](DEM%20Options) that allows the projected positions of features in the 3D simulations to be automatically corrected for the actual viewing angle, at each point, based on the computed distance from the observer to target planet. Here is another example of the limb crater [Compton](http://the-moon.us/wiki/Compton) as observed from Earth by the [AstronoMinsk imagers](http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090630_Humboldtianum_en.htm), and the 3D simulation rendered using the 16 points per degree LOLA DEM both in the normal orthographic projection and in full perspective:  
 
 <table class="wiki_table">
 
@@ -669,7 +690,7 @@ Here are the views, with and without perspective correction, using the 64 points
 To see the difference, which amounts to an approximately 0.25° difference in effective [libration](http://the-moon.us/wiki/librations), open the full sized screen shots in separate windows and blink between them.  
 <a name="SunAngleCorrection"></a>  
 
-#### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Sun Angle Correction"></a>**Sun Angle Correction**
+#### <a name="Global-Grid-Sun-Angle-Correction"></a>**Sun Angle Correction**
 
 LTVT approximates the Sun as an infinitely distant point light source. Versions 0_21_4 and beyond provide radio buttons in the _Geometry_ section of the [Main Screen](Main%20Screen) allowing one to visualize, in the 2D and 3D DEM simulations, how lighting and shadow lengths may be affected by the Sun's finite angular size.  
 
@@ -709,7 +730,7 @@ As an example, at left, below, is a portion of [a photo](http://www.unigraph.de/
 
 _(the animation is scaled to overlay Harald's reference image; click each to see full size)_  
 
-The simulations were created using the [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) stereographic DEM of the region poleward of 75°S at a resolution of one point per 240 m (along lines of latitude).  
+The simulations were created using the [LOLA](Sources-of-Planetary-DEM-Data#LOLA) stereographic DEM of the region poleward of 75°S at a resolution of one point per 240 m (along lines of latitude).  
 
 In the present case, a point source at the Sun's center appears, on the whole, to provide the closest approximation to the observed lighting. This is somewhat expected, since only a small fraction of light originates the Sun's extreme upper or lower limb.  
 
@@ -717,7 +738,7 @@ Note that the effect of the radio buttons is not the same as simply advancing or
 
 <a name="FullDiskTests"></a>  
 
-#### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Full Disk Tests"></a>**Full Disk Tests**
+#### <a name="Global-Grid-Full-Disk-Tests"></a>**Full Disk Tests**
 
 The following are a few random examples from the [Calibrated Full Disk images](Calibrated%20Full%20Disk%20images) collection, shown in their original geometries, with two-dimensional simulations based on the Kaguya DEM.  
 
@@ -821,7 +842,7 @@ Attempts to date _drawings_ are much less certain because the terminator feature
 
 <a name="HeightTests"></a>  
 
-#### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Height Tests"></a>**Height Tests**
+#### <a name="Global-Grid-Height-Tests"></a>**Height Tests**
 
 There was some discussion in the LPOD's from [November 20, 2009](http://the-moon.us/wiki/November_20,_2009) and [November 22, 2009](http://the-moon.us/wiki/November_20,_2009) about height variations within and around [Archimedes](http://the-moon.us/wiki/Archimedes) as represented in various Kaguya data sets. One way of testing the accuracy of the global DEM is compare the observed pattern of shadow and light with what is actually observed. Here are two amateur images of Archimedes (remapped to aerial views) compared to the shadow patterns predicted from the 16 points per degree Kaguya global DEM and the 64 points per degree LOLA DEM. The photo on the left was taken by Rafaello Lena from Rome, Italy (2009 Oct 26 - 18:00 UT), and the one on the right by [Alan Friedman](http://www.avertedimagination.com/img_pages/archimedes081606.html) from Buffalo, New York (2006 Aug 16 - 10:15 UT).  
 
@@ -913,9 +934,9 @@ The chart confirms what can be seen by eye: the Kaguya rim heights are systemati
 
 <a name="LOLA"></a>  
 
-## <a name="Digital Lunar Topography-LOLA DEM's"></a>LOLA DEM's
+## <a name="LOLA-DEMs"></a>LOLA DEM's
 
-LOLA is an altimeter instrument currently operating as part of NASA's [LRO](http://the-moon.us/wiki/LRO) mission to the Moon. Like the Kaugya laser altimeter, it produces [data sets](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) representing both individual points, and those points processed to give data on regular grids (both simple cylindrical and polar in the case of LOLA).  
+LOLA is an altimeter instrument currently operating as part of NASA's [LRO](http://the-moon.us/wiki/LRO) mission to the Moon. Like the Kaugya laser altimeter, it produces [data sets](Sources-of-Planetary-DEM-Data#LOLA) representing both individual points, and those points processed to give data on regular grids (both simple cylindrical and polar in the case of LOLA).  
 
 The initial release of LOLA data from the first five months of operation include a global gridded DEM at 64 points per degree which, although it suffers from numerous digital artifacts, appears to have significantly higher spatial resolution than the Kaguya global DEM (16 points per degree). This is somewhat surprising, since according to the LOLA documentation, each month of operation is expected to add only about two tracks per degree of longitude at the Moon's equator, so after five months of operation one would expect only about 10 points per degree. In addition, unexpected [optical alignment problems](http://imbrium.mit.edu/CATALOG/ERRATA.TXT) appear to have caused a loss of most of the data that LOLA had expected to collect during times when the spacecraft is in darkness (potentially up to half of some orbits). As a result, one would think that much of the gridded data at the equator must have been filled in by interpolation. Nonetheless it successfully depicts many features of surprising small extent in longitude.  
 
