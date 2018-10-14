@@ -7,7 +7,7 @@
 ###   Overview
 
 *   [What is LTVT?](User-Guide-What-Is-LTVT)
-*   [Why LTVT?](User-Guide-Why-LTVT?)
+*   [Why LTVT?](User-Guide-Why-LTVT)
 *   [What LTVT can do for you](User-Guide-What-LTVT-Can-Do)
 
 ###   What You Need to Know
