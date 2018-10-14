@@ -23,7 +23,7 @@ Moving the LTVT Wiki to github has required a lot of work.  There's still lots t
   * They got left out on some pages during the markdown conversion process 
   * github markdown doesn't like spaces in anchors (bitbucket doesn't even support them)
 
-### How you can help
+### How you can contribute
 
 * Non-developers 
   * call out any problems you see by 
