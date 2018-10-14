@@ -15,3 +15,7 @@ Some tools that are useful for moving a wiki from html to markdown
 * the-moon.us/wiki
 * ww2.lpod.org
   
+### Frequent operations 
+
+* convert html tables to markdown tables
+* convert links from html to markdown
