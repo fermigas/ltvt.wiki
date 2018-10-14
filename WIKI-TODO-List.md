@@ -1,4 +1,4 @@
-Moving the LTVT Wiki to github has required a lot of work.  There's still lots to do.
+Moving the LTVT Wiki to github has required a lot of work.  There's still lots to do.  (NOTE:  This thread is only about this LTVT WIKI, not the source code repo).
 
 ### What's been done
 
@@ -22,3 +22,20 @@ Moving the LTVT Wiki to github has required a lot of work.  There's still lots t
 * Table of Contents on many pages
   * They got left out on some pages during the markdown conversion process 
   * github markdown doesn't like spaces in anchors (bitbucket doesn't even support them)
+
+### How you can help
+
+* Non-developers 
+  * call out any problems you see by 
+      * creating an [issue](https://github.com/fermigas/ltvt/issues) (it's also one of the the tabs above)
+      * start a thread on [Cloudy Nights -> Observing -> Lunar Observing](https://www.cloudynights.com/forum/84-lunar-observing/)
+      * pile on to the [Long term status of Lunar Terminator Visualization Tool?](https://www.cloudynights.com/topic/623894-long-term-status-of-lunar-terminator-visualization-tool/) thread  
+
+* Developers 
+  * Step 1:  communicate with me as to what you want to do 
+      * in the issues tab or 
+      * on the Cloudy Nights threads above
+  * Step(s) 2:  fork the Wiki, clone it, make your changes, push them, then make a pull request
+
+  
+  
