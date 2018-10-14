@@ -4,7 +4,7 @@
     *   [The User's Guide](TitlePage.htm)
 *   [Overview](.)
     *   [What is LTVT?](Getting_Started.htm)
-    *   [Why LTVT?](Why_LTVT.htm)
+    *   [Why LTVT?](ughtml/Why_LTVT.htm)
     *   [What LTVT can do for you](What_LTVT_can_do.htm)
 *   [What You Need to Know](.)
     *   [How LTVT is distributed](Distribution.htm)
