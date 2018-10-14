@@ -20,7 +20,7 @@ where **lores.jpg**, **hires.jpg** and **hires_clem.jpg** (or their *.bmp equiva
 
 [Step-by-step instructions](User-Guide-Texture-Files-Step-By-Step) for adding specific high resolution texture maps are given on a separate page. The following sections provide an overview of the options available.
 
-## If you have the [Virtual Moon Atlas](http://the-moon.us/wiki/VMA "Open site about VMA in a web browser window")
+## If you have the [Virtual Moon Atlas](https://www.ap-i.net/avl/en/start "Open site about VMA in a web browser window")
 
 Since most users of LTVT will have already tried VMA, the easiest way to obtain high resolution texture files is to "borrow" them from your VMA installation. One way to do this is to click **Texture** in the LTVT [Main Window](User-Guide-Main-Form) with either the _High Resolution Shaded Relief_ (the Texture 2 default) or the _Clementine Photo Mosaic_ (the Texture 3 default) radio button selected. LTVT will ask you to browse for the missing texture file. Simply go to the VMA textures folder, which is typically located at something like:
 
@@ -32,7 +32,7 @@ Another way is to use [**Change external file associations...**](User-Guide-Chan
 
 ## If you do not have the Virtual Moon Atlas
 
-If you do not have VMA, you may well want to [download a copy](http://the-moon.us/wiki/VMA "Open site about VMA in a web browser window"). Not only will this supply usable texture files, but it is a very fine program in its own right, with many features not present in LTVT, such as telling you the dates of the various phases of the Moon, interesting information about lunar history and geology, and links to a database of high resolution photos.
+If you do not have VMA, you may well want to [download a copy](https://www.ap-i.net/avl/en/start "Open site about VMA in a web browser window"). Not only will this supply usable texture files, but it is a very fine program in its own right, with many features not present in LTVT, such as telling you the dates of the various phases of the Moon, interesting information about lunar history and geology, and links to a database of high resolution photos.
 
 The high resolution USGS Shaded Relief texture file is included with the "Expert" version of VMA. The VMA downloads page has an option for downloading and adding the high resolution Clementine photomosaic to the Textures folder. This is in the form of a *.exe file, which, when you execute it on your hard drive, will "install" the **hires_clem.jpg** file (you can actually do this without having the rest of VMA installed -- the Clementine image will be placed by itself in a newly created Textures file).
 
