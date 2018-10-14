@@ -9,6 +9,7 @@ Some tools that are useful for moving a wiki from html to markdown
 * https://www.freeformatter.com/html-formatter.html
 * https://jmalarcon.github.io/markdowntables/
 * https://www.browserling.com/tools/html-to-markdown
+* https://www.aconvert.com/ebook/chm-to-html/
 
 ## Frequently-used replacement strings
 
