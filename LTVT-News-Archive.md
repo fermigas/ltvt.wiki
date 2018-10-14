@@ -232,7 +232,7 @@ This is a complete listing of all [News](News) announcements that have been post
 
 **March 12, 2011**  
 
-*   The updated [LOLA DEM files](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA), nominally set for their quarterly release on March 15th, appear to have been available since Feb 22nd. The LRO [Wide Angle Camera](http://the-moon.wikispaces.com/LROC) Global Mosaic also appears to have been released on March 11, 2011\. There seems little [explanation](http://wms.lroc.asu.edu/lroc/wac_mosaic_about) of the [raw files](http://lroc.sese.asu.edu/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_1001/DATA/BDR/WAC_GLOBAL) in PDS ".IMG" format. The [thumbnail images](http://wms.lroc.asu.edu/lroc/wac_mosaic) suggest the files with names containing "O" are orthographic projections, while the two with "P" are polar stereographic. For those with sufficient computer memory available, it should be possible to convert all of these to LTVT-readable .BMP format using the [PDS IMG Reader](http://ltvt.wikispaces.com/Utility+Programs#PDS_IMG_Reader) utility (which can also be used to read the embedded ASCII LBL data at the start of each file, which can then be used to decode the remainder of the file). The "E" sets are apparently in simple cylindrical projection ("equirectangular") and can be loaded as LTVT textures. The orthographic "O" sets can be "calibrated" and loaded as if they were normal [Earth-based photos](User%20Photo%20Calibration%20Window.html), but setting the observer longitude/latitude to the selenographic longitude/latitude of the center point, and the observer elevation to "-999" (noting that the mosaics have no definite date or time). LTVT does not currently have a built-in mechanism for loading polar stereographic images (other than DEM's), so the "P" files would need to be converted to an orthographic or simple cylindrical format.
+*   The updated [LOLA DEM files](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA), nominally set for their quarterly release on March 15th, appear to have been available since Feb 22nd. The LRO [Wide Angle Camera](http://the-moon.us/wiki/LROC) Global Mosaic also appears to have been released on March 11, 2011\. There seems little [explanation](http://wms.lroc.asu.edu/lroc/wac_mosaic_about) of the [raw files](http://lroc.sese.asu.edu/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_1001/DATA/BDR/WAC_GLOBAL) in PDS ".IMG" format. The [thumbnail images](http://wms.lroc.asu.edu/lroc/wac_mosaic) suggest the files with names containing "O" are orthographic projections, while the two with "P" are polar stereographic. For those with sufficient computer memory available, it should be possible to convert all of these to LTVT-readable .BMP format using the [PDS IMG Reader](http://ltvt.wikispaces.com/Utility+Programs#PDS_IMG_Reader) utility (which can also be used to read the embedded ASCII LBL data at the start of each file, which can then be used to decode the remainder of the file). The "E" sets are apparently in simple cylindrical projection ("equirectangular") and can be loaded as LTVT textures. The orthographic "O" sets can be "calibrated" and loaded as if they were normal [Earth-based photos](User%20Photo%20Calibration%20Window.html), but setting the observer longitude/latitude to the selenographic longitude/latitude of the center point, and the observer elevation to "-999" (noting that the mosaics have no definite date or time). LTVT does not currently have a built-in mechanism for loading polar stereographic images (other than DEM's), so the "P" files would need to be converted to an orthographic or simple cylindrical format.
 
 **December 5, 2010**  
 
@@ -252,7 +252,7 @@ This is a complete listing of all [News](News) announcements that have been post
 
 **October 20, 2010**  
 
-*   A new version of the basic lunar dot file for the IAU-named features is available on the [LTVT download](http://ltvt.wikispaces.com/LTVT+download#Newest) page. It incorporates the new lunar positions and diameters [announced](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/411-Lunar-Coordinates-Now-Available-in-ULCN-2005.html) by the IAU on October 18, 2010\. The positions correlate much better than previous ones with the ULCN2005-controlled [texture files](texture%20files.html) from Map-a-Planet and with new products such as the Kaguya and LOLA [DEM](Digital%20Topography.html)'s, except in areas on the farside where a shaded relief map was used for the revision. In those areas the new positions and diameters appear to be less accurate than the earlier ones.
+*   A new version of the basic lunar dot file for the IAU-named features is available on the [LTVT download](http://ltvt.wikispaces.com/LTVT+download#Newest) page. It incorporates the new lunar positions and diameters [announced](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/411-Lunar-Coordinates-Now-Available-in-ULCN-2005.html) by the IAU on October 18, 2010\. The positions correlate much better than previous ones with the ULCN2005-controlled [texture files](texture%20files.html) from Map-a-Planet and with new products such as the Kaguya and LOLA [DEM](the-moon.us/wiki)'s, except in areas on the farside where a shaded relief map was used for the revision. In those areas the new positions and diameters appear to be less accurate than the earlier ones.
 
 **September 16, 2010**  
 
@@ -268,7 +268,7 @@ This is a complete listing of all [News](News) announcements that have been post
 
 **September 12, 2010**  
 
-*   Uploaded Version 1.4 of the [PDS IMG Reader](http://ltvt.wikispaces.com/Utility+Programs#PDS_IMG_Reader), which can read and convert the band-interleaved data from the Chandrayaan-1 [Moon Mineralogy Mapper](http://the-moon.wikispaces.com/Chandrayaan-1) (M3) instrument, and Version 1.6 of the [LROC WAC Viewer](http://ltvt.wikispaces.com/Utility+Programs#WAC_Viewer), which can correct images for geometric distortion (although imperfectly with the coefficients provided).
+*   Uploaded Version 1.4 of the [PDS IMG Reader](http://ltvt.wikispaces.com/Utility+Programs#PDS_IMG_Reader), which can read and convert the band-interleaved data from the Chandrayaan-1 [Moon Mineralogy Mapper](http://the-moon.us/wiki/Chandrayaan-1) (M3) instrument, and Version 1.6 of the [LROC WAC Viewer](http://ltvt.wikispaces.com/Utility+Programs#WAC_Viewer), which can correct images for geometric distortion (although imperfectly with the coefficients provided).
 
 **September 10, 2010**  
 
@@ -308,7 +308,7 @@ This is a complete listing of all [News](News) announcements that have been post
 
 **August 4, 2010**  
 
-*   The [dot files](dot%20files) of IAU-approved lunar names have been updated to include three [new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/401-Three-New-Names-Approved-for-the-Moon.html) approved by the IAU on August 2, 2010\. One of these [Cai Lun](http://planetarynames.wr.usgs.gov/Feature/14749) is marginally visible from Earth (beyond [Nansen](http://the-moon.wikispaces.com/Nansen)) with favorable libration.
+*   The [dot files](dot%20files) of IAU-approved lunar names have been updated to include three [new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/401-Three-New-Names-Approved-for-the-Moon.html) approved by the IAU on August 2, 2010\. One of these [Cai Lun](http://planetarynames.wr.usgs.gov/Feature/14749) is marginally visible from Earth (beyond [Nansen](http://the-moon.us/wiki/Nansen)) with favorable libration.
 
 **July 15, 2010**  
 
@@ -316,11 +316,11 @@ This is a complete listing of all [News](News) announcements that have been post
 
 **June 25, 2010**  
 
-*   The IAU feature name [dot files](dot%20files) for the Moon, Mercury, Venus and Mars have been updated to incorporate [1 new name](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/394-New-Name-for-a-Small-Crater-on-Venus.html) on Venus, [6 new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/396-Six-New-Names-Approved-for-Features-on-Mars.html) on Mars, and minor changes made by the IAU to several [Origin](http://the-moon.wikispaces.com/IAU%20Name%20Origins) fields.
+*   The IAU feature name [dot files](dot%20files) for the Moon, Mercury, Venus and Mars have been updated to incorporate [1 new name](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/394-New-Name-for-a-Small-Crater-on-Venus.html) on Venus, [6 new names](http://astrogeology.usgs.gov/HotTopics/index.php?/archives/396-Six-New-Names-Approved-for-Features-on-Mars.html) on Mars, and minor changes made by the IAU to several [Origin](http://the-moon.us/wiki/IAU%20Name%20Origins) fields.
 
 **May 4, 2010**  
 
-*   Example illustrating the effectiveness of 3D DEM simulations with full perspective correction added to [the-Moon Wiki](http://the-moon.wikispaces.com/North+Pole#StefanLammelPhoto).
+*   Example illustrating the effectiveness of 3D DEM simulations with full perspective correction added to [the-Moon Wiki](http://the-moon.us/wiki/North+Pole#StefanLammelPhoto).
 
 **April 29, 2010**  
 

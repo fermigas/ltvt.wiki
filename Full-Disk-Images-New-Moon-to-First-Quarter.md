@@ -1008,7 +1008,7 @@ _(New Moon to First Quarter : solar longitude +180° to +90°)_
 </td>
     </tr>
     <tr>
-        <td><a href="http://lpod.wikispaces.com/March+31%2C+2009">Nick Smith</a><br />
+        <td><a href="http://the-moon.us/wiki/March_31,_2009">Nick Smith</a><br />
 </td>
         <td>2009/3/29<br />
 </td>
@@ -1848,7 +1848,7 @@ _(New Moon to First Quarter : solar longitude +180° to +90°)_
 </td>
     </tr>
     <tr>
-        <td><a href="http://lpod.wikispaces.com/March+31%2C+2009">Nick Smith</a><br />
+        <td><a href="http://the-moon.us/wiki/March_31,_2009">Nick Smith</a><br />
 </td>
         <td>2009/3/1<br />
 </td>

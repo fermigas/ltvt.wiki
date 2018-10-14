@@ -4,7 +4,7 @@ USGS1  <-- please do not disturb this line.  The file must begin with these five
 * Prepared by Jim Mosher (jimmosher@yahoo.com  2008 Dec 6)
 
 * It has been transcribed from the list at:
-*   http://the-moon.wikispaces.com/Lunar+100
+*   http://the-moon.us/wiki/Lunar+100
 * (see that list for an explanation of the sigificance of these features)
 
 * --------
@@ -21,7 +21,7 @@ x, 4 - Apennines, 18.9, -3.7, 401, AA, (correct diameter from 70 to 401)
 x, 5 - Copernicus, 9.7, -20.1, 93, AA
 x, 6 - Tycho, -43.4, -11.1, 85, AA
 x, 7 - Altai Scarp, -24.3, 22.6, 425, AA
-x, 8 - Theophilus Cyrillus Catharina, -14.6, 24.8, 300, AA, (modified from -13.2, 24.0, —) 
+x, 8 - Theophilus Cyrillus Catharina, -14.6, 24.8, 300, AA, (modified from -13.2, 24.0, ï¿½) 
 x, 9 - Clavius, -58.8, -14.1, 225, AA
 x, 10 - Mare Crisium, 18.0, 59.0, 540, AA
 x, 11 - Aristarchus, 23.7, -47.4, 40, AA
@@ -30,7 +30,7 @@ x, 13 - Gassendi, -17.6, -40.1, 101, AA
 x, 14 - Sinus Iridum, 45.0, -32.0, 260, AA
 x, 15 - Straight Wall, -21.8, -7.8, 110, AA
 x, 16 - Petavius, -25.1, 60.4, 177, AA
-x, 17 - Schröter's Valley, 26.2, -50.8, 168, AA
+x, 17 - Schrï¿½ter's Valley, 26.2, -50.8, 168, AA
 x, 18 - Mare Serenitatis dark edges, 17.8, 23.0, N/A, AA
 x, 19 - Alpine Valley, 49.0, 3.0, 165, AA
 x, 20 - Posidonius, 31.8, 29.9, 95, AA
@@ -65,7 +65,7 @@ x, 48 - Cauchy region, 10.5, 38.0, 130, AA
 x, 49 - Gruithuisen Delta & Gamma, 36.3, -40.0, 20, AA
 x, 50 - Cayley Plains, 4.0, 15.1, 14, AA
 x, 51 - Davy crater chain, -11.1, -6.6, 50, AA
-x, 52 - Crüger, -16.7, -66.8, 45, AA
+x, 52 - Crï¿½ger, -16.7, -66.8, 45, AA
 x, 53 - Lamont, 4.4, 23.7, 106, AA
 x, 54 - Hippalus Rilles, -24.5, -29.0, 240, AA
 x, 55 - Baco, -51.0, 19.1, 69, AA
@@ -74,8 +74,8 @@ x, 57 - Reiner Gamma, 7.7, -59.2, 70, AA
 x, 58 - Rheita Valley, -42.5, 51.5, 445, AA
 x, 59 - Schiller-Zucchius basin, -56.0, -45.0, 335, AA
 x, 60 - Kies Pi, -26.9, -24.2, 45, AA
-x, 61 - Mösting A, -3.2, -5.2, 13, AA
-x, 62 - Rümker, 40.8, -58.1, 70, AA
+x, 61 - Mï¿½sting A, -3.2, -5.2, 13, AA
+x, 62 - Rï¿½mker, 40.8, -58.1, 70, AA
 x, 63 - Imbrium sculpture, 11.0, 12.0, ?, AA
 x, 64 - Descartes, -11.7, 15.7, 48, AA
 x, 65 - Hortensius domes, 7.6, -27.9, 10, AA
@@ -95,7 +95,7 @@ x, 78 - Lambert R, 23.8, -20.6, 54, AA
 x, 79 - Sinus Aestuum, 12.0, -3.5, 90, AA
 x, 80 - Orientale basin, -19.0, -95.0, 930, AA
 x, 81 - Hesiodus A, -30.1, -17.0, 15, AA
-x, 82 - Linné, 27.7, 11.8, 2.4, AA
+x, 82 - Linnï¿½, 27.7, 11.8, 2.4, AA
 x, 83 - Plato craterlets, 51.6, -9.4, 101, AA
 x, 84 - Pitatus, -29.8, -13.5, 97, AA
 x, 85 - Langrenus rays, -8.9, 60.9, 132, AA

@@ -83,7 +83,7 @@ The red and blue lines are the terminator on the Earth (as seen from the Moon).
 
 ## <a name="lunar-geometry"></a>Lunar Geometry
 
-These aerial views from over the Moon's north pole plot several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.wikispaces.com/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine. The terminator and limb are shown at 06:00 UT.  
+These aerial views from over the Moon's north pole plot several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.us/wiki/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine. The terminator and limb are shown at 06:00 UT.  
 
 <table class="wiki_table">
 
@@ -129,7 +129,7 @@ An observer looking square to the limb will see the targets disposed left to the
 
 ## <a name="simulations"></a>Simulations
 
-The following simulations were created using LTVT to remap Earth-based images taken with similar lighting and librations. The first uses [Plate A10](http://www.lpi.usra.edu/resources/cla/info/a10/) from the _[Consolidated Lunar Atlas](http://the-moon.wikispaces.com/Consolidated+Lunar+Atlas)_. The remainder are amateur images taken by [George Tarsoudis](http://lpod.org/coppermine/displayimage.php?pos=-1548) (2007 May 27 19:50 UT), [Wolfgang Paech](http://www.astrotech-hannover.de/mond/bilder/mosaike/26-07-07_gross_20-10+20-23_UT.jpg) (2007 Jul 26 20:16 UT) and [Wes Higgins](http://lpod.wikispaces.com/March+11%2C+2009) (2005 Aug 18 ~05:00 UT)  
+The following simulations were created using LTVT to remap Earth-based images taken with similar lighting and librations. The first uses [Plate A10](http://www.lpi.usra.edu/resources/cla/info/a10/) from the _[Consolidated Lunar Atlas](http://the-moon.us/wiki/Consolidated+Lunar+Atlas)_. The remainder are amateur images taken by [George Tarsoudis](http://lpod.org/coppermine/displayimage.php?pos=-1548) (2007 May 27 19:50 UT), [Wolfgang Paech](http://www.astrotech-hannover.de/mond/bilder/mosaike/26-07-07_gross_20-10+20-23_UT.jpg) (2007 Jul 26 20:16 UT) and [Wes Higgins](http://the-moon.us/wiki/March_11,_2009) (2005 Aug 18 ~05:00 UT)  
 
 <table class="wiki_table">
 
@@ -173,7 +173,7 @@ The following simulations were created using LTVT to remap Earth-based images ta
 
 The letters indicate where the LCROSS targets (identified in the previous screenshot) would appear as seen from Hawaii at 06:00 UT. The dots (and associated crater ellipses) were automatically placed by the LTVT program. They should be fairly accurate in azimuth, but topographic variations can cause them to plot too far from or too close to the limb. Consult the earlier training exercise examples (the Kaguya topography maps) to decide which visible features actually correspond to the targets.  
 
-The Moon is oriented in the simulations as it would appear in an equatorially mounted telescope (celestial north up), and the pixel scale is half that of the IRTF slit jaw viewing camera. During this sequence, the north pole rotates onto the visible disk (note, particularly, the changing position of [Anaxagoras](http://the-moon.wikispaces.com/Anaxagoras) relative to the limb), and the lighting is approaching a [Full Moon](http://the-moon.wikispaces.com/Full+Moon) condition.  
+The Moon is oriented in the simulations as it would appear in an equatorially mounted telescope (celestial north up), and the pixel scale is half that of the IRTF slit jaw viewing camera. During this sequence, the north pole rotates onto the visible disk (note, particularly, the changing position of [Anaxagoras](http://the-moon.us/wiki/Anaxagoras) relative to the limb), and the lighting is approaching a [Full Moon](http://the-moon.us/wiki/Full+Moon) condition.  
 
 <a name="SimilarDates"></a>  
 

@@ -107,7 +107,7 @@ http://www.skytrip.de/mond/mond2008-02-13-2a.jpg
 *Page: http://home.avvanta.com/~thomast/astro/highres.html
 http://home.avvanta.com/~thomast/astro/moon20030706_high.jpg
 
-*Name: Thomas Böhme
+*Name: Thomas Bï¿½hme
 *Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o80340ea1421afd6e331c9dc11f9fef18&kat=0&ukat=Mond
 http://bilder.astroclub-radebeul.de/images/objects/o80340ea1421afd6e331c9dc11f9fef18/uebersicht_mittel.jpg
 
@@ -215,7 +215,7 @@ http://www.muk.uni-hannover.de/~theusner/mond/20031014/mond_20031014_0257-0335ut
 *Page: http://www.muk.uni-hannover.de/~theusner/mond/
 http://www.muk.uni-hannover.de/~theusner/mond/20031015/mond_20031015_0320-0347utc_90tb.jpg
 
-*Name: Thomas Böhme
+*Name: Thomas Bï¿½hme
 *Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o4d4fea72b5d59a85a062c27f079de11e&kat=0&ukat=Mond
 http://bilder.astroclub-radebeul.de/images/objects/o4d4fea72b5d59a85a062c27f079de11e/1200-x-1600.jpg
 
@@ -616,7 +616,7 @@ http://jeanyves.letellier.perso.sfr.fr/lune%2011%20avril.jpg
 *Name: Vicente J. Molina 
 *Time of following image is guessed from shadows; geometric accuracy is very low
 *Page: http://fotografialunar.blogspot.com/2008/12/cuarto-creciente.html
-* and: http://lpod.wikispaces.com/December+23,+2008
+* and: http://the-moon.us/wiki/December_23,_2008
 http://img8.imageshack.us/img8/7782/cuartocrecienteweb.jpg
 
 *Name: Alex Sanz
@@ -625,7 +625,7 @@ http://img8.imageshack.us/img8/7782/cuartocrecienteweb.jpg
 http://www.astrosurf.com/asanz/LUN-12-7-07-03-33TU-11.jpg
 
 *Name: Nick Smith
-*Page: http://lpod.wikispaces.com/March+31%2C+2009
+*Page: http://the-moon.us/wiki/March_31,_2009
 http://i.pbase.com/o4/38/657538/1/110763337.qk7ec8P9.2903093.1dayoldMoon.jpg
 http://k41.pbase.com/o6/38/657538/1/109748126.tXYk98Cn.010309902.jpg
 

@@ -75,7 +75,7 @@ The red and blue lines are the terminator on the Earth (as seen from the Moon).
 
 ## <a name="lunar-geometry"></a>Lunar Geometry
 
-These aerial views from over the Moon's north pole plot several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.wikispaces.com/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine.  
+These aerial views from over the Moon's north pole plot several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.us/wiki/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine.  
 
 <table class="wiki_table">
 
@@ -109,7 +109,7 @@ An observer looking square to the limb will see the targets disposed left to the
 
 ## <a name="simulations"></a>Simulations
 
-The following simulations were created using LTVT to remap Earth-based images taken with similar lighting and librations. The first uses an image taken by American amateur [Tom Bash](http://tech.groups.yahoo.com/group/lunar-observing/message/22833) on August 10, 2008 at 05:07 UT. The second uses [Plate A10](http://www.lpi.usra.edu/resources/cla/info/a10/) from the _[Consolidated Lunar Atlas](http://the-moon.wikispaces.com/Consolidated+Lunar+Atlas)_.  
+The following simulations were created using LTVT to remap Earth-based images taken with similar lighting and librations. The first uses an image taken by American amateur [Tom Bash](http://tech.groups.yahoo.com/group/lunar-observing/message/22833) on August 10, 2008 at 05:07 UT. The second uses [Plate A10](http://www.lpi.usra.edu/resources/cla/info/a10/) from the _[Consolidated Lunar Atlas](http://the-moon.us/wiki/Consolidated+Lunar+Atlas)_.  
 
 <table class="wiki_table">
 
@@ -145,7 +145,7 @@ The letters indicate where the LCROSS targets (identified in the previous screen
 
 ## <a name="similar-dates-in-past"></a>Similar Dates in Past
 
-At the midpoint of the LCROSS practice run on July 1, 2009 (at 06:00 UT), the Sun will be at a longitude of 75.5°E ([colongitude](http://the-moon.wikispaces.com/Colongitude) 14.5°) and a latitude of +0.6°. The [librations](http://the-moon.wikispaces.com/Librations) as seen from Hawaii will be +7.0° in longitude and +7.4° in latitude. By the midpoint of the July 2nd run, 24 hours later, the Sun's position will have advanced to Colongitude 26.7° and the librations to +6.6° (lon)/ +7.2° (lat).  
+At the midpoint of the LCROSS practice run on July 1, 2009 (at 06:00 UT), the Sun will be at a longitude of 75.5°E ([colongitude](http://the-moon.us/wiki/Colongitude) 14.5°) and a latitude of +0.6°. The [librations](http://the-moon.us/wiki/Librations) as seen from Hawaii will be +7.0° in longitude and +7.4° in latitude. By the midpoint of the July 2nd run, 24 hours later, the Sun's position will have advanced to Colongitude 26.7° and the librations to +6.6° (lon)/ +7.2° (lat).  
 
 The following list gives dates and times from January 2000 through January 2010 on which similar conditions could be observed. It was prepared with a special version of the LTVT [Libration Tabulator](Libration%20Tabulator\), searching for similar colongitudes (rather than for sun angles at a particular feature, as it normally does). The list consists of a series of start and end lines defining the intervals in which the colongitude was within ±10° of the LCROSS value _simultaneous_ with the Moon's north pole being tipped toward Earth (as seen by a geocentric observer).  
 

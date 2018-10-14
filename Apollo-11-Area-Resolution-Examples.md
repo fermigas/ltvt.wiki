@@ -55,7 +55,7 @@ Comparison of Earth-based photos with the preceding reference images is helpful 
 </tr>
 <tr>
 <td><a href="files/Collins_area_craterlets_Daversin.JPG"><img src="files/Collins_area_craterlets_Daversin.JPG" width="160" /></a></td>
-<td><a href="http://www.lpod.org/archive/LPOD-2004-12-15.htm">Bruno Daversin</a> </td>
+<td><a href="http://ww2.lpod.org/archive/LPOD-2004-12-15.htm">Bruno Daversin</a> </td>
 
 <td >600  </td>
 <td >?  </td>
@@ -68,7 +68,7 @@ Comparison of Earth-based photos with the preceding reference images is helpful 
 
 Right-click on the thumbnails to open the full-sized screenshots in separate windows or browser tabs for comparison with the Lunar Orbiter detail.  
 
-The [LPOD](http://www.lpod.org/archive/LPOD-2004-12-15.htm) in which the second image appeared suggested it was detecting craterlets as small as 0.4 km diameter immediately to the west of [Collins](http://the-moon.wikispaces.com/Collins). This seems to have been a bit optimistic. The most prominent craterlets to the left of Collins range in size from 0.7-0.9 km in diameter, and some of the apparent detail shown at this level in the Earth-based image is spurious.  
+The [LPOD](http://www2.lpod.org/archive/LPOD-2004-12-15.htm) in which the second image appeared suggested it was detecting craterlets as small as 0.4 km diameter immediately to the west of [Collins](http://the-moon.us/wiki/Collins). This seems to have been a bit optimistic. The most prominent craterlets to the left of Collins range in size from 0.7-0.9 km in diameter, and some of the apparent detail shown at this level in the Earth-based image is spurious.  
 
 * * *
 

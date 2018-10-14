@@ -165,7 +165,7 @@ U0, 2008/2/13, 17:53:00, 8.7, 50.1, 100, 6398, 8893, -0.821, -6.312, 94.673, -0.
 *URL: http://home.avvanta.com/~thomast/astro/moon20030706_high.jpg
 U0, 2003/7/7, 05:22:00, -122.2, 47.8, 100, 1800, 3208, -3.856, -3.593, 84.554, 1.112, 322, 163, 7.527, 65.034, 348, 3014, 13.366, -68.090, 1, C:\LTVT\Images\moon20030706_high.jpg
 
-*Name: Thomas Böhme
+*Name: Thomas Bï¿½hme
 *Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o80340ea1421afd6e331c9dc11f9fef18&kat=0&ukat=Mond
 *URL: http://bilder.astroclub-radebeul.de/images/objects/o80340ea1421afd6e331c9dc11f9fef18/uebersicht_mittel.jpg
 U0, 2007/3/26, 19:00:00, -70.73375, -29.25883, 2345, 1066, 1600, 7.992, -6.353, 84.541, 0.546, 202, 113, 7.527, 65.034, 402, 1450, 13.366, -68.090, 1, C:\LTVT\Images\uebersicht_mittel.jpg
@@ -302,7 +302,7 @@ U0, 2003/10/14, 03:16:00, 9.7, 52.3, 100, 4446, 4937, -1.380, -0.900, -42.809, 0
 *URL: http://www.muk.uni-hannover.de/~theusner/mond/20031015/mond_20031015_0320-0347utc_90tb.jpg
 U0, 2003/10/15, 03:34:00, 9.7, 52.3, 100, 4400, 5000, -2.720, -2.269, -55.128, 0.786, 2582, 494, -11.281, 54.628, 2148, 4298, -15.399, -53.223, 1, C:\LTVT\Images\mond_20031015_0320-0347utc_90tb.jpg
 
-*Name: Thomas Böhme
+*Name: Thomas Bï¿½hme
 *Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o4d4fea72b5d59a85a062c27f079de11e&kat=0&ukat=Mond
 *URL: http://bilder.astroclub-radebeul.de/images/objects/o4d4fea72b5d59a85a062c27f079de11e/1200-x-1600.jpg
 U0, 2005/9/22, 22:00:00, 13.65, 51.10, 108, 1200, 1599, 7.386, -4.466, -55.519, 0.339, 541, 236, -2.027, 55.180, 653, 1362, -18.101, -58.099, 1, C:\LTVT\Images\1200-x-1600.jpg
@@ -853,7 +853,7 @@ U0, 2008/4/11, 19:00:00, 2.0000, 48.7667, 161, 2160, 3549, 4.982, -4.353, 107.67
 *Time of following image is guessed from shadows; geometric accuracy is very low
 
 *Page: http://fotografialunar.blogspot.com/2008/12/cuarto-creciente.html
-* and: http://lpod.wikispaces.com/December+23,+2008
+* and: http://the-moon.us/wiki/December_23,_2008
 *URL: http://img8.imageshack.us/img8/7782/cuartocrecienteweb.jpg
 U0, 2008/11/5, 19:00:00, -0.5500, 38.1833, 0, 2662, 3545, -5.960, 1.214, 88.489, -1.550, 1572, 657, 18.770, 45.432, 715, 2727, 5.554, -35.380, 1, C:\LTVT\Images\cuartocrecienteweb.jpg
 
@@ -865,7 +865,7 @@ U0, 2007/7/12, 03:33:00, -3.367, 41.417, 1000, 2357, 2433, 3.823, -5.843, -146.0
 U0, 2007/7/13, 04:13:00, -3.367, 41.417, 1000, 2357, 2433, 4.918, -5.384, -158.658, 1.129, 1927, 1347, -73.119, 36.953, 937, 1910, -78.255, -60.646, 1, C:\LTVT\Images\LUN-12-7-07-03-33TU-11.jpg
 
 *Name: Nick Smith
-*Page: http://lpod.wikispaces.com/March+31%2C+2009
+*Page: http://the-moon.us/wiki/March_31,_2009
 *URL: http://i.pbase.com/o4/38/657538/1/110763337.qk7ec8P9.2903093.1dayoldMoon.jpg
 U0, 2009/3/29, 18:30:00, -1.25, 51.75, 68, 2550, 5271, -4.121, -6.037, 136.830, 1.339, 1143, 651, 56.608, 46.179, 1418, 4308, 56.022, -51.508, 1, C:\LTVT\Images\110763337.qk7ec8P9.2903093.1dayoldMoon.jpg
 *URL: http://k41.pbase.com/o6/38/657538/1/109748126.tXYk98Cn.010309902.jpg

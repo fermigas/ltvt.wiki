@@ -617,7 +617,7 @@ The following Earth-based photos show Faustini with librations and lighting simi
 <td>Jérôme Grenier  
 </td>
 
-<td>[scott.jpg](http://www.lpod.org/wp-content/uploads/2007/12/scott.jpg)  
+<td>[scott.jpg](http://www2.lpod.org/wp-content/uploads/2007/12/scott.jpg)  
 </td>
 
 <td>2007 Dec 18  

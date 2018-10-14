@@ -61,7 +61,7 @@ The red and blue lines are the terminator on the Earth (as seen from the Moon).
 
 ## <a name="lunar-geometry"></a>Lunar Geometry
 
-This aerial view from over the Moon's north pole plots several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.wikispaces.com/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine.  
+This aerial view from over the Moon's north pole plots several potential [LCROSS target locations](http://groups.google.com/group/lcross_observation/web/finders) on a recent, and presumbably highly accurate, topographic map published by the [Kaguya](http://the-moon.us/wiki/Kaguya) scientists in the [February 13, 2009](http://www.sciencemag.org/cgi/content/abstract/323/5916/897) issue of _Science_ magazine.  
 
 *   [![external image LCROSS_2009May06_0700UT_IRTF_ObservingGeometry_annotated.jpg?size=64](files/external-a388512fadce7276e11d704f1ed4d2c8http://ltvt.wikispaces.com/file/thumbnail/LCROSS_2009May06_0700UT_IRTF_ObservingGeometry_annotated.jpg?size=64 "external image LCROSS_2009May06_0700UT_IRTF_ObservingGeometry_annotated.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/LCROSS_2009May06_0700UT_IRTF_ObservingGeometry_annotated.jpg)
 
@@ -97,7 +97,7 @@ The letters indicate where the LCROSS targets (identified in the previous screen
 
 ## <a name="similar-dates-in-past"></a>Similar Dates in Past
 
-At the midpoint of the LCROSS practice run on May 6, 2009 (at 07:00 UT), the Sun will be at a longitude of 39.2°E ([colongitude](http://the-moon.wikispaces.com/Colongitude) 50.8°) and a latitude of +1.5°. The [librations](http://the-moon.wikispaces.com/Librations) as seen from Hawaii will be +5.4° in longitude and +6.4° in latitude.  
+At the midpoint of the LCROSS practice run on May 6, 2009 (at 07:00 UT), the Sun will be at a longitude of 39.2°E ([colongitude](http://the-moon.us/wiki/Colongitude) 50.8°) and a latitude of +1.5°. The [librations](http://the-moon.us/wiki/Librations) as seen from Hawaii will be +5.4° in longitude and +6.4° in latitude.  
 
 The following list gives dates and times from January 2000 through January 2010 on which similar conditions could be observed. It was prepared with a special version of the LTVT [Libration Tabulator](Libration%20Tabulator), searching for similar colongitudes (rather than for sun angles at a particular feature, as it normally does). The list consists of a series of start and end lines defining the intervals in which the colongitude was within ±10° of the LCROSS value _simultaneous_ with the Moon's north pole being tipped toward Earth (as seen by a geocentric observer).  
 

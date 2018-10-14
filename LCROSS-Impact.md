@@ -142,7 +142,7 @@ The following LTVT simulations at 10X zoom approximate the appearance of the Moo
 <td>[Stefan Lammel](http://www.pbase.com/slammel/image/104360794/original)  
 </td>
 
-<td>[Oscar Canales Moreno](http://the-moon.wikispaces.com/LPOD%20Feb%2012%2C%202008)  
+<td>[Oscar Canales Moreno](http://the-moon.us/wiki/LPOD%20Feb%2012%2C%202008)  
 </td>
 
 </tr>
@@ -151,7 +151,7 @@ The following LTVT simulations at 10X zoom approximate the appearance of the Moo
 
 </table>
 
-The final image has been positioned to show more of the features on the visible disk, including [Clavius](http://the-moon.wikispaces.com/Clavius) at the bottom right.  
+The final image has been positioned to show more of the features on the visible disk, including [Clavius](http://the-moon.us/wiki/Clavius) at the bottom right.  
 
 Estimated dates and times of source images (times marked with a * have been guessed based on the appearance of the photo):  
 
@@ -213,7 +213,7 @@ Estimated dates and times of source images (times marked with a * have been gues
 
 <tr>
 
-<td>[Oscar Canales Moreno](http://the-moon.wikispaces.com/LPOD%20Feb%2012%2C%202008)  
+<td>[Oscar Canales Moreno](http://the-moon.us/wiki/LPOD%20Feb%2012%2C%202008)  
 </td>
 
 <td>2007 Nov 03  
@@ -232,7 +232,7 @@ Estimated dates and times of source images (times marked with a * have been gues
 
 ## <a name="LCROSS Impact-The Target Site"></a>The Target Site
 
-Details of the target site (in the crater [Cabeus](http://the-moon.wikispaces.com/Cabeus)) and NASA computer simulations of the view expected from Earth can be found on the LCROSS [Citizen Science](http://apps.nasa.gov/lcross/) page, particularly in the [presentation](http://apps.nasa.gov/lcross/blog/2009/oct/new-file-showing-impact-locations/) uploaded by LCROSS Principal Investigator Tony Colaprete. More detailed simulations showing the expected size and location of the ejecta plume as a function of time as seen from overhead by the shepherding spacecraft can be found in a [separate file](http://01227941410742638900-a-g.googlegroups.com/web/impact-view-S-SC-expectations-100509.pdf?gda=KsnUOFoAAACwPjh7SItssvxptLN2TxYMChy-NEBQfR-bPxbDkW1Kez8BtEaEqqyd4yWdzJcB47S9S2lXk2WsK8DQowXFrkPqA_uOaPyytNNNGe2mPZ3Ad_3t1oNBp6n3SjsA6lIodbQ).  
+Details of the target site (in the crater [Cabeus](http://the-moon.us/wiki/Cabeus)) and NASA computer simulations of the view expected from Earth can be found on the LCROSS [Citizen Science](http://apps.nasa.gov/lcross/) page, particularly in the [presentation](http://apps.nasa.gov/lcross/blog/2009/oct/new-file-showing-impact-locations/) uploaded by LCROSS Principal Investigator Tony Colaprete. More detailed simulations showing the expected size and location of the ejecta plume as a function of time as seen from overhead by the shepherding spacecraft can be found in a [separate file](http://01227941410742638900-a-g.googlegroups.com/web/impact-view-S-SC-expectations-100509.pdf?gda=KsnUOFoAAACwPjh7SItssvxptLN2TxYMChy-NEBQfR-bPxbDkW1Kez8BtEaEqqyd4yWdzJcB47S9S2lXk2WsK8DQowXFrkPqA_uOaPyytNNNGe2mPZ3Ad_3t1oNBp6n3SjsA6lIodbQ).  
 
 The Mario Weigand image, as shown above remapped to the October 9th geometry, is probably the most accurate prediction of what the Moon will look like from Earth at impact. The NASA simulations, apparently based on LRO altimeter data, are remarkably realistic, but show some areas as being in sunlight that were not observed in sunlight in Mario's photograph. Because the Sun's longitude and latitude at the time of Mario's observation were very close to the impact values, these discrepancies are presumably shortcomings of the simulations.  
 
@@ -278,7 +278,7 @@ Here are more detailed LTVT simulations of how the Moon will appear at impact fr
 
 The image on the left is a classic(?) north-up view through an equatorially mounted telescope. The one on the right is shows the mirror-reversed view through the star diagonal of a altitude-azimuth ("Dobsonian") mounted telescope. The first should be roughly applicable over a wide geographic area; the Moon's rotation angle in the latter configuration is quite dependent on location.  
 
-These views have been labeled with the unofficial names given by [Ewen Whitaker](http://the-moon.wikispaces.com/Whitaker%2C%201954) to three prominent south polar peaks ("M1", "M4" and "M5"). According to Tony Colaprete's simulations, the impact location and the first ejecta to reach sunlight will be hidden by M1\. As indicated in the LTVT screenshots, M1 can be easily located based on its position radially inward from the prominent limb peak M5 (whose identity can be verified by its relation to the somewhat smaller M4). As indicated by the long arrow, the impact point will be hidden by the flank of M1 on the side closest to M4.  
+These views have been labeled with the unofficial names given by [Ewen Whitaker](http://the-moon.us/wiki/Whitaker%2C%201954) to three prominent south polar peaks ("M1", "M4" and "M5"). According to Tony Colaprete's simulations, the impact location and the first ejecta to reach sunlight will be hidden by M1\. As indicated in the LTVT screenshots, M1 can be easily located based on its position radially inward from the prominent limb peak M5 (whose identity can be verified by its relation to the somewhat smaller M4). As indicated by the long arrow, the impact point will be hidden by the flank of M1 on the side closest to M4.  
 
 What is seen as a shadow at the base of M1 is [actually](http://groups.google.com/group/lcross_observation/msg/f24f16b73cfc831c) a shadow cast on the floor of Cabeus by unrelated parts of the crater limb. Sunlight in the impact area is streaming roughly parallel to the Moon's limb and the shadow cast by M1 itself is seen as a completely separate and initially thin band of shadow (mostly hidden by topography) extending out of M1 on the opposite side and terminating in an unnamed crater well to the right of M1 (in the equatorial view).  
 

@@ -226,7 +226,7 @@ The same technique is here applied to the two patches seen near the 6 o'clock po
 
 </table>
 
-Patch "c" (the strong red area to the right of center) is centered on the floor of **[Jeans](http://the-moon.wikispaces.com/Jeans) N**, and arises because most of it is visible from Earth. Patch "b" in the simulation arises from the more diffuse and elongated zone of sunlit surface visible from Earth between [Petrov](http://the-moon.wikispaces.com/Petrov) and [Sikorsky](http://the-moon.wikispaces.com/Sikorsky).  
+Patch "c" (the strong red area to the right of center) is centered on the floor of **[Jeans](http://the-moon.us/wiki/Jeans) N**, and arises because most of it is visible from Earth. Patch "b" in the simulation arises from the more diffuse and elongated zone of sunlit surface visible from Earth between [Petrov](http://the-moon.us/wiki/Petrov) and [Sikorsky](http://the-moon.us/wiki/Sikorsky).  
 
 ## <a name="other-features-in-crescent"></a>Other Features in Crescent
 

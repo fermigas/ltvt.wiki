@@ -32,12 +32,12 @@ New in LTVT_v0_21_5, this menu item produces a window in which scripts can be en
 
 <a name="PlatoSunrise"></a>  
 
-*   Here is another example: an animation of sunrise over [Plato](http://the-moon.wikispaces.com/Plato) produced by incrementing the sub-solar longitude in steps of 0.5°
+*   Here is another example: an animation of sunrise over [Plato](http://the-moon.us/wiki/Plato) produced by incrementing the sub-solar longitude in steps of 0.5°
     *   Earth-based view (click to see full size, also available in an [overhead view](http://ltvt.wikispaces.com/file/detail/PlatoSunrise_Aerial_Animation.gif)):
         *   [![external image 188263763?size=32](files/external-6ae145b0c4684bbc5745320af4a07010http://ltvt.wikispaces.com/file/thumbnail/PlatoSunrise_Earth-based_Animation.gif/188263763?size=32 "external image 188263763?size=32")](http://ltvt.wikispaces.com/file/detail/PlatoSunrise_Earth-based_Animation.gif)
     *   This is the script used to produce the two animations:
         *   [Plato_Sunrise_Script.txt](files/Plato_Sunrise_Script.txt)
-    *   After adjusting the display and simulation parameters as desired, the script redraws the simulation with each specified sub-solar longitude and saves the sequentially numbered results to disk. The sub-solar latitude and the geometry of the Earth-based view were set to match those at the time of the famous observation of a ["hooked" shadow](http://ltvt.wikispaces.com/Digital+Topography#PlatoLastLight) on the floor of Plato, as seen by [Wilkins and Moore](http://the-moon.wikispaces.com/Wilkins%20and%20Moore) using the great Paris Meudon refractor, assuming it was made 1952 Apr 3 at 19:30 UT.
+    *   After adjusting the display and simulation parameters as desired, the script redraws the simulation with each specified sub-solar longitude and saves the sequentially numbered results to disk. The sub-solar latitude and the geometry of the Earth-based view were set to match those at the time of the famous observation of a ["hooked" shadow](http://ltvt.wikispaces.com/Digital+Topography#PlatoLastLight) on the floor of Plato, as seen by [Wilkins and Moore](http://the-moon.us/wiki/Wilkins%20and%20Moore) using the great Paris Meudon refractor, assuming it was made 1952 Apr 3 at 19:30 UT.
 
 * * *
 

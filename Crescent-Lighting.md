@@ -57,7 +57,7 @@ The fact that the terminator runs vertically down the middle of the final image(
 
 _(click thumbnails to see animations)_  
 
-As an example of a typical waxing crescent, here are geocentric animations of the young Moon of [January 2010](http://www.icoproject.org/icop/saf31.html), shown at two hour intervals, starting from geocentric [conjunction](http://the-moon.wikispaces.com/conjunction) at 2010 Jan 07:11 UT and continuing for 36 hours, at which point the Moon (as seen by the geocentric observer) would be 2% illuminated.  
+As an example of a typical waxing crescent, here are geocentric animations of the young Moon of [January 2010](http://www.icoproject.org/icop/saf31.html), shown at two hour intervals, starting from geocentric [conjunction](http://the-moon.us/wiki/conjunction) at 2010 Jan 07:11 UT and continuing for 36 hours, at which point the Moon (as seen by the geocentric observer) would be 2% illuminated.  
 
 ### <a name="the-north-polar-limb"></a>The North Polar Limb
 

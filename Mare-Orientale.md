@@ -10,7 +10,7 @@
 
 ## <a name="description"></a>Description
 
-[Mare Orientale](http://the-moon.wikispaces.com/Mare%20Orientale) is an impact basin on the Moon's southwest limb, somewhat difficult to observe from Earth. This page illustrates some of the ways in which LTVT can be used to better understand the available images.  
+[Mare Orientale](http://the-moon.us/wiki/Mare%20Orientale) is an impact basin on the Moon's southwest limb, somewhat difficult to observe from Earth. This page illustrates some of the ways in which LTVT can be used to better understand the available images.  
 
 _(click on the thumbnails to see full-sized LTVT screen shots)_  
 
@@ -34,7 +34,7 @@ The images used for the composite were selected because they were taken when the
 
 ## <a name="domes"></a>Domes
 
-The GLR, a group of amateurs studying the geology of the Moon, has expressed [an interest](http://www.glrgroup.eu/old/domes/domefarside.htm) in two domes visible in the Lunar Orbiter images of [Lacus Veris](http://the-moon.wikispaces.com/Lacus%20Veris).  
+The GLR, a group of amateurs studying the geology of the Moon, has expressed [an interest](http://www.glrgroup.eu/old/domes/domefarside.htm) in two domes visible in the Lunar Orbiter images of [Lacus Veris](http://the-moon.us/wiki/Lacus%20Veris).  
 
 The first three of following images show aerial views of this region as seen by Clementine, Lunar Orbiter and a rectified Earth-based image taken by Patricio Dominguez and privately circulated among the GLR group. A rectified version of this image prepared by Patricio with LTVT can be found in the [LPOD Photo Gallery](http://lpod.org/coppermine/displayimage.php?pos=-3647); however the original version does not seem to have been posted in a publicly accessible place.  
 

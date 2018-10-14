@@ -4,7 +4,7 @@
 
 * This file contains calibration data for display of the historic Moon maps of Neison at:
 
-*   http://the-moon.wikispaces.com/Neison%2C+1876+Sheets
+*   http://the-moon.us/wiki/Neison%2C+1876+Sheets
 
 * For the calibration data file to work without editing, 
 * place the files in a folder called:

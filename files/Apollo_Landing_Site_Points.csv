@@ -1,8 +1,8 @@
 USGS1  <-- please do not disturb this line.  The file must begin with these five characters.,,,,,
 
 * List of Landing Site Features from:
-* Davies and Colvin (2000)  Lunar coordinates in the regions of the Apollo landers - J. Geophys. Res. 105 - pp. 20277–20280.
-* See: http://the-moon.wikispaces.com/ULCN#Fundamental_points 
+* Davies and Colvin (2000)  Lunar coordinates in the regions of the Apollo landers - J. Geophys. Res. 105 - pp. 20277ï¿½20280.
+* See: http://the-moon.us/wiki/ULCN#Fundamental_points
 
 * Radius/Diam is the feature diameter if the Feature Type Code = LF (Landing Site Feature)
 * Radius/Diam is the radial distance from the Moon's center if Feature Type Code = CN (Control Point) 

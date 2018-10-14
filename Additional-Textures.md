@@ -7,7 +7,7 @@ _<span style="color: #FF0000">Note: the texture files mentioned on this page are
 
 ## <a name="Additional Textures-Kaguya Global Topography"></a>Kaguya Global Topography
 
-The following image (click to retrieve at [full size](http://ltvt.wikispaces.com/file/view/LALT_GGT_MAP.jpg)), is a map of lunar surface elevations based on [Kaguya](Digital%20topography.html) laser altimeter measurements. The [data](https://www.soac.selene.isas.jaxa.jp/archive/index.html.en) have 16 points per degree, and have been linearly scaled here so that the full height range covers the 0 to 255 unit span of a grayscale JPEG image. Light colored points are high, and dark ones are low.  
+The following image (click to retrieve at [full size](http://ltvt.wikispaces.com/file/view/LALT_GGT_MAP.jpg)), is a map of lunar surface elevations based on [Kaguya](the-moon.us/wiki) laser altimeter measurements. The [data](https://www.soac.selene.isas.jaxa.jp/archive/index.html.en) have 16 points per degree, and have been linearly scaled here so that the full height range covers the 0 to 255 unit span of a grayscale JPEG image. Light colored points are high, and dark ones are low.  
 
 [![external image LALT_GGT_MAP.jpg?size=64](files/external-5d98710d90ec2d17e4966c22deba4c40http://ltvt.wikispaces.com/file/thumbnail/LALT_GGT_MAP.jpg?size=64 "external image LALT_GGT_MAP.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/LALT_GGT_MAP.jpg) _(click this and other thumbnails for full-sized image)_  
 
@@ -20,10 +20,10 @@ Digital height data of this sort can be used for creating two- or three-dimensio
 
 ### <a name="Additional Textures-Kaguya Global Topography-High and Low Points"></a>High and Low Points
 
-Here is a labeled LTVT screenshot centered on the location of the highest point in the Kaguya global DEM (marked by a red plus mark) on the shared rim of the craters [Engel'gardt](http://the-moon.wikispaces.com/Engel%27gardt+(Engelhardt)) and Engel'gardt B:  
+Here is a labeled LTVT screenshot centered on the location of the highest point in the Kaguya global DEM (marked by a red plus mark) on the shared rim of the craters [Engel'gardt](http://the-moon.us/wiki/Engel%27gardt+(Engelhardt)) and Engel'gardt B:  
 [![external image Kaguya_LALT_HighestPointOnMoon.jpg?size=64](files/external-10b87a8021f178940981fc0b20fc1c69http://ltvt.wikispaces.com/file/thumbnail/Kaguya_LALT_HighestPointOnMoon.jpg?size=64 "external image Kaguya_LALT_HighestPointOnMoon.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/Kaguya_LALT_HighestPointOnMoon.jpg) _(click thumbnail to see full-sized screenshot)_  
 
-And the lowest point (marked by a light blue plus mark), on the floor of an unnamed crater inside [Antoniadi](http://the-moon.wikispaces.com/Antoniadi):  
+And the lowest point (marked by a light blue plus mark), on the floor of an unnamed crater inside [Antoniadi](http://the-moon.us/wiki/Antoniadi):  
 [![external image Kaguya_LALT_LowestPointOnMoon.jpg?size=64](files/external-d6486c0da073575db39b82d097e2a2a4http://ltvt.wikispaces.com/file/thumbnail/Kaguya_LALT_LowestPointOnMoon.jpg?size=64 "external image Kaguya_LALT_LowestPointOnMoon.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/Kaguya_LALT_LowestPointOnMoon.jpg) _(click thumbnail to see full-sized screenshot)_  
 
 Note that the [IAU feature positions](Dot%20files) are systematically displaced from where the features appear in the DEM. This is a problem with the IAU database and not with the Kaguya DEM, which appears to be accurately registered. If you choose to use the Kaguya Global Texture, until the IAU positions are corrected, these screenshots can be used to verify that it is displaying correctly.  

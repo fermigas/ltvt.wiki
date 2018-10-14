@@ -40,7 +40,7 @@ _more: see the [LTVT News Archive](LTVT-News-Archive#program-updates)_
 
 ### <a name="-May-22-2016"></a>May 22, 2016
 
-*   Links has been added to the end of the [Additional Textures](Additional-Textures#LROC_textures) page to several LTVT-compatible global lunar texture files assembled by Jean-Charles Bouget from various [Lunar Reconnaissance Orbiter Camera](http://the-moon.wikispaces.com/LROC) - Wide Angle Camera data sets.
+*   Links has been added to the end of the [Additional Textures](Additional-Textures#LROC_textures) page to several LTVT-compatible global lunar texture files assembled by Jean-Charles Bouget from various [Lunar Reconnaissance Orbiter Camera](http://the-moon.us/wiki/LROC) - Wide Angle Camera data sets.
 
 ### <a name="-December-18-2012"></a>December 18, 2012
 

@@ -23,7 +23,7 @@ This section compares the resolution of seven Earth-based photos using a [Lunar 
 |<a href="files/Hyginus_Lammel.JPG"> <img src="files/Hyginus_Lammel.JPG" width="160" />|<a href="http://www.pbase.com/slammel/image/83960073/original">Stefan Lammel</a>|254|?|1870|0.85|1.1+|1.4|
 |<a href="files/Hyginus_Pilz.JPG"> <img src="files/Hyginus_Pilz.JPG" width="160" />|<a href="http://www.pbase.com/bob_p/image/100556021/original">Bob Pilz</a>|200|blue|1945|1.03|1.1-|1.0|
 |<a href="files/Hyginus_Roach.JPG"> <img src="files/Hyginus_Roach.JPG" width="160" />|<a href="http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg">Ed Roach</a>|200|?|1938|1.03|0.9|0.9|
-|<a href="files/Hyginus_Emond.JPG"><img src="files/Hyginus_Emond.JPG" width="160" />|<a href="http://www.lpod.org/?m=20071019">François Emond</a>|400|?|1970|0.51|0.8|1.6|
+|<a href="files/Hyginus_Emond.JPG"><img src="files/Hyginus_Emond.JPG" width="160" />|<a href="http://www2.lpod.org/?m=20071019">François Emond</a>|400|?|1970|0.51|0.8|1.6|
 |<a href="files/Hyginus_Higgins.JPG"> <img src="files/Hyginus_Higgins.JPG" width="160" />|<a href="http://higginsandsons.com/astro/">[Wes Higgins</a>|457|?|1971|0.45|0.7|1.6|
 
 

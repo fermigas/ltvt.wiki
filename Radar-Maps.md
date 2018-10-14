@@ -28,7 +28,7 @@ The observer location is given as (0°E, 90°S, elevation="-999") telling LTVT h
 
 ### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Screenshots"></a>Screenshots
 
-Here are some examples comparing the reduced resolution radar mosaic to the [version 2 Clementine basemap](http://webgis.wr.usgs.gov/pigwad/down/moon_clementine_750nm_basemapV2.htm) from [Map-a-Planet](http://the-moon.wikispaces.com/Map-a-Planet) (in which the [Clementine](http://the-moon.wikispaces.com/Clementine) features have supposedly been "warped" to their correct selenodetic positions). In each example the identical region is shown with both textures, and dots from the "1994 ULCN Supplement v2.csv" [dot file](dot%20files) have been superimposed to indicate the differences in registration.  
+Here are some examples comparing the reduced resolution radar mosaic to the [version 2 Clementine basemap](http://webgis.wr.usgs.gov/pigwad/down/moon_clementine_750nm_basemapV2.htm) from [Map-a-Planet](http://the-moon.us/wiki/Map-a-Planet) (in which the [Clementine](http://the-moon.us/wiki/Clementine) features have supposedly been "warped" to their correct selenodetic positions). In each example the identical region is shown with both textures, and dots from the "1994 ULCN Supplement v2.csv" [dot file](dot%20files) have been superimposed to indicate the differences in registration.  
 
 *   _click on the following thumbnails to see full-sized images_
 
@@ -62,7 +62,7 @@ Here are some examples comparing the reduced resolution radar mosaic to the [ver
 
 </table>
 
-The large crater in the upper left is [Moretus](http://the-moon.wikispaces.com/Moretus). Note that the 1994 ULCN control points (indicated by red dots) are similarly displaced from the centers of the intended features in both images. This means either that the radar mappers and the Clementine mosaic producers agree the 1994 ULCN points are at slightly the wrong locations, or that the radar mappers have registered their image to the warped Clementine mosaic. Despite this general agreement, if the two images are superimposed, small differences in registration can be observed, mostly in the left-right direction. This might be due to the height differences of the features affecting the observed Doppler shifts, and hence causing a slight mis-assignment of the radar reflections to longitudes.  
+The large crater in the upper left is [Moretus](http://the-moon.us/wiki/Moretus). Note that the 1994 ULCN control points (indicated by red dots) are similarly displaced from the centers of the intended features in both images. This means either that the radar mappers and the Clementine mosaic producers agree the 1994 ULCN points are at slightly the wrong locations, or that the radar mappers have registered their image to the warped Clementine mosaic. Despite this general agreement, if the two images are superimposed, small differences in registration can be observed, mostly in the left-right direction. This might be due to the height differences of the features affecting the observed Doppler shifts, and hence causing a slight mis-assignment of the radar reflections to longitudes.  
 
 #### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Screenshots-Cabeus"></a>**Cabeus**
 
@@ -94,7 +94,7 @@ The large crater in the upper left is [Moretus](http://the-moon.wikispaces.com/M
 
 </table>
 
-To the left of [Cabeus](http://the-moon.wikispaces.com/Cabeus) is a large double crater, the upper part of which is [Cabeus B](http://the-moon.wikispaces.com/file/detail/Rukl_73_satellites_SW.jpg). Note that the solar illumination of the Clementine basemap brings out a ridge along the right-hand edge of the lower crater which might not have been expected from the radar data alone.  
+To the left of [Cabeus](http://the-moon.us/wiki/Cabeus) is a large double crater, the upper part of which is [Cabeus B](http://the-moon.us/wiki/file/detail/Rukl_73_satellites_SW.jpg). Note that the solar illumination of the Clementine basemap brings out a ridge along the right-hand edge of the lower crater which might not have been expected from the radar data alone.  
 
 #### <a name="Radar Maps-Cornell-Smithsonian Radar Mosaic-Screenshots-Faustini"></a>**Faustini**
 
@@ -126,7 +126,7 @@ To the left of [Cabeus](http://the-moon.wikispaces.com/Cabeus) is a large double
 
 </table>
 
-Large portions of the interiors of [Haworth](http://the-moon.wikispaces.com/Haworth), [Shoemaker](http://the-moon.wikispaces.com/Shoemaker) and [Faustini](http://the-moon.wikispaces.com/Faustini) are visible to the radar. Those same areas are in shadow when the Sun is used as the source of illumination, as in the Clementine mosaic.  
+Large portions of the interiors of [Haworth](http://the-moon.us/wiki/Haworth), [Shoemaker](http://the-moon.us/wiki/Shoemaker) and [Faustini](http://the-moon.us/wiki/Faustini) are visible to the radar. Those same areas are in shadow when the Sun is used as the source of illumination, as in the Clementine mosaic.  
 
 * * *
 

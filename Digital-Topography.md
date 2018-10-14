@@ -134,7 +134,7 @@ Here is an aerial view the [Mons Piton](http://the-moon.us/wiki/Mons%20Piton) re
 
 </table>
 
-Here is a photo of [Plato](http://the-moon.wikispaces.com/Plato) at "sunset" taken by [Wes Higgins](http://higginsandsons.com/astro/Pictures-iin-templets/NEW_Plato_A10S1000_11-05-04_reg3g3r30Gip1_filtered.htm), shown in its original geometry, and a simulation using the Kaguya DEM. Because the rendering of the simulation is two dimensional a bit too much of the shadow is visible inside Plato's south (near) rim. In a correct three dimensional rendering, part of this would be blocked by the rim.  
+Here is a photo of [Plato](http://the-moon.us/wiki/Plato) at "sunset" taken by [Wes Higgins](http://higginsandsons.com/astro/Pictures-iin-templets/NEW_Plato_A10S1000_11-05-04_reg3g3r30Gip1_filtered.htm), shown in its original geometry, and a simulation using the Kaguya DEM. Because the rendering of the simulation is two dimensional a bit too much of the shadow is visible inside Plato's south (near) rim. In a correct three dimensional rendering, part of this would be blocked by the rim.  
 
 <table class="wiki_table">
 
@@ -213,10 +213,10 @@ Here are some additional two-dimensional renderings of Plato, showing how the si
 
 </table>
 
-*   The image on the left corresponds to the circumstances of an observation of "Last light" on Plato made by UK amateur Phil Morgan and featured on an [LPOD](http://lpod.wikispaces.com/August%2015%2C%202009). There was some question of whether there should have been direct light on the crater's floor at that time. The Kaguya data indicates there should have been.
+*   The image on the left corresponds to the circumstances of an observation of "Last light" on Plato made by UK amateur Phil Morgan and featured on an [LPOD](http://the-moon.us/wiki/August_15,_2009). There was some question of whether there should have been direct light on the crater's floor at that time. The Kaguya data indicates there should have been.
 *   The image on the right corresponds to a lighting in which one of the spiky shadows cast by the east rim onto the floor has often been said to have a curved or "[hooked](http://www.glrgroup.eu/old/papers/12.htm)" appearance. The shadows predicted from the Kaguya DEM are similar to those observed, but not perfect. For an animation of a more complete Plato sunrise sequence see the [Scripts page](http://ltvt.wikispaces.com/LTVT+Scripts#PlatoSunrise).
 
-One of the better known lighting effects is the so-called [O'Neill's Bridge](http://the-moon.wikispaces.com/Promontorium%20Olivium) phenomenon, a classic "ray"-shaped fan of light that is seen as the Sun sets over the western shore of Mare Crisium. Like all "rays", it is not actually produced by a true fanning of the light, but rather by parallel rays on sunlight streaming over a ridge of varying height: the "ray" is simply a highly elongated normal shadow.  
+One of the better known lighting effects is the so-called [O'Neill's Bridge](http://the-moon.us/wiki/Promontorium%20Olivium) phenomenon, a classic "ray"-shaped fan of light that is seen as the Sun sets over the western shore of Mare Crisium. Like all "rays", it is not actually produced by a true fanning of the light, but rather by parallel rays on sunlight streaming over a ridge of varying height: the "ray" is simply a highly elongated normal shadow.  
 
 This Kaguya/LTVT simulation of the region at a very low sun angle probably approximates the effect that originally gave rise to the name:  
 [![external image LTVT_ONeills_bridge_simulation.jpg?size=64](files/external-0843e3757aa429685391620e6f2d76c7http://ltvt.wikispaces.com/file/thumbnail/LTVT_ONeills_bridge_simulation.jpg?size=64 "external image LTVT_ONeills_bridge_simulation.jpg?size=64")](http://ltvt.wikispaces.com/file/detail/LTVT_ONeills_bridge_simulation.jpg)  
@@ -257,7 +257,7 @@ Here is a photo taken in 2009 by Polish amateur [Robert Dyrda](http://lpod.org/c
 
 </table>
 
-On the whole the simulation seems accurate, although the average observed shadow is a bit longer than expected. On a fine scale, there are also some notable flaws in the Kaguya data. For example, it does not contain the elevations necessary to produce the prominent observed shadow from [Yerkes E](http://the-moon.wikispaces.com/file/detail/Rukl_26_satellites_SE.jpg), among others. The LOLA-based simulation appears generally more accurate.  
+On the whole the simulation seems accurate, although the average observed shadow is a bit longer than expected. On a fine scale, there are also some notable flaws in the Kaguya data. For example, it does not contain the elevations necessary to produce the prominent observed shadow from [Yerkes E](http://the-moon.us/wiki/file/detail/Rukl_26_satellites_SE.jpg), among others. The LOLA-based simulation appears generally more accurate.  
 
 Here is an example of the same region photographed in 2005, starting at a bit lower sun angle, by American amateur [Barry Simon](http://www.cloudynights.com/ubbarchive/showflat.php/Cat/0/Number/530334/):  
 
@@ -519,7 +519,7 @@ The agreement between the LTVT simulations using the Kaguya versus the LOLA data
 
 Here are some additional tests of the three-dimensional rendering...  
 
-The first is related to an [LPOD](http://lpod.wikispaces.com/June%2011%2C%202009) about the visibility of the farside crater [Compton](http://the-moon.wikispaces.com/Compton) when librations are strong. Below is a view of the northeast limb taken with even stronger libration by British amateur [Michael Morris](http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3191108/).  
+The first is related to an [LPOD](http://the-moon.us/wiki/June_11,_2009) about the visibility of the farside crater [Compton](http://the-moon.us/wiki/Compton) when librations are strong. Below is a view of the northeast limb taken with even stronger libration by British amateur [Michael Morris](http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3191108/).  
 
 <table class="wiki_table">
 
@@ -561,9 +561,9 @@ The first is related to an [LPOD](http://lpod.wikispaces.com/June%2011%2C%202009
 
 </table>
 
-The resemblance is good, although the simulation clearly shows a slightly stronger [libration](http://the-moon.wikispaces.com/librations) than was observed. The difference is primarily due to the LTVT image being an orthographic projection along lines parallel to the direction to the Moon's center. Because of the Moon's 0.5° apparent size in the sky, the actual view from Earth is off-axis by about 0.25° at the limb and the orthographic view is representing that region at an angle that is too steep by about that amount. Presenting an orthographic view with the libration reduced by 0.25° would give a more realistic result. The wavy band of black shown between the sunlit limb and sky is a "bug" in a development version of LTVT_v0_20\. This "color" was intended to be used only for parts of the physical surface of the Moon that are both visible and in darkness. The bug has been corrected, and the release version shows the proper transition, at the limb, from sunlit surface to sky. The Kaguya orthographic simulation is repeated, without the bug, using the preliminary [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010\. The final frame shows the simulation produced with the 16 points per degree LOLA DEM, including [corrections](http://ltvt.wikispaces.com/Digital+Topography#PerspectiveCorrection) for the perspective effects resulting from the observer's finite distance from the Moon (for example, on expects to see slightly less far over the limb than in an orthographic view).  
+The resemblance is good, although the simulation clearly shows a slightly stronger [libration](http://the-moon.us/wiki/librations) than was observed. The difference is primarily due to the LTVT image being an orthographic projection along lines parallel to the direction to the Moon's center. Because of the Moon's 0.5° apparent size in the sky, the actual view from Earth is off-axis by about 0.25° at the limb and the orthographic view is representing that region at an angle that is too steep by about that amount. Presenting an orthographic view with the libration reduced by 0.25° would give a more realistic result. The wavy band of black shown between the sunlit limb and sky is a "bug" in a development version of LTVT_v0_20\. This "color" was intended to be used only for parts of the physical surface of the Moon that are both visible and in darkness. The bug has been corrected, and the release version shows the proper transition, at the limb, from sunlit surface to sky. The Kaguya orthographic simulation is repeated, without the bug, using the preliminary [LOLA](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) 64 points per degree global DEM released on 15 Mar 2010\. The final frame shows the simulation produced with the 16 points per degree LOLA DEM, including [corrections](http://ltvt.wikispaces.com/Digital+Topography#PerspectiveCorrection) for the perspective effects resulting from the observer's finite distance from the Moon (for example, on expects to see slightly less far over the limb than in an orthographic view).  
 <a name="LodrigussCrescent"></a>  
-The second is a view of a thin lunar crescent by American professional photojournalist [Jerry Lodriguss](http://www.lpod.org/?m=20070528). It is usually difficult to identify the features seen in such images with certainty because so little of the surface is visible in such instances, and it is lit at an unfamiliar angle.  
+The second is a view of a thin lunar crescent by American professional photojournalist [Jerry Lodriguss](http://www2.lpod.org/?m=20070528). It is usually difficult to identify the features seen in such images with certainty because so little of the surface is visible in such instances, and it is lit at an unfamiliar angle.  
 
 <table class="wiki_table">
 
@@ -598,7 +598,7 @@ The resemblance of the predicted and observed detail is quite remarkable, althou
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Perspective Correction"></a>**Perspective Correction**
 
-LTVT versions 0_21_4 and beyond provide a checkbox in the [DEM Options](DEM%20Options.html) that allows the projected positions of features in the 3D simulations to be automatically corrected for the actual viewing angle, at each point, based on the computed distance from the observer to target planet. Here is another example of the limb crater [Compton](http://the-moon.wikispaces.com/Compton) as observed from Earth by the [AstronoMinsk imagers](http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090630_Humboldtianum_en.htm), and the 3D simulation rendered using the 16 points per degree LOLA DEM both in the normal orthographic projection and in full perspective:  
+LTVT versions 0_21_4 and beyond provide a checkbox in the [DEM Options](DEM%20Options.html) that allows the projected positions of features in the 3D simulations to be automatically corrected for the actual viewing angle, at each point, based on the computed distance from the observer to target planet. Here is another example of the limb crater [Compton](http://the-moon.us/wiki/Compton) as observed from Earth by the [AstronoMinsk imagers](http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090630_Humboldtianum_en.htm), and the 3D simulation rendered using the 16 points per degree LOLA DEM both in the normal orthographic projection and in full perspective:  
 
 <table class="wiki_table">
 
@@ -666,7 +666,7 @@ Here are the views, with and without perspective correction, using the 64 points
 
 </table>
 
-To see the difference, which amounts to an approximately 0.25° difference in effective [libration](http://the-moon.wikispaces.com/librations), open the full sized screen shots in separate windows and blink between them.  
+To see the difference, which amounts to an approximately 0.25° difference in effective [libration](http://the-moon.us/wiki/librations), open the full sized screen shots in separate windows and blink between them.  
 <a name="SunAngleCorrection"></a>  
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Sun Angle Correction"></a>**Sun Angle Correction**
@@ -823,7 +823,7 @@ Attempts to date _drawings_ are much less certain because the terminator feature
 
 #### <a name="Digital Lunar Topography-Kaguya DEM's-Global Grid-Height Tests"></a>**Height Tests**
 
-There was some discussion in the LPOD's from [November 20, 2009](http://lpod.wikispaces.com/November%2020%2C%202009) and [November 22, 2009](http://lpod.wikispaces.com/November%2022%2C%202009) about height variations within and around [Archimedes](http://the-moon.wikispaces.com/Archimedes) as represented in various Kaguya data sets. One way of testing the accuracy of the global DEM is compare the observed pattern of shadow and light with what is actually observed. Here are two amateur images of Archimedes (remapped to aerial views) compared to the shadow patterns predicted from the 16 points per degree Kaguya global DEM and the 64 points per degree LOLA DEM. The photo on the left was taken by Rafaello Lena from Rome, Italy (2009 Oct 26 - 18:00 UT), and the one on the right by [Alan Friedman](http://www.avertedimagination.com/img_pages/archimedes081606.html) from Buffalo, New York (2006 Aug 16 - 10:15 UT).  
+There was some discussion in the LPOD's from [November 20, 2009](http://the-moon.us/wiki/November_20,_2009) and [November 22, 2009](http://the-moon.us/wiki/November_20,_2009) about height variations within and around [Archimedes](http://the-moon.us/wiki/Archimedes) as represented in various Kaguya data sets. One way of testing the accuracy of the global DEM is compare the observed pattern of shadow and light with what is actually observed. Here are two amateur images of Archimedes (remapped to aerial views) compared to the shadow patterns predicted from the 16 points per degree Kaguya global DEM and the 64 points per degree LOLA DEM. The photo on the left was taken by Rafaello Lena from Rome, Italy (2009 Oct 26 - 18:00 UT), and the one on the right by [Alan Friedman](http://www.avertedimagination.com/img_pages/archimedes081606.html) from Buffalo, New York (2006 Aug 16 - 10:15 UT).  
 
 <table class="wiki_table">
 
@@ -915,7 +915,7 @@ The chart confirms what can be seen by eye: the Kaguya rim heights are systemati
 
 ## <a name="Digital Lunar Topography-LOLA DEM's"></a>LOLA DEM's
 
-LOLA is an altimeter instrument currently operating as part of NASA's [LRO](http://the-moon.wikispaces.com/LRO) mission to the Moon. Like the Kaugya laser altimeter, it produces [data sets](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) representing both individual points, and those points processed to give data on regular grids (both simple cylindrical and polar in the case of LOLA).  
+LOLA is an altimeter instrument currently operating as part of NASA's [LRO](http://the-moon.us/wiki/LRO) mission to the Moon. Like the Kaugya laser altimeter, it produces [data sets](http://ltvt.wikispaces.com/Sources+of+Planetary+DEM+Data#LOLA) representing both individual points, and those points processed to give data on regular grids (both simple cylindrical and polar in the case of LOLA).  
 
 The initial release of LOLA data from the first five months of operation include a global gridded DEM at 64 points per degree which, although it suffers from numerous digital artifacts, appears to have significantly higher spatial resolution than the Kaguya global DEM (16 points per degree). This is somewhat surprising, since according to the LOLA documentation, each month of operation is expected to add only about two tracks per degree of longitude at the Moon's equator, so after five months of operation one would expect only about 10 points per degree. In addition, unexpected [optical alignment problems](http://imbrium.mit.edu/CATALOG/ERRATA.TXT) appear to have caused a loss of most of the data that LOLA had expected to collect during times when the spacecraft is in darkness (potentially up to half of some orbits). As a result, one would think that much of the gridded data at the equator must have been filled in by interpolation. Nonetheless it successfully depicts many features of surprising small extent in longitude.  
 
