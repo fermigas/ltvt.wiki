@@ -9,7 +9,7 @@ This isn't the official site, but the original author Jim Mosher was kind enough
 
 _"None of this was ever intended to be proprietary, so anyone who would like to is welcome to post it wherever they like, and do with it whatever they like." Jim Mosher_ 
 
-So we took him up on it.  You'll likely see links that don't work and images that aren't loading.  As long as you're reading this sentence we're working on it.     
+So we took him up on it.  LTVT.wikispaces.com was preserved as HTML pages. These have all been converted to github markdown.  All the images on the original site have been uploaded to this github wiki. Nonetheless, you'll likely see links that don't work and images that aren't loading.  As long as you're reading this sentence we're working on it.     
 
 If you want to get the program or code the [LTVT Program Downloads](LTVT%20Download) page has you covered.  
 
