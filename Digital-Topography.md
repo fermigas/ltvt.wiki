@@ -7,7 +7,7 @@
 * [Description](#Description)
 * [Kinds of Simulations](#Kinds-of-Simulations)
   * [Slopes versus Shadows](#Slopes-versus-Shadows)
-  * [2D-versus-3D[(2D-versus-3D)
+  * [2D-versus-3D](2D-versus-3D)
   * [Albedo Corrections](#Albedo-Corrections)
   * [Perspective and Sun-angle Corrections](#Perspective-and-Sun-angle-Corrections)
 * [Kaguya DEM's](#Kaguya-DEMs)
