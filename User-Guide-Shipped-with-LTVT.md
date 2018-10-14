@@ -2,34 +2,34 @@
 
 ###   Welcome to LTVT
 
-    *   [The User's Guide](TitlePage.htm)
+*   [The User's Guide](TitlePage.htm)
 
 ###   Overview
 
-    *   [What is LTVT?](Getting_Started.htm)
-    *   [Why LTVT?](ughtml/Why_LTVT.htm)
-    *   [What LTVT can do for you](What_LTVT_can_do.htm)
+*   [What is LTVT?](Getting_Started.htm)
+*   [Why LTVT?](ughtml/Why_LTVT.htm)
+*   [What LTVT can do for you](What_LTVT_can_do.htm)
 
 ###   What You Need to Know
 
-    *   [How LTVT is distributed](Distribution.htm)
-    *   [Overview of disk files](WhatFilesAreNeeded.htm)
-    *   [Texture files](TextureFiles.htm)
-    *   [JPL Ephemeris files](JPL_EphemerisFiles.htm)
-    *   [The Named Lunar Features file](LunarFeatureFile.htm)
-    *   [The TAI Offsets file](TAI_Offsets.htm)
-    *   [The LTVT.ini parameters file](TheINI_File.htm)
-    *   [File opening dialogs](FileOpeningDialogs.htm)
+*   [How LTVT is distributed](Distribution.htm)
+*   [Overview of disk files](WhatFilesAreNeeded.htm)
+*   [Texture files](TextureFiles.htm)
+*   [JPL Ephemeris files](JPL_EphemerisFiles.htm)
+*   [The Named Lunar Features file](LunarFeatureFile.htm)
+*   [The TAI Offsets file](TAI_Offsets.htm)
+*   [The LTVT.ini parameters file](TheINI_File.htm)
+*   [File opening dialogs](FileOpeningDialogs.htm)
 
 ###   Getting Started - Step by Step
 
-    *   [Install and Test](Installation.htm)
-    *   [Accessing Help](AccessingHelp.htm)
-    *   [Adding JPL Ephemeris Files](EphemerisFilesStepByStep.htm)
-    *   [Adding Texture Files](TextureFilesStepByStep.htm)
-    *   [Changing texture files](ChangingTextureFiles.htm)
-    *   [Saving your options](SavingOptions.htm)
-    *   [Interpreting the results](AccuracyAndInterpretation.htm)
+*   [Install and Test](Installation.htm)
+*   [Accessing Help](AccessingHelp.htm)
+*   [Adding JPL Ephemeris Files](EphemerisFilesStepByStep.htm)
+*   [Adding Texture Files](TextureFilesStepByStep.htm)
+*   [Changing texture files](ChangingTextureFiles.htm)
+*   [Saving your options](SavingOptions.htm)
+*   [Interpreting the results](AccuracyAndInterpretation.htm)
 
 ###   What the Buttons Do
 
