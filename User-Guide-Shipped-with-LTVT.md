@@ -1,12 +1,17 @@
 ##  Table of contents
 
-*   [Welcome to LTVT](.)
+###   Welcome to LTVT
+
     *   [The User's Guide](TitlePage.htm)
-*   [Overview](.)
+
+###   Overview
+
     *   [What is LTVT?](Getting_Started.htm)
     *   [Why LTVT?](ughtml/Why_LTVT.htm)
     *   [What LTVT can do for you](What_LTVT_can_do.htm)
-*   [What You Need to Know](.)
+
+###   What You Need to Know
+
     *   [How LTVT is distributed](Distribution.htm)
     *   [Overview of disk files](WhatFilesAreNeeded.htm)
     *   [Texture files](TextureFiles.htm)
@@ -15,7 +20,9 @@
     *   [The TAI Offsets file](TAI_Offsets.htm)
     *   [The LTVT.ini parameters file](TheINI_File.htm)
     *   [File opening dialogs](FileOpeningDialogs.htm)
-*   [Getting Started - Step by Step](.)
+
+###   Getting Started - Step by Step
+
     *   [Install and Test](Installation.htm)
     *   [Accessing Help](AccessingHelp.htm)
     *   [Adding JPL Ephemeris Files](EphemerisFilesStepByStep.htm)
@@ -23,7 +30,9 @@
     *   [Changing texture files](ChangingTextureFiles.htm)
     *   [Saving your options](SavingOptions.htm)
     *   [Interpreting the results](AccuracyAndInterpretation.htm)
-*   [What the Buttons Do](.)
+
+###   What the Buttons Do
+
     *   [The Main Window](MainForm.htm)
     *   [The Files Menu](FilesMenu.htm)
     *   [The Change File Associations Window](ChangingFilenames.htm)
@@ -52,9 +61,13 @@
     *   [The Pop-up Memo](PopUpMemo.htm)
     *   [The Comment Entry Form](CommentEntryForm.htm)
     *   [Earth viewed from Moon](EarthViewer.htm)
-*   [Frequently Asked Questions](.)
+
+###   Frequently Asked Questions
+
     *   [LTVT FAQ](FAQ.htm)
-*   [Technical Details](.)
+
+###   Technical Details
+
     *   [System Requirements](SystemRequirements.htm)
     *   [How LTVT Works](HowLTVT_Works.htm)
     *   [JPL Horizons](JPL_Horizons.htm)
@@ -65,6 +78,5 @@
     *   [What do the X and Y mean?](X-Y.htm)
     *   [Where is the terminator really?](WhereIsTheTerminatorReally.htm)
     *   [Limitations/Known Issues](Limitations.htm)
-*   [Contact](.)
-    *   [Contact/Support](Contact_Support.htm)
+
 
