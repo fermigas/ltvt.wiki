@@ -1,3 +1,5 @@
+[User's Guide Shipped With LTVT](User-Guide-Shipped-with-LTVT)
+
 ## What is the Lunar Terminator Visualization Tool?
 
 LTVT is a simple yet highly accurate program for visualizing the position of the terminator (the line between light and shadow) on the Moon at any specified moment of time. 
