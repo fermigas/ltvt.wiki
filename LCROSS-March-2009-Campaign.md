@@ -18,7 +18,7 @@ As part of the NASA [LCROSS Observation Campaign](LCROSS.html), an effort to poi
 
 The announced times for the March campaign suggest that photos will be taken from the IRTF site in Hawaii around the local midnight.  
 
-The following diagram, generated with the LTVT [Earth Viewer](Earth%20Viewer.html), shows the position of the Moon relative to the Earth, and the location of the night-day terminator on Earth at the midpoint of the three hour run (09:30 UT). The Moon should be simultaneously visible from much of North and South America, and Australia, but low in the sky.  
+The following diagram, generated with the LTVT [Earth Viewer](Earth%20Viewer), shows the position of the Moon relative to the Earth, and the location of the night-day terminator on Earth at the midpoint of the three hour run (09:30 UT). The Moon should be simultaneously visible from much of North and South America, and Australia, but low in the sky.  
 
 _(click on the thumbnails to see full-sized LTVT screenshots)_  
 
@@ -58,7 +58,7 @@ For a slightly wider view, identifying the LCROSS target locations with lighting
 
 At the midpoint of the LCROSS practice run on March 10, 2009 (at 09:30 UT), the Sun will be at a longitude of 12.94°E ([colongitude](http://the-moon.wikispaces.com/Colongitude) 77.06°) and a latitude of +1.06°. The [librations](http://the-moon.wikispaces.com/Librations) as seen from Hawaii will be +3.75° in longitude and +3.80° in latitude.  
 
-The following list gives dates and times from January 2000 through January 2010 on which similar conditions could be observed. It was prepared with a special version of the LTVT [Libration Tabulator](Libration%20Tabulator.html), searching for similar colongitudes (rather than for sun angles at a particular feature, as it normally does). The list consists of a series of start and end lines defining the intervals in which the colongitude was within ±10° of the LCROSS value _simultaneous_ with the Moon's north pole being tipped toward Earth (as seen by a geocentric observer).  
+The following list gives dates and times from January 2000 through January 2010 on which similar conditions could be observed. It was prepared with a special version of the LTVT [Libration Tabulator](Libration%20Tabulator), searching for similar colongitudes (rather than for sun angles at a particular feature, as it normally does). The list consists of a series of start and end lines defining the intervals in which the colongitude was within ±10° of the LCROSS value _simultaneous_ with the Moon's north pole being tipped toward Earth (as seen by a geocentric observer).  
 
 Times when the Sun's latitude (as well as its longitude/colongitude) is close to the LCROSS value will most resemble the lighting on March 10th (ones with a higher solar latitude -- the lunar "summer" will show more light on the poles, while ones with a lower latitude will show more features in shadow). Those with a libration in latitude similar to the LCROSS value will most closely resemble the geometry of the March 10th observations.  
 

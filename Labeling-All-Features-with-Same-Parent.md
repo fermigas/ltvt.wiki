@@ -13,7 +13,7 @@ In the traditional (and IAU) scheme of lunar nomenclature there are a limit numb
 ## <a name="details"></a>Details
 
 *   The present function is invoked by right-clicking on any feature that appears to be a member of the family of interest in the image in the LTVT main window.
-*   The program will identify and dot the feature closest to the mouse-click position, then add dots for all other features in the current [Dot File](Dot%20File.html) that share the same parent name, using the current dot options.
+*   The program will identify and dot the feature closest to the mouse-click position, then add dots for all other features in the current [Dot File](Dot%20File) that share the same parent name, using the current dot options.
 *   It will then label all dots visible in the current view using the current labeling options.
 *   Examples (click of thumbnails to see full-sized screenshots):
     *   [Plato](http://the-moon.wikispaces.com/Plato) and satellites, drawn on an image by the AstronoMinsk imagers:  
